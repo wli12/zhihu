@@ -234,6 +234,16 @@ const sources = await Promise.all(SOURCES.map(async ({ fetch: run, ...info }) =>
 
 if (!sources.some((s) => s.updatedAt === now)) throw new Error('every source failed');
 
+// Topic of each source, for the page's top navigation. The page lists the topics in
+// its own order; a source missing here lands in the last one.
+const TOPIC = {
+  jiqizhixin: 'ai', zhangxiaojun: 'ai', semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai', interconnects: 'ai', chinatalk: 'ai',
+  latepost: 'biz', damodaran: 'biz', 'construction-physics': 'biz',
+  v2ex: 'share', skills: 'share', ruanyifeng: 'share',
+  zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life',
+};
+for (const src of sources) src.topic = TOPIC[src.id] ?? 'life';
+
 // ---- Chinese titles for the English feeds ----
 // Translated by hand: translations/titles.json maps an English title to its Chinese
 // title; translations/semianalysis.json is an earlier batch that also carries a

@@ -82,7 +82,15 @@
 
   /* ---------- source tabs ---------- */
   .tabs { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); }
-  .tabs .wrap { display: flex; gap: 6px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; scrollbar-width: none; }
+  .tabs .wrap { display: flex; overflow-x: auto; scrollbar-width: none; }
+  .tabs .topics { gap: 22px; padding-top: 4px; border-bottom: 1px solid var(--line); }
+  .tabs .pills { gap: 6px; padding-top: 10px; padding-bottom: 10px; }
+  .topic {
+    flex: none; font-family: var(--serif); font-size: 17px; font-weight: 700; line-height: 1; white-space: nowrap;
+    padding: 12px 0 11px; color: var(--ink-3); border-bottom: 2px solid transparent; margin-bottom: -1px;
+  }
+  .topic[data-open="true"] { color: var(--ink); }
+  .topic[aria-current="true"] { color: var(--ink); border-bottom-color: var(--accent); }
   .tabs .wrap::-webkit-scrollbar { display: none; }
   .tab {
     flex: none; font-size: 14px; line-height: 1; padding: 9px 13px; border-radius: 999px;
@@ -232,16 +240,21 @@
         el('button', { class: 'more', onclick: () => { location.hash = src.id; } }, `全部 ${src.items.length} 条 →`));
   }
 
+  // Top navigation by topic. The address is '' for everything, 't-<topic>' for one
+  // topic, or a source id for that source's full list.
+  const TOPICS = [['ai', 'AI 科技'], ['biz', '商业财经'], ['share', '分享'], ['life', '生活']];
+
   function render() {
-    // A source whose level is switched off disappears from the tabs and the overview;
-    // if it was the one being viewed, fall back to the overview.
-    const shown = data.sources.filter((s) => tiers.includes(s.tier));
-    const current = shown.find((s) => s.id === decodeURIComponent(location.hash.slice(1)));
+    // A source whose depth level is switched off disappears from the navigation and
+    // the lists; if it was the one being viewed, fall back to the overview.
+    const hash = decodeURIComponent(location.hash.slice(1));
+    const order = (s) => TOPICS.findIndex(([id]) => id === s.topic);
+    const shown = data.sources.filter((s) => tiers.includes(s.tier)).sort((a, b) => order(a) - order(b));
+    const current = shown.find((s) => s.id === hash);
+    const topic = current ? current.topic : (TOPICS.find(([id]) => `t-${id}` === hash) || [''])[0];
+    const inTopic = topic ? shown.filter((s) => s.topic === topic) : shown;
     const read = readSet();
-    const tab = (id, label) => el('button', {
-      class: 'tab', 'aria-current': String((current ? current.id : '') === id),
-      onclick: () => { location.hash = id; },
-    }, label);
+    const go = (to) => () => { location.hash = to; };
     document.title = current ? `${current.name} · 热榜速读` : '热榜速读';
     app.replaceChildren(
       el('div', { class: 'wrap' },
@@ -254,9 +267,14 @@
               onclick: () => toggleTier(t),
             }, el('span', { class: 'stars' }, STARS[t]), `${TIER[t]} ${data.sources.filter((s) => s.tier === t).length}`))))),
       el('nav', { class: 'tabs' },
-        el('div', { class: 'wrap' }, tab('', '全部'), shown.map((s) => tab(s.id, s.name)))),
+        el('div', { class: 'wrap topics' },
+          el('button', { class: 'topic', 'aria-current': String(!topic), onclick: go('') }, '全部'),
+          TOPICS.filter(([id]) => shown.some((s) => s.topic === id)).map(([id, name]) =>
+            el('button', { class: 'topic', 'aria-current': String(topic === id && !current), 'data-open': String(topic === id), onclick: go(`t-${id}`) }, name))),
+        el('div', { class: 'wrap pills' }, inTopic.map((s) =>
+          el('button', { class: 'tab', 'aria-current': String(current === s), onclick: go(s.id) }, s.name)))),
       el('div', { class: 'wrap' },
-        current ? section(current, read, false) : shown.map((s) => section(s, read, true)),
+        current ? section(current, read, false) : inTopic.map((s) => section(s, read, true)),
         el('div', { class: 'foot' })));
     app.querySelector('.tab[aria-current="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
   }
