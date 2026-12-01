@@ -130,6 +130,7 @@
   .digest ul { margin: 0; padding-left: 1.2em; color: var(--ink-2); }
   .digest li { margin: 3px 0; }
   .digest .note { margin: 12px 0 0; font-size: 13px; color: var(--ink-3); }
+  .compact .digest { margin-top: -8px; margin-bottom: 8px; }
   @media (max-width: 480px) { .digest { margin-left: 36px; } }
   .foot { padding: 28px 0 64px; }
   .state { padding: 72px 0; text-align: center; color: var(--ink-2); }
@@ -224,7 +225,8 @@
   }
 
   // brief: a source whose one-line summary is the point, so it shows on the overview too.
-  // The digest of an article, folded under its row in a source's full list.
+  // The digest of an article, folded under its row on the overview and in a source's
+  // full list. Its own "中文导读" line is what tells the reader a digest exists.
   function digestBlock(d) {
     return el('details', { class: 'digest' },
       el('summary', {}, '中文导读'),
@@ -243,11 +245,10 @@
           (!compact || brief) && it.excerpt && !it.digest && el('p', { class: 'lede' }, it.excerpt),
           el('div', { class: 'meta' },
             it.isNew && el('span', { class: 'tag' }, '新'),
-            it.digest && el('span', { class: 'tag' }, '有导读'),
             (it.meta || []).map((m) => el('span', {}, m)),
             it.time && el('span', {}, ago(it.time)))),
         !compact && image(it.image, 'thumb')),
-      !compact && it.digest && digestBlock(it.digest));
+      it.digest && digestBlock(it.digest));
   }
 
   function section(src, read, compact) {
