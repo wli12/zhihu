@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T01:13:25.925Z",
+ "updatedAt": "2026-12-01T01:14:01.973Z",
  "sources": [
   {
    "id": "zhihu",
@@ -7,7 +7,7 @@
    "name": "知乎",
    "sub": "热榜",
    "home": "https://www.zhihu.com/hot",
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "巴基斯坦航天员在「天宫」为何只待 5 天？他的任务定位是什么？",
@@ -26,7 +26,7 @@
      "excerpt": "",
      "meta": [
       "279万热度",
-      "157 回答"
+      "158 回答"
      ],
      "isNew": false,
      "image": "https://pic1.zhimg.com/v2-a72fe52c9bfd3797402123d107cb1182.png"
@@ -37,7 +37,7 @@
      "excerpt": "11月28日，吉林长春沙女士的救命药被跑腿放电梯，取药期间一乘梯男子将药偷走，报警找到时药已失活，沙女士发病被民警扛下楼送医。 据沙女士介绍，自己患有癫痫、糖尿病、心脏病，妈妈从外地寄来救命药，跑腿放进电梯就走了，自己立马去取，取到的前1分钟被该男子偷走，民警找了5户人家才找到。 沙女士称，男子约40岁，起初不承认偷东西，拿出监控证据才还药，袋子里还有妈妈寄的吃的，也被他吃了一半，药被放在暖气片上已经失活，吃药后癫痫和心脏病还是发作了，120斤的民警扛着140斤的自己送医，但电梯很慢，从21楼跑到18楼，发现是18楼的人卡着电梯要下去拿外卖，民警大喊“救人命”对方还卡着，非常没素质，送医后自己吸了很久氧，目前仍卧床休养，男子已被拘留，感谢民警救命之恩。https://mp.weixin.qq.com/s?__biz=MjM5MTMwNjk0MQ==&mid=2653302751&idx=5&sn=6de69b007e2a08f405b9a38c61cb8795&chksm=bcbabd5bd5703088ecc5268f4c9e00e8ef7f4f2dbf42fe178e0de2e045e5a230e5f1fefcb18c&3rd=MjM5NzM2NjUzNg==&scene=8#rd",
      "meta": [
       "266万热度",
-      "134 回答"
+      "136 回答"
      ],
      "isNew": true,
      "image": "https://pica.zhimg.com/80/v2-ac3644e660e0bafb490d32fe2a0e1f46_720w.webp?source=1def8aca"
@@ -348,7 +348,7 @@
    "name": "知乎日报",
    "sub": "今日",
    "home": "https://daily.zhihu.com/",
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "原子内部几乎全是虚空，为什么组成的物体却很实在？",
@@ -387,7 +387,7 @@
    "name": "V2EX",
    "sub": "分享创造",
    "home": "https://www.v2ex.com/go/create",
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "[开源分享] 再次推销自己写的小垃圾，可以把网页/HTML 挂载成桌面/置顶组件的 PinPage 更到了 v0.4",
@@ -489,7 +489,7 @@
    "sub": "GitHub 星数",
    "brief": true,
    "home": "https://github.com/search?q=agent+skills&type=repositories&s=stars&o=desc",
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "mattpocock/skills",
@@ -660,7 +660,7 @@
    "name": "晚点",
    "sub": "LatePost",
    "home": "https://www.latepost.com/",
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "AI 浪潮席卷汽车业，蔚来认为最重要的是 AI 原生组织",
@@ -751,7 +751,7 @@
    "name": "张小珺",
    "sub": "商业访谈录（播客）",
    "home": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962",
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的",
@@ -897,7 +897,7 @@
    "name": "阮一峰",
    "sub": "科技爱好者周刊",
    "home": "https://www.ruanyifeng.com/blog/weekly/",
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
@@ -929,7 +929,7 @@
    "name": "果壳",
    "sub": "科学人",
    "home": "https://www.guokr.com/scientific/",
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "数学已被 AI 攻陷，物理学还能撑多久？",
@@ -1030,7 +1030,7 @@
    "name": "机器之心",
    "sub": "文章库",
    "home": "https://www.jiqizhixin.com/articles",
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "开发者需要的PA长什么样？TRAE宝2.0全面升级！关机也能开发，越用越懂你",
@@ -1186,7 +1186,7 @@
    "home": "https://newsletter.semianalysis.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "网络安全星期一：新冠时刻已经到来",
@@ -1416,7 +1416,7 @@
    "home": "https://www.dwarkesh.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "AI 研究者辩论我们下一步该做什么——Daniel Kokotajlo 与 Ege Erdil",
@@ -1674,7 +1674,7 @@
    "home": "https://jack-clark.net/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "Import AI 483：Google 的自愈数据中心；自主电气工程；AI 与科学方法",
@@ -1907,7 +1907,7 @@
    "home": "https://www.interconnects.ai/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "我近期关于后训练与开放模型现状的几场演讲",
@@ -2109,7 +2109,7 @@
    "home": "https://www.chinatalk.media/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "火药时代",
@@ -2334,7 +2334,7 @@
    "home": "https://aswathdamodaran.blogspot.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
      "title": "人性弱点的代价：英伟达的“黄仁勋考验”",
@@ -2418,7 +2418,7 @@
         ]
        },
        {
-        "h": "Anthropic 股本",
+        "h": "股本结构",
         "points": [
          "IPO 将新发 801 million 股 class A 股票；另有 1026 million 股限制性股票，四年归属期，目前均未归属。",
          "期权共 1,774 million 份，行权价 $2.91，其中 1,082 million 份已归属，剩余期限八年。",
@@ -2432,8 +2432,7 @@
          "作者 11 月 2 日的估值为 $1.475 trillion，这次纳入第三季度数据，对总值影响不大。",
          "募资额由传闻的 $100 billion 下调到约 $60 billion，IPO 后股权价值相应减少 $40 billion。",
          "考虑选举结果，前五年每投入一美元资本带来的销售额从 $3 降到 $2.75，监管对利润率的拖累从 5% 升到 6%，目标利润率为 26.5%。",
-         "每股价值在 $76.46（完全摊薄）到 $90.86（基本股数）之间，作者采用期权调整后的约 $76。",
-         "文章写完后发行价定为 $83 每股，作者说按此价各项每股价值会略降。"
+         "每股价值在 $76.46（完全摊薄）到 $90.86（基本股数）之间，作者采用期权调整后的约 $76；成文后发行价定为 $83，他说各项数值会略降。"
         ]
        },
        {
@@ -2496,7 +2495,7 @@
         ]
        },
        {
-        "h": "对 Anthropic IPO",
+        "h": "IPO 影响",
         "points": [
          "选民反对数据中心，Texas 占近期新上线数据中心约三分之一，美国的数据中心增长会放慢。",
          "泄露的数字显示 Anthropic 10 月 ARR 达到 $80 billion。",
@@ -2575,14 +2574,64 @@
    "home": "https://www.construction-physics.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-01T01:13:25.925Z",
+   "updatedAt": "2026-12-01T01:14:01.973Z",
    "items": [
     {
-     "title": "The Invention Algorithm",
+     "title": "发明算法",
      "url": "https://www.construction-physics.com/p/the-invention-algorithm",
      "excerpt": "As I noted in my last essay, I increasingly think that the process of creating new technologies is usefully thought of as a search process — the would-be inventor must sift through a huge mass of possibilities and pluck out from within it t",
      "time": "2026-11-27T15:58:24.000Z",
-     "meta": []
+     "meta": [],
+     "digest": {
+      "lead": "作者把发明看作搜索过程，认为第一个里程碑几乎总是形成技术概念，即各种现象和部件如何组合出所需效果的基本想法。概念不能消除搜索，但能把不可能的搜索变成可处理的问题。",
+      "sections": [
+       {
+        "h": "概念先行",
+        "points": [
+         "Townes 的 maser、Carlson 的 Xerox 复印机、Lauterbur 的 MRI，起点都是先想出工作原理。",
+         "概念的来源不一：从目标倒推、突然闪现、从别的领域类比，或是新现象的直接推论。",
+         "有些概念早已是共识，白炽灯的概念在 Edison 之前几十年就已确立。",
+         "概念的具体程度不同，晶体管起初只有模糊想法，摆钟的概念则把细节定得很紧。"
+        ]
+       },
+       {
+        "h": "缩小搜索",
+        "points": [
+         "每种现象都有特定的触发条件，选定概念就排除了绝大部分可能的组合。",
+         "在作者的 PTOP 模型里，整体随机猜需要约 1 billion 次，逐步猜约 1,300 次，有概念指引后次数明显减少。",
+         "概念常留有空白，Lauterbur 和 Bell 当初都不知道其中某一步具体怎么实现。"
+        ]
+       },
+       {
+        "h": "知识与想象",
+        "points": [
+         "发明者的知识储备像调色板，做激光的各团队按各自专长选了玻璃、气体或红宝石路线。",
+         "人能把压缩机、电机这类成块的概念当作单个元素来组合，这与模块化的作用相同。",
+         "心理可视化能力让发明者不动手就能检验方案，Wright 兄弟因此放弃了齿轮和轴的控制方案。",
+         "1931 年《Industrial Creativity》调查了 710 名发明者，提及最多的特质依次是毅力、想象力、知识与记忆。"
+        ]
+       },
+       {
+        "h": "好概念的标准",
+        "points": [
+         "好概念所在的区域应当很可能包含可行技术，并且能快速迭代、不易困在局部最优。",
+         "David Perkins 所说的 Klondike 空间里，微调不能提示改进方向，原因是相邻方案的表现互不相关，或者地形平坦。",
+         "作者认为有了概念背后的知识，几乎总能通过实验找出方向，Shockley 的失败最终引出了点接触晶体管。",
+         "Kauffman 的 NK 模型和作者的模拟都显示，部件间耦合越多，局部最优越多，改进越慢。"
+        ]
+       },
+       {
+        "h": "寻找概念的方法",
+        "points": [
+         "Ed Boyden 的 tiling tree 和 Zwicky 的形态分析都是系统列举每个环节的所有做法。",
+         "Altshuller 的 TRIZ 认为列举会遇到组合爆炸，转而聚焦技术矛盾，用 40 条原则和矛盾矩阵来化解。",
+         "作者认为 TRIZ 混有真知、夸大的效果和咨询话术，但其中的原则值得拿来研究技术空间的性质。",
+         "他认为提出概念并不是特别卡脖子的一步，Wright 兄弟和 Edison 的主要困难都出现在概念确定之后。"
+        ]
+       }
+      ]
+     },
+     "original": "The Invention Algorithm"
     },
     {
      "title": "把技术看作一个搜索问题",
@@ -2590,6 +2639,56 @@
      "excerpt": "One of my ongoing research interests is understanding the nature of technological progress: How does new technology come into the world and improve over time?",
      "time": "2026-11-12T13:01:45.000Z",
      "meta": [],
+     "digest": {
+      "lead": "作者主张把创造新技术理解为在极大的技术空间里搜索，而信息让这种搜索变得可行。他提出 PTOP 模型，用三个逐级加复杂度的模拟来考察搜索的规律。",
+      "sections": [
+       {
+        "h": "空间有多大",
+        "points": [
+         "Matt Clancy 以 Wikipedia 列出的 272 个命名方程粗估可用现象，组合数为 2^272，超过对可观测宇宙原子数的估计。",
+         "这仍是低估，因为同样的现象可以用很多不同方式组合。",
+         "每一比特信息把搜索空间减半，发明就是收集信息、排除不可行方案的过程。",
+         "作者认为 Wright 兄弟成功，很大程度上是因为他们特别擅长收集信息。"
+        ]
+       },
+       {
+        "h": "PTOP 模型",
+        "points": [
+         "PTOP 指 Phenomena Triggered by Objects with Properties，受 Brian Arthur 把技术看作被利用的现象这一观点启发。",
+         "合适的物体带着合适的属性按正确方式排列，就会自动触发现象，现象再改变物体或产生新物体。",
+         "灯泡可以这样描述：电流、灯丝、气氛和玻璃壳依次触发焦耳热和白炽发光。"
+        ]
+       },
+       {
+        "h": "一级：模块化",
+        "points": [
+         "一级模型有 10 种物体、10 种尺寸，五个物体排成一线，有效可能性为 1 billion。",
+         "一次猜对整套设计平均要 1 billion 次，逐步搜索并锁定已成功的部分平均只要 1,300 次。",
+         "可锁定的台阶越多越容易，100 级现象的 10^200 空间平均约 10,000 次就能找到。",
+         "「必须用某物体」这类知识比「不能用某物体」排除的可能性多得多，现实中的知识多属前一类。"
+        ]
+       },
+       {
+        "h": "二级：多条路径",
+        "points": [
+         "二级模型允许一个现象有多个输入物体，同一层级也有多种现象可选，设计呈树状分支。",
+         "可行设计变多了，但不可行的更多，盲目搜索仍然行不通。",
+         "把触发了现象的组合打包成新物体再参与组合，可以积累部分解，很快找到可行技术。",
+         "在 1,000 个技术的种群里，带交叉的有性繁殖 100 多代就达到最高层级，无性繁殖 2,000 代仍未达到。"
+        ]
+       },
+       {
+        "h": "三级：性能调优",
+        "points": [
+         "三级模型里属性取值从 1 到 10，找到能用的设计很容易，把性能调到最高则要反复迭代。",
+         "这对应真实的技术开发，Edison 是在已有白炽灯的基础上调整真空度、灯丝尺寸和碳材料。",
+         "不同现象能达到的性能上限不同，要更高性能有时必须换一种现象，如灯丝从碳换成钨。",
+         "加入并行属性后，同时优化两个指标所需的迭代多得多，不同目标对应的最佳设计也不同。"
+        ]
+       }
+      ],
+      "note": "原文正文写一级模型有 10 billion 种排列，脚注更正为实际 1 billion，此处按脚注。"
+     },
      "original": "Technology as a Search Problem"
     },
     {
@@ -2598,6 +2697,54 @@
      "excerpt": "A great deal of effort has gone into understanding the regulatory burden on housing construction, and the extent to which it contributes to high housing prices.",
      "time": "2026-11-06T13:01:35.000Z",
      "meta": [],
+     "digest": {
+      "lead": "作者汇总现有研究后认为，美国建筑规范的修订使建造成本每年增加约 0.5% 到 1%，且集中在少数条款上。但多数研究只算成本不算收益，数据单薄，难以得出强结论。",
+      "sections": [
+       {
+        "h": "规范如何运作",
+        "points": [
+         "美国的建筑规范大多由州一级采纳，通常以私营机构编写的示范规范为底本，如 ICC 的 IBC 和 IRC。",
+         "IBC 每三年更新一次，各辖区跟进得更慢，Georgia 的多数规范每六年更新一次。",
+         "作者提醒，没有规范也不等于可以随意建造，保险公司、贷款机构和专业人员的法律责任会形成事实上的要求。"
+        ]
+       },
+       {
+        "h": "成本估算",
+        "points": [
+         "按 NAHB 的逐条分析，2006 年以来 IRC 的修订使新房成本增加约 $40,000，约合每年 0.5%。",
+         "Eriksen 等人研究 2012 到 2021 年 IBC 的 140 项修订，三层公寓成本累计上升 9.9%，约每年 0.8%。",
+         "NAHB 对建筑商的问卷给出每年约 1%，但这是主观估计，偏差可能较大。",
+         "最新一版 IRC 的修订合计反而降低了建造成本。"
+        ]
+       },
+       {
+        "h": "集中在少数条款",
+        "points": [
+         "Eriksen 等人算出的约 $400,000 成本增量中，$180,000 来自 2018 IBC 要求施工期间非工作时段进行火灾监视这一条。",
+         "NAHB 认定的 89 项增加成本的 IRC 修订中，近 60% 的增量来自 10 项条款。",
+         "住宅喷淋的成本差别很大，NFPA 2013 年的实测从不到 $2,000 到超过 $20,000。",
+         "州一级强制要求喷淋的地方成本明显更低，作者推测与安装经验或规模效应有关。"
+        ]
+       },
+       {
+        "h": "收益一侧",
+        "points": [
+         "NIST 2007 年对住宅喷淋的分析得出收益成本比为 2.4 到 6，收益主要来自减少火灾死亡。",
+         "National Institute of Building Sciences 2019 年的报告认为抗洪、抗风、抗震要求的收益成本比为 6 到近 12。",
+         "PNNL 对各版 IECC 节能规范的估算在略低于 2 到超过 10 之间，NAHB 对 2021 IECC 的估算则低于 1。",
+         "多层公寓的双楼梯要求使建筑成本增加 6–13%，而安全收益很小或没有。"
+        ]
+       },
+       {
+        "h": "结论与局限",
+        "points": [
+         "Census Bureau 的恒定质量价格指数不计入规范带来的安全改进，建筑业生产率可能因此被系统性低估。",
+         "作者判断节能、抗风、抗震等要求的收益很可能超过成本，双楼梯这类条款则几乎肯定成本高于收益。",
+         "他建议用 AI 模型对整部建筑规范逐条做成本收益分析。"
+        ]
+       }
+      ]
+     },
      "original": "How Do Building Codes Affect the Price of Housing?"
     },
     {
