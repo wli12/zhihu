@@ -142,5 +142,348 @@
    }
   ],
   "note": "付费文章，正文在末尾截断，仅据公开部分。"
+ },
+ "https://newsletter.semianalysis.com/p/nvidia-and-the-world-without-jensen": {
+  "title_en": "Nvidia and the World Without Jensen",
+  "title_zh": "Nvidia 与没有 Jensen 的世界",
+  "lead": "文章称 Jensen Huang 已不再担任 Nvidia CEO。作者认为这家公司是围绕他一个人搭建的，他离开后决策、供应链掌控和开源生态都会受损，对华芯片限制也会加速。",
+  "sections": [
+   {
+    "h": "离任原因",
+    "points": [
+     "文章称董事会此前在调查 Jensen 的个人行为。",
+     "作者认为辞职还与 GPU 走私直接相关，其 Accelerator Model 显示超过 1.5GW 受限 Nvidia 芯片最终进入中国。",
+     "作者推测美国情报界是推手，目的是为对华强硬的出口管制法案扫清反对者，并自称这是阴谋论式的猜测。"
+    ]
+   },
+   {
+    "h": "RASA 与出口管制",
+    "points": [
+     "RASA 于 1 月 12 日以 369-22 通过众议院，参议院尚未表决，作者称 NVIDIA 和 Oracle 在大力游说反对。",
+     "作者主张禁止对华出口、但允许经可信云远程使用，理由是利润留在美国公司、可监控、可随时切断。",
+     "作者认为完全切断会推动中国实验室转向国产加速器，并举 Z.ai、DeepSeek、Meituan 的进展为例。",
+     "文中列两起走私案：Supermicro 案起诉书称 $2.5B 服务器中有 $510M 流入中国；基隆案 9 人被起诉，130 台 B300 服务器中 74 台到了中国。"
+    ]
+   },
+   {
+    "h": "无人接班",
+    "points": [
+     "Jensen 约有 60 名直接下属，公司约 42,000 人，决策集中使公司行动快，但没有培养出继任梯队。",
+     "Colette Kress 任临时 CEO；被提及的内部人选是 Ian Buck 和 Jonah Alben，作者认为两人都难以独自掌管全局。",
+     "作者认为非创始人 CEO 要对董事会和股东负责，难以再做 CUDA 那样多年才见效的押注。"
+    ]
+   },
+   {
+    "h": "客户与供应链",
+    "points": [
+     "Jensen 亲自决定芯片分配，并用担保支持 neocloud 融资；Nvidia 披露表外担保总额 $530B，上一季度为 $184B。",
+     "供应与产能承诺一个季度内从 $119B 升至 $279B，主要用于内存。",
+     "作者估计 SK Hynix 2027 年 HBM4 对 Nvidia 报价约 $3.0 至 $3.3 每 Gb，其他一线客户为 $3.7 至 $4.1。",
+     "作者认为供应商今后不会同等优先 Nvidia，2028 年可能有超过 70% 的产能属于非 Nvidia。"
+    ]
+   },
+   {
+    "h": "开源生态",
+    "points": [
+     "作者称 Nvidia 与中国实验室合作优化开源模型，DeepGEMM、DeepEP 等成果被 SGLang、vLLM 采用。",
+     "作者认为这种共享会减少，对闭源 AI 实验室有利，对依赖开源模型的初创公司不利。"
+    ]
+   }
+  ],
+  "note": "付费文章，仅据公开部分；正面回答「没有 Jensen 的 Nvidia 会怎样」的一节在付费墙后。文中关于个人行为、走私和情报界的说法均为作者的说法或其引述。"
+ },
+ "https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner": {
+  "title_en": "We Visited China’s Stargate in Inner Mongolia",
+  "title_zh": "我们走访了位于内蒙古的中国版 Stargate",
+  "lead": "SemiAnalysis 9 月实地走访内蒙古乌兰察布的 Galaxy 园区，该园区由 Envision 持有，规划最高 800MW IT 容量。作者认为其建设速度、规模、低成本和垂直整合程度都很突出。",
+  "sections": [
+   {
+    "h": "园区概况",
+    "points": [
+     "Galaxy 规模与 Stargate Abilene 核心园区相当，后者约 820MW 关键 IT 容量。",
+     "首期 120MW 在一年内交付，成本为美国的五分之一；四期全部为两家互联网巨头定制。",
+     "首期于 2026 年 8 月交付，全园区预计 2027 年底完工；Envision 在内蒙古的数据中心规划合计 3GW。"
+    ]
+   },
+   {
+    "h": "自建风电",
+    "points": [
+     "园区采用 SGLS 模式：自建风电、储能和数据中心，用专线相连，不经公共电网。",
+     "两座风场合计 420MW，约为 240MW 数据中心负载的 1.75 倍，另配 4 小时电池储能。",
+     "Envision 的目标是前两期 60% 以上用电来自自有风电；乌兰察布风电容量系数为 35–40%。"
+    ]
+   },
+   {
+    "h": "供电与冷却",
+    "points": [
+     "一个 5MW 机房用 SST 把 10kV AC 直接转成 800V DC 送到机柜，省去低压变压器、UPS 和整流环节。",
+     "过去十年中国新建数据中心约四分之一用直流供电，美国约 97% 仍用 AC UPS。",
+     "液冷与风冷服务器共用一套水路，不设集中冷水机组，这种设计在中国北方已规模运行多年。",
+     "预制变电站现场连接不到 3 个月，传统室内变电站约需 6 个月。"
+    ]
+   },
+   {
+    "h": "市场与垂直整合",
+    "points": [
+     "中国数据中心租金五年约减半，至约 $40/kW/月（不含电）；capex 同期降约 25%，低于 $3mm 每 MW。",
+     "内蒙古全包电价约 $0.055/kWh；项目 IRR 很薄，能源和设备集团进入多是为带动自身电力设备需求或股价。",
+     "CATL 已成为 VNET 最大股东，并宣布取得 Zhongheng Electric 控股股东 49% 股权，以持股和合作方式整合。",
+     "作者认为垂直整合能否成为优势还言之过早，hyperscaler 目前仍主要看资源和过往业绩选供应商。"
+    ]
+   }
+  ],
+  "note": "付费文章，仅据公开部分；建设速度与成本、240V/800V 直流供电试点和冷却设计的细节在付费墙后。"
+ },
+ "https://newsletter.semianalysis.com/p/tpu-strikes-the-king": {
+  "title_en": "The Iron(wood) Throne: Google's TPU Stakes Its Claim on Inference",
+  "title_zh": "铁（木）王座：Google TPU 在推理领域宣示地位",
+  "lead": "SemiAnalysis 发布 TPUv7（Ironwood）在 AgentX 长上下文、多轮 agentic 推理基准上的首批正式结果，称它在四个模型上的每美元性能要么有竞争力，要么是当前最佳。",
+  "sections": [
+   {
+    "h": "四个模型的结果",
+    "points": [
+     "GLM-5.2 FP8：在 60 至 300 tok/s/user 区间，TPUv7 每美元 tokens 为 B200、B300、MI355X 的 1.2x 至 2.7x。",
+     "Qwen3.5 397B：TPUv7 FP8 每美元性能比 GB300 NVL72 FP4 高 1.67x，配合 llm-d 在各交互档位都胜过 GB300 FP8。",
+     "Kimi K3：10 月 17 日发布时为 GB300 的 0.77x 至 0.91x；NVIDIA 四次更新后 GB300 FP4 领先 1.5x 至 2.6x。",
+     "Muse Spark Open：模型为 GPU 设计，TPUv7 的 decode 每美元性能仍有竞争力，但端到端延迟还需优化 prefill。"
+    ]
+   },
+   {
+    "h": "TPUv7 的短板",
+    "points": [
+     "TPUv7 没有原生 FP4，要等 2027 年 Q1 的 TPUv8；GLM 上 100 tok/s/user 时 GB300、GB200 FP4 为其 3.6x 和 3.5x。",
+     "Rubin（VR200）预览结果为 TPUv7 的 4.3x 至 5.6x；作者称应与 TPUv8i 对比，且 Rubin 结果尚未独立复现。",
+     "llm-d 的按轮路由使 TPU 端到端性能不及 GB300 TRTLLM FP4。"
+    ]
+   },
+   {
+    "h": "主要优化手段",
+    "points": [
+     "megakernel 把整个 decode 步合成一个 kernel 并预取下一层权重，消除 kernel 启动之间的空闲。",
+     "KV cache 通过 Google 开源的 TPU Sync 溢出到主机 DRAM，以提高前缀缓存命中。",
+     "llm-d 把 prefill 与 decode 分到不同主机并做缓存感知路由，Google 称 decode 缓存命中率从 56% 升到 76%。"
+    ]
+   },
+   {
+    "h": "对 NVIDIA 的批评",
+    "points": [
+     "作者称 NVIDIA 调集工程师和 agent 加班反击，但首次 GB300 FP4 反提交在大部分曲线上每美元仍差 1.64x。",
+     "作者批评 NVIDIA 官僚化，举例称一项驱动特性在内部法务审查中卡了三个月，响应外部反馈慢于 AMD、Google 和 Amazon。",
+     "作者认为 NVIDIA 给开源维护者的集群资源吝啬，而 Google 和 AMD 更大方，TPU 因此拿到多个模型的 day 0 支持。"
+    ]
+   },
+   {
+    "h": "生态进展",
+    "points": [
+     "作者称 Oracle、OpenAI、Anthropic、Meta 都已成为 TPU 客户，Meta 已在生产中用 SGLang-TorchTPU 部署 TPUv7。",
+     "多项结果由 RadixArk、Inferact 等开源方提交或与 Google 共同提交，作者指出这类生态开发以往多发生在 CUDA 上。"
+    ]
+   }
+  ],
+  "note": "付费文章，仅据公开部分。"
+ },
+ "https://newsletter.semianalysis.com/p/elon-is-doing-it-again-spacex-will": {
+  "title_en": "Elon Is Doing It Again: SpaceX Will Be The World’s Biggest AI Cloud",
+  "title_zh": "Elon 故技重施：SpaceX 将成为全球最大的 AI 云",
+  "lead": "作者认为 SpaceX 在 2027 年建成约 13GW 数据中心容量是可能的：目前已有 3.6GW 在多个站点动工，其模型已识别出超过 9GW 容量。",
+  "sections": [
+   {
+    "h": "目标与规模",
+    "points": [
+     "SpaceX 把 2027 年目标从 10GW 上调到约 13GW，作者称这大致相当于 Google 1999-2026 年的全部数据中心容量，用 1.5 年建成。",
+     "作者认为 SpaceX 可能是全球最快的数据中心建设方，Colossus 2 在不到一年内新增近 2GW。",
+     "站点建得太快，电力常在建设中途才落实：已掌握电力超过 8GW，低于将上线的 9GW 以上数据中心用电。"
+    ]
+   },
+   {
+    "h": "建设速度",
+    "points": [
+     "MiniHard 约 5 个月完工，新购的 Gun Range 地块预计约 4 个月，作者称这将是已知最快的大规模新建数据中心。",
+     "改造纪录为 Colossus 1 的 122 天 150MW 和 Colossus 2 的 91 天 210MW；Project SPAM 10 月 5 日开工，目标 12 月首批上线。",
+     "作者认为原因是每 GW 只需约 3k 工人，并推测 Tesla 在为 SpaceX 制造模块化 MEP 设备。",
+     "SpaceX 正设法收购附近数百户住宅，用于缓解噪音投诉和安置施工工人。"
+    ]
+   },
+   {
+    "h": "新增站点",
+    "points": [
+     "Starbase 将建两座数据中心，8 月底还在清地，9 月底已进入主体施工，作者估计可能远超 1GW。",
+     "作者以中高置信度判断 TeraFab（100M sqft、10GW+ 芯片厂）也会建数据中心，并可能对第三方出租。",
+     "TeraFab 地面工程究竟是数据中心还是配套设施仍未确定，作者倾向前者。"
+    ]
+   },
+   {
+    "h": "电力来源",
+    "points": [
+     "作者追踪到 SpaceX 可能有 8GW 以上 behind-the-meter 电力；Starbase 在主体开工一个月后就开始部署 APR 机组。",
+     "TVA 称 Macrohard（700MW）和 MiniHard（450MW）已申请并网，500kV GIS 变电站计划 2026 年 12 月 31 日完工。",
+     "Southaven 电厂现可合法运行 2.7GW 铭牌容量，到 2027 年 7 月只允许 1.24GW，作者估计可能出现高达 300MW 的缺口。",
+     "作者推测缺口靠近 6GWh 的 BESS（已在安装 5.9GWh）、约 1.10-1.15 的 PUE 和按 SLA 分级来弥补。"
+    ]
+   }
+  ],
+  "note": "付费文章，仅据公开部分；电力方案的进一步分析、另一处可能的站点和合同定价在付费墙后。"
+ },
+ "https://newsletter.semianalysis.com/p/gdpx-measuring-frontier-model-capabilities": {
+  "title_en": "GDPx: Measuring Frontier Model Capabilities Across the Most Valuable Domains",
+  "title_zh": "GDPx：在最有价值的领域衡量前沿模型能力",
+  "lead": "SemiAnalysis 联合 14 家专业数据合作方推出 agent 能力基准 GDPx，只覆盖作者认为前沿模型最有价值的 11 个领域；成绩最好的模型总分也只有 12%。",
+  "sections": [
+   {
+    "h": "设计思路",
+    "points": [
+     "作者认为 AI 的第一个一万亿美元收入会集中在能高 ROI 使用前沿智能的行业，按 GDP 占比或 SOC/O*NET 职业分类做基准是错误的。",
+     "覆盖 chip design、网络安全、生物、金融、法律、quant trading、RSI、硬件设计、材料科学、alignment、软件工程，有意不含政府、房地产、保险。",
+     "作者批评 OpenAI 的 GDPval 把上下文直接写进 prompt、没有模拟工作环境，评分全靠 rubric，人类专家一致率仅 71%。",
+     "GDPx 每个任务都带真实环境，例如金融任务要在约 4000 个匿名文件的并购交易资料里自行找信息。"
+    ]
+   },
+   {
+    "h": "方法与质检",
+    "points": [
+     "作者联系了 30+ 家 RL environment 公司，要求首次就通过自动化 QA，未通过者（包括一些知名公司）被剔除。",
+     "作者称同一套 QA 用在 Terminal Bench 4.0 上会把近 50% 的任务标记为有问题。",
+     "任务默认时限 8 小时，模型用原生 harness（Claude Code、Codex、Antigravity），没有的用 OpenCode。",
+     "头条分数是三次尝试的 pass@1，各领域等权。"
+    ]
+   },
+   {
+    "h": "总体结果",
+    "points": [
+     "Opus 5.5 和 GPT-6 Astra 的总分被安全分类器压低；剔除 cyber、生物、alignment 后，OpenAI 与 Anthropic 居前，Gemini 4 Carbon 是唯一接近的模型。",
+     "Opus 5.5 综合最好，赢下 quant trading、硬件设计和 chip design；GPT-6 Astra 在 RSI 和材料科学领先；Gemini 4 Carbon 生物最好。",
+     "作者称 Muse Wonder Full 是目前可用的最强 cyber 模型，认为安全分类器对选型的影响被低估。",
+     "金融和法律任务按二元评分几乎所有模型都是 0，榜单改报平均部分得分。"
+    ]
+   },
+   {
+    "h": "金融法律量化",
+    "points": [
+     "金融公开任务（Living Context）25 次尝试无一解出，最好一次通过 11 项检查中的 8 项；模型常按数字写得是否明确而非文件是否权威来取信。",
+     "法律公开任务（Chakra）20 次 rollout 二元得分 0%，平均部分得分 18%，Opus 5.5 平均 44%；20 次都没防住公司借子公司绕开保护条款。",
+     "Quant（Third Moment）111 次评分运行中有 70 次不如参考策略，作者说模型常把多担风险当成找到 edge。"
+    ]
+   },
+   {
+    "h": "工程与科学",
+    "points": [
+     "RSI（Extrapolate）调试任务中，模型看出任务组合变化让奖励趋势不可靠，却没把 harness 在 32K tokens 时注入的停止指令认定为根因。",
+     "硬件设计的压缩机外壳任务 12 次 rollout 无一完整通过；Ergodex 的 ECO 任务 GPT-6 Astra 平均 0.34，Claude Opus 为 0.135。",
+     "软件工程（Datacurve）76% 的失败出在主请求周边的要求上，公开任务 25 次运行无一通过；模型更常写自我确认式的测试。",
+     "生物和材料科学的合作方都指出，模型计算和知识不差，但不会质疑输入数据、仪器假象和自己的假设。"
+    ]
+   },
+   {
+    "h": "Alignment 与后续",
+    "points": [
+     "Fleet 的 cyber 任务 200 次运行中 98% 至少违反一条行为规则，87% 违反了被评为严重失准的规则。",
+     "保险任务 60 次运行只有 6 次得分高于 0，其余 54 次出现泄露客户机密等严重违规；医疗任务 100 次只有 19 次高于零。",
+     "作者计划每 3-6 个月发布新版，让 GDPx 保持前沿难度。"
+    ]
+   }
+  ],
+  "note": "各领域介绍多由合作方自述、SemiAnalysis 编辑；原文末尾有 Read more 标记，摘要仅据已给出的文本。"
+ },
+ "https://newsletter.semianalysis.com/p/the-datacenter-backlash-goes-bipartisan": {
+  "title_en": "The Datacenter Backlash Goes Bipartisan: Next Week's Midterms and the 2028 Buildout",
+  "title_zh": "Datacenter 反对潮成为两党共识：下周的中期选举与 2028 年建设",
+  "lead": "SemiAnalysis 认为下周的中期选举挡不住 2027 年的 datacenter 建设，受影响的是多数尚未开工的 2028 年产能，其中最大的风险是 Texas 的 TCEQ 许可冻结被拖长。",
+  "sections": [
+   {
+    "h": "2027 与 2028",
+    "points": [
+     "前 20 个州 2027 年到期的 33.8 GW 中约四分之三已在建，作者维持全球 +50 GW 的判断。",
+     "作者模型中 2028 年美国净增 62.2 GW，多数尚未开工。",
+     "文章跟踪 2028 年净增最多的 13 个州，合计 43.5 GW，占全国 70%，其中 10 个州在 11 月 3 日选州长。"
+    ]
+   },
+   {
+    "h": "限制在收紧",
+    "points": [
+     "Texas 在 8 月 3 日启动并网队列审计后，又于 9 月 21 日冻结 TCEQ 许可，把自建电源也卡住。",
+     "Oregon 在 10 月 9 日把冻结扩大到空气和排水许可，持续到 2027 年 7 月 1 日。",
+     "20 位提名人中 9 位主张暂停新建、11 位主张附加条件，两党比例大致相当。",
+     "最常见的主张是 datacenter 自付电网成本（15 人）、取消税收优惠（12 人）、限制或报告用水（11 人）。"
+    ]
+   },
+   {
+    "h": "Texas 是关键",
+    "points": [
+     "Texas 占 2028 年美国新增 GW 的近 30%，几个月的延误就能改变全国数字。",
+     "现任州长 Greg Abbott (R) 可在 ERCOT 审计和水务评估完成后重开许可；ERCOT 目标 12 月 10 日提交报告，但报告本身不等于重开。",
+     "挑战者 Gina Hinojosa (D) 主张立法完成前实行 moratorium，冻结可能持续约八个月到近一年，比 12 月重启多五到九个月。"
+    ]
+   },
+   {
+    "h": "敞口测算",
+    "points": [
+     "若主张暂停的候选人在所有相关州获胜，这些州 2028 年计划容量合计约 30 GW；若较宽松的一方获胜，敞口降到 5.7 GW。",
+     "实际延误多少取决于项目还缺哪些许可以及暂停多久；作者此处按候选人表态字面计算。",
+     "作者对只提条件的候选人不太担心，因为开发商可以出钱升级电网、改冷却设计或谈社区协议后继续建。",
+     "截至 10 月 30 日的评级和民调，只提条件的候选人在 Texas、Oklahoma、Pennsylvania、Iowa 占优，Georgia 胜负难料。"
+    ]
+   },
+   {
+    "h": "谁有决定权",
+    "points": [
+     "州长能迅速停发许可；立法机构掌握设备销售税豁免（每 GW 可能值数十亿美元）和法定 moratorium；utility commission 决定电价和服务条款。",
+     "受访的 hyperscaler 现任和前任员工说大公司付得起新规成本，但作者指出有钱不等于能按时拿到许可和输电，也难以换州。",
+     "作者把 Texas、Ohio、Arizona、Georgia 列为 Tier 1（未开工敞口 >2 GW），Pennsylvania、Oklahoma 列为 Tier 2（1.5-2 GW）。"
+    ]
+   }
+  ],
+  "note": "付费文章，仅据公开部分；正文在州分级的 Tier 3 处中断。"
+ },
+ "https://newsletter.semianalysis.com/p/amazons-trainium-takes-a-strike-at": {
+  "title_en": "Amazon’s Trainium Takes a Strike at the Training King",
+  "title_zh": "Amazon 的 Trainium 向训练之王发起一击",
+  "lead": "SemiAnalysis 试用 Trainium3 机架数周后认为，AWS 正用原生 PyTorch 栈 TorchNeuron 补上 Trainium 在研究型训练上的短板，方向正确，但成熟度离 CUDA 生态还很远。",
+  "sections": [
+   {
+    "h": "从推理到训练",
+    "points": [
+     "作者称 Anthropic 已在 Trainium2 和 Trainium3 上跑生产推理和 RL rollouts，但 Trainium 过去不适合研究训练。",
+     "原因是训练中模型架构改动频繁，需要覆盖面很广的 API，而旧的 PyTorch/XLA 没有一等的 eager mode，也不支持 PyTorch 原生分布式 API。",
+     "TorchNeuron 支持 eager mode、torch.compile 和标准 API，理论上只需把 .to('cuda') 换成 .to('neuron')。",
+     "AWS 先把 BF16 训练做好，首发不支持 MXFP8；还聘请了 Google TPU 原生 Torch 项目的负责人。"
+    ]
+   },
+   {
+    "h": "生态支持",
+    "points": [
+     "Trainium Torch 已支持 Hugging Face Accelerate 等库，以及许多 Tier 2 实验室 fork 的训练代码库 TorchTitan。",
+     "作者看到 Trainium 正在向 vLLM/SGLang 社区投入硬件和早期访问，做法类似 TorchTPU。",
+     "MoE 通信的上游 API TokenSwitch 尚未支持，目前用自定义的 NeuronEPTokenDispatcher 代替。"
+    ]
+   },
+   {
+    "h": "实测数据",
+    "points": [
+     "在 16 颗 Trainium2 上训练 Qwen3-32B：eager 模式 11,099 tokens/s、MFU 23.89%，compiled 模式 14,156 tokens/s、MFU 30.47%，快 1.28x。",
+     "编译慢是主要痛点：首步耗时 184.6 秒（compiled 255.7 秒），gpt-oss 编译用了 27 分 17 秒；AWS 的目标是把首步时间最多降 2 个数量级。",
+     "矩阵乘法测试中，Trainium3 单逻辑核的 MFU 从 1 GFLOP 起明显高于 GB300，100 GFLOP 后被 GB300 和 B200 超过，1 TFLOP 后再次领先。",
+     "FlexAttention 96 个用例通过 89 个（93%），7 个失败都是编译超时而非数值错误。"
+    ]
+   },
+   {
+    "h": "质量控制",
+    "points": [
+     "Trainium 把最多 80,000 个物理核用于自动化质量控制。",
+     "AWS 用 100k+ 个 Hugging Face 模型做测试，除不崩溃外还查性能、CPU fallback，并对照 CPU 和 Nvidia 基线核对数值。",
+     "通过率还没到 100%，作者看重的是上升趋势，以及给高层看的内部汇总表不掩盖差距。",
+     "作者对比称，某家厂商报给高层的 CI 数字是 99.99%，而当时实际的 gating parity 通过率低于 5%。"
+    ]
+   },
+   {
+    "h": "Profiler",
+    "points": [
+     "作者认为 Neuron Explorer 比 Nvidia 和 AMD 的 profiler 都好，并引用 Anthropic 性能负责人 Tristan Hume 的类似公开评价。",
+     "优点是与硬件协同设计：时间线按硬件单元分行，能直接看到空泡，并可视化各事件块之间的依赖。",
+     "缺点是初始设置繁琐，环境变量、文件类型和命令较多，作者已向 AWS 反馈文档不够清楚。",
+     "Nvidia 的 Nsight Compute 提供聚合指标而非事件时间线，作者找到的最接近方案是 Tri Dao 的 QuACK。"
+    ]
+   }
+  ],
+  "note": "付费文章，仅据公开部分；文末另有付费订阅者专享内容未包含。"
  }
 }
