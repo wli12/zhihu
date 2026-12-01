@@ -235,13 +235,17 @@ const sources = await Promise.all(SOURCES.map(async ({ fetch: run, ...info }) =>
 if (!sources.some((s) => s.updatedAt === now)) throw new Error('every source failed');
 
 // Topic of each source, for the page's top navigation. The page lists the topics in
-// its own order; a source missing here lands in the last one.
+// its own order; within a topic, sources appear in the order written here. A source
+// missing from this table lands in 'life', after the listed ones.
 const TOPIC = {
-  jiqizhixin: 'ai', zhangxiaojun: 'ai', semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai', interconnects: 'ai', chinatalk: 'ai', ruanyifeng: 'ai',
+  zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life',
+  ruanyifeng: 'ai', zhangxiaojun: 'ai', jiqizhixin: 'ai', semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai',
+  interconnects: 'ai', chinatalk: 'ai',
   latepost: 'biz', damodaran: 'biz', 'construction-physics': 'biz',
   v2ex: 'share', skills: 'share',
-  zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life',
 };
+const position = (id) => { const i = Object.keys(TOPIC).indexOf(id); return i < 0 ? Infinity : i; };
+sources.sort((a, b) => position(a.id) - position(b.id));
 for (const src of sources) src.topic = TOPIC[src.id] ?? 'life';
 
 // ---- Chinese titles for the English feeds ----
