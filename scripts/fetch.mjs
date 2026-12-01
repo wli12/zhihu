@@ -248,15 +248,27 @@ for (const src of sources) src.topic = TOPIC[src.id] ?? 'life';
 // Translated by hand: translations/titles.json maps an English title to its Chinese
 // title; translations/semianalysis.json is an earlier batch that also carries a
 // Chinese summary. A post in neither file is shown in English.
+// Reading digests (导读): Chinese summaries of individual articles, written by hand and
+// kept in digests/<source id>.json, keyed by article URL. Each has a lead, sections of
+// points, an optional note and the title's translation.
+async function digests(id) {
+  try { return JSON.parse(await readFile(resolve(HERE, 'digests', `${id}.json`), 'utf8')); } catch { return {}; }
+}
+
 async function translate() {
   const read = async (name) => JSON.parse(await readFile(resolve(HERE, 'translations', name), 'utf8'));
   const titles = await read('titles.json');
   const withSummary = await read('semianalysis.json');
   let missing = 0;
   for (const src of sources.filter((s) => s.english)) {
+    const byUrl = await digests(src.id);
     for (const it of src.items) {
       const en = it.original ?? it.title;
-      const zh = withSummary[en] ? { title: withSummary[en][0], excerpt: withSummary[en][1] } : titles[en] && { title: titles[en] };
+      const digest = byUrl[it.url];
+      if (digest) it.digest = { lead: digest.lead, sections: digest.sections, note: digest.note || undefined };
+      const zh = withSummary[en] ? { title: withSummary[en][0], excerpt: withSummary[en][1] }
+        : titles[en] ? { title: titles[en] }
+        : digest?.title_zh && { title: digest.title_zh };
       if (zh) Object.assign(it, { title: zh.title, excerpt: zh.excerpt ?? it.excerpt, original: en });
       else { it.title = en; delete it.original; missing++; }
     }

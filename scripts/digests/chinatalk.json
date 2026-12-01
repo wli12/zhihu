@@ -1,0 +1,144 @@
+{
+ "https://www.chinatalk.media/p/the-gunpowder-age": {
+  "title_en": "The Gunpowder Age",
+  "title_zh": "火药时代",
+  "lead": "历史学者 Tonio Andrade 在著作出版十周年之际重述其论点：中国火药军事技术随国家间竞争的强弱而起落，欧洲的崛起并非必然。几位主持人把这一框架用于乌克兰战争和美军改革。",
+  "sections": [
+   {
+    "h": "书的论点",
+    "points": [
+     "Andrade 说该书回应 Geoffrey Parker 等人的军事革命论，即欧洲在纪律、枪炮、舰船、要塞四方面占优。",
+     "他认同竞争性国家体系催生战力，但指出中国也有长期多国并立的阶段，军事技术正是在这些时期进步最快。",
+     "他用火药武器的扩散作为军事效能的代理指标，并反驳中国只把火药用于烟花的说法。"
+    ]
+   },
+   {
+    "h": "从纵火到枪炮",
+    "points": [
+     "Andrade 说早期配方重在纵火，经 fire arrows、火箭、fire lance，历经多年战争才转向用单发弹丸的动能杀伤。",
+     "1400s 欧洲发展出大炮，中国则专注步兵火器和轮流射击的纪律；他认为后者依赖常备军和长期经费。",
+     "Qi Jiguang 把火枪装填步骤编成歌诀，Andrade 视之为操典确实被用于训练的证据。"
+    ]
+   },
+   {
+    "h": "明能学清不学",
+    "points": [
+     "明军 1521、1522 年在 Guangzhou 附近击败葡萄牙人后，十年左右就把葡式火炮运到 2,500 英里外的北方边境。",
+     "清帝收到 flintlock 只用于打猎；Andrade 归因于清约 1720 年起已无外部威胁，转而优先政权稳定。",
+     "1894 年对日战争中，朝廷担心 Li Hongzhang 坐大，只让他以两支主力舰队之一迎战，Andrade 认为这是失败原因。"
+    ]
+   },
+   {
+    "h": "体系与乌克兰",
+    "points": [
+     "Andrade 说到 19 世纪晚期，追赶必须引进机床、制度和科学的整套体系，他称之为 science-technology-war super-complex。",
+     "Bryan Clark 认为乌克兰战场创新快，是因为双方都处于存亡之战且技术基线接近。",
+     "Justin McIntosh 说美国缺少吸收乌克兰经验的 whole-of-government 做法，并引 Jack Shanahan 称美国面临的是 complacency crisis。",
+     "Andrade 认为基层创新容易、中央结构因既得利益难改，美国目前缺乏推动军队大改的紧迫感。"
+    ]
+   },
+   {
+    "h": "AI 与史学研究",
+    "points": [
+     "Andrade 说近两年研究方式完全改变，他用 Claude 查询 GLOBALISE 项目机器转录的 Dutch East India Company 档案。",
+     "他认为模型检索很快，但把材料整合成著作仍需人长期持续投入。"
+    ]
+   }
+  ],
+  "note": ""
+ },
+ "https://www.chinatalk.media/p/the-remote-access-rule-will-slow": {
+  "title_en": "The Remote Access Rule Buys Six Months of Compute Lead",
+  "title_zh": "远程访问规则换来六个月的算力领先",
+  "lead": "作者认为 BIS 于 11 月 16 日发布的租用算力规则若严格执行，到 2028 年底可把中国前沿算力推迟约六个月，但 Commerce 是否执行尚不确定。",
+  "sections": [
+   {
+    "h": "规则内容",
+    "points": [
+     "海外数据中心若让中国公司使用超过约 760 H100 的算力，向其供应芯片需要许可，覆盖 Hopper 和 Blackwell 级芯片。",
+     "现有供应商须在九十天内取得许可；运往 Indonesia、Malaysia、Singapore、Thailand、Brazil 的先进 AI 芯片也需许可。",
+     "规则同时关闭 Foundry Due-Diligence (FDD) 自我认证漏洞，但暂未覆盖美国境内的数据中心。"
+    ]
+   },
+   {
+    "h": "中国的依赖程度",
+    "points": [
+     "作者模型估计远程访问约占中国算力供给的五分之一，占可用于前沿训练算力的三分之一，约合 1.2 million H100。",
+     "Epoch 追踪的与中国租户相关的海外算力约 94% 在 Johor 的三处站点，其余大多在 Oracle 的 Batam 站点。"
+    ]
+   },
+   {
+    "h": "效果与漏洞",
+    "points": [
+     "中心估计规则有效覆盖约 55%，中位结果推迟约六个月，中间半数结果为四到九个月。",
+     "规则每多拦住 10 个百分点的租用算力，到 2028 年底多推迟一个多月。",
+     "作者指出两处风险：commercial recommender systems 豁免的解释权在 BIS，以及 Megaspeed 这类中间商渠道的泄漏。"
+    ]
+   },
+   {
+    "h": "成本与中国反应",
+    "points": [
+     "作者估计美国运营商每年少收约 $0.5-1 billion，外国运营商约 $2.5 billion，腾出的集群数月内可转租。",
+     "作者不认同规则会额外刺激国产芯片，理由是产量受晶圆厂产能、良率和高带宽内存限制，而非意愿。",
+     "MOFCOM 表示将采取反制；作者认为规则可能让自给自足强硬派占上风，但差距拉大后北京也可能放行香港仓库的芯片或报复。"
+    ]
+   },
+   {
+    "h": "执行存疑",
+    "points": [
+     "BIS 明年预算申请近乎翻倍至 $450 million，可增加近 290 名人员，Senate 的建议约为 $415 million。",
+     "规则由 Treasury 和 National Security Council 起草；New York Times 报道 Lutnick 曾推动一个窄得多的版本。",
+     "11 月 23 日 Nvidia 董事会让 Jensen Huang 复职，Trump 称是他说服了董事会，作者视之为执行前景的不利信号。"
+    ]
+   }
+  ],
+  "note": ""
+ },
+ "https://www.chinatalk.media/p/jensen-returns": {
+  "title_en": "Jensen Returns",
+  "title_zh": "Jensen 归来",
+  "lead": "Nvidia 董事会在 Jensen Huang 辞职十一天后一致投票让他复职，并称收到美国政府高层的意见。Chris McGuire 和 Peter Harrell 认为此举由股市下跌驱动，使出口管制能否执行更成疑问。",
+  "sections": [
+   {
+    "h": "复职的交换条件",
+    "points": [
+     "Harrell 推测 Trump 可能许诺赦免或宽松和解以了结过往违规，也可能对未来的出口许可作出承诺。",
+     "他指出出口管制违规的追诉时效为五年，若只是搁置调查，下任总统可以重启。",
+     "McGuire 说 DOJ 调查远未完成；针对 Nvidia 的调查共四项，国会和媒体的调查不会停。"
+    ]
+   },
+   {
+    "h": "股价驱动政策",
+    "points": [
+     "McGuire 认为上周的抛售促成了这一决定，但股价本会自行反弹，复职反而会带来更多波动。",
+     "Harrell 说提振股市是 Trump 的核心目标；Trump 在 CNBC 表示芯片经东南亚公司转往中国不是 Jensen 的错。",
+     "Harrell 称总统直接选定美国市值第二或第三大公司的 CEO，是 American state capitalism 的体现。"
+    ]
+   },
+   {
+    "h": "国会的局限",
+    "points": [
+     "McGuire 说 AI Overwatch Act、MATCH Act 和 RASA 各有针对，但都不禁止向 Megaspeed 这类公司发放许可。",
+     "他认为若无法信任 Commerce，就需要立法强制在特定情形下拒绝许可，这可能要等下届国会。",
+     "Harrell 担心 BIS 大量发放许可，使上周的远程访问规则名存实亡。"
+    ]
+   },
+   {
+    "h": "披露与实体清单",
+    "points": [
+     "McGuire 介绍 Brian Mast 公布的许可数据：30% 的芯片流向被 Department of War 认定为中国军事公司的企业。",
+     "录制期间 Commerce 把 Megaspeed 列入 Entity List；McGuire 初读后说似乎未附加 foreign direct product rule，若属实则列名没有实际作用。",
+     "Harrell 认为列名的时机像是让 Megaspeed 充当替罪羊。"
+    ]
+   },
+   {
+    "h": "后续走向",
+    "points": [
+     "Harrell 说本届政府高度自上而下，Bessent 和 Rubio 针对 Lutnick 的动作没有成功，压力只能来自国会。",
+     "McGuire 预计国会监督会升级，六个月后回看此事只会显得更严重；Harrell 对共和党人的反对力度不乐观。"
+    ]
+   }
+  ],
+  "note": ""
+ }
+}

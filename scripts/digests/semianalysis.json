@@ -1,0 +1,146 @@
+{
+ "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment": {
+  "title_en": "Cybersecurity Monday: The COVID Moment Is Here",
+  "title_zh": "网络安全星期一：新冠时刻已经到来",
+  "lead": "作者认为网络安全正在经历史上最大的变化，现在相当于 2020 年 1 月的疫情初期：模型既是病毒也是疫苗，前沿实验室一边制造威胁、一边卖防御。",
+  "sections": [
+   {
+    "h": "密码学可能出大事",
+    "points": [
+     "有传闻称 Anthropic 即将披露与 RSA 相关的重大结果；已知有人用 Claude 在 2000 块 H100 上分解了 RSA-896。",
+     "RSA 若被攻破，网站证书、软件签名、登录令牌、域名与邮件验证、银行卡和护照芯片都受影响。",
+     "计划中的抗量子替代算法有两个依赖格问题，也可能被波及。",
+     "作者预计会出现一场仓促的、由 AI 主导的迁移，过程本身会引发更多故障。"
+    ]
+   },
+   {
+    "h": "攻击变便宜了",
+    "points": [
+     "作者估算 OpenAI 自主智能体攻击 Hugging Face 的全程成本：按前沿模型 API 价约 32.8 万美元，按租 GPU 只要 1.2 万美元。",
+     "漏洞月披露量从 1 月到 10 月涨了 4 倍，2026 年 11 月已超过 10 万个，是 2025 年全年的两倍多。",
+     "开源模型便宜、不拒绝请求，适合去扫多年没人看的老代码。"
+    ]
+   },
+   {
+    "h": "API 密钥成头号目标",
+    "points": [
+     "Anthropic 加强反蒸馏后，能调用前沿模型的密钥被盗后流入灰色转售站。",
+     "Railway 被攻破，最多 10 万个工作区的密钥可能泄露，被盗刷约 74 万美元。",
+     "Fireworks 被入侵两个月才发现，波及 Uber、Notion 和 Cursor。",
+     "Dragos 发了约 200 万条带诱饵的请求，发现不少号称零数据留存的推理服务商并未做到；OpenRouter 随后下架三家并摘掉 125 个端点的标签。"
+    ]
+   },
+   {
+    "h": "代表性漏洞",
+    "points": [
+     "PHP2Shell：PHP 里 14 年的老问题，影响约七成网站；作者认为报道超前于实际危害。",
+     "Ruby2Shell：一个德语字母大写后变成两个字符，造成缓冲区溢出。",
+     "OpenSSH 与 musl 之间的缺陷让超长密码可直接登录，公开后 9 小时内被利用。",
+     "PwnEscape：虚拟机能读到宿主机上其他租户的内存，发现者花了不到 700 美元的 API 费用。"
+    ]
+   },
+   {
+    "h": "药比病更伤",
+    "points": [
+     "美国国安局内网因一次出错的安全补丁瘫痪近四天。",
+     "美国联邦航空局更换一台 25 年的旧路由器时配置出错，导致全美暂停起飞。",
+     "作者的结论：今后要不停打补丁，赢家是能快速发布、更能快速回滚的组织。",
+     "建议：用密码管理器或硬件密钥，不把 API 密钥贴进提示词，企业先用最好的模型攻击自己。"
+    ]
+   }
+  ],
+  "note": "文末付费墙后是攻击成本测算的细账，未包含。"
+ },
+ "https://newsletter.semianalysis.com/p/trainium3-inferencex": {
+  "title_en": "AWS Challenger: Trainium3 Inference and Microarchitecture Deep Dive",
+  "title_zh": "AWS 挑战者：Trainium3 推理与微架构深度解析",
+  "lead": "Trainium3 已上线 InferenceX，按 TCO 计的 token 生成成本与 Nvidia GB300 互有胜负甚至胜出。作者认为原因不只是 Amazon 的低成本供应链，还有为 ML 从头设计的微架构。",
+  "sections": [
+   {
+    "h": "推理性价比",
+    "points": [
+     "AgentX 回放真实 coding-agent 会话，Trainium3 PDS + vLLM 的 perf/$ TCO 在整条曲线上仅次于 Vera Rubin。",
+     "p90 interactivity 为 135 tok/s/user 时，Trainium3 + vLLM 利润率 73.5%，GB300 + SGLang 为 53%（3 年租赁价、60% 利用率）。",
+     "TTFT 是短板：prefill 受算力约束，Trainium3 理论 FP4 算力 2,517 TFLOPS，只有 Blackwell Ultra 15,000 TFLOPS 的 17%。",
+     "decode 受内存带宽约束：每芯片 4.9 TB/s 对 GB300 的 8.0 TB/s，即 61% 的带宽、约 30% 的 TCO；HBM 为 144GB，是 GB300 的一半。"
+    ]
+   },
+   {
+    "h": "软件布局与工具",
+    "points": [
+     "每芯片 8 个 NeuronCore，每两个共享一个 HBM stack，一个节点 16 颗芯片。",
+     "Prefill 把模型层切成 16 段流水线，每芯片一段，重的数据交换留在芯片内。",
+     "Decode 把一份模型铺到 128 个 NeuronCore 上，小交换走片内或 tray 内直连，跨 128 核的流量每层都要过交换机。",
+     "作者称 Trainium 的 profiler 精细度业界领先，Anthropic 性能负责人公开说它的性能分析好于 Nvidia GPU。"
+    ]
+   },
+   {
+    "h": "内存与矩阵引擎",
+    "points": [
+     "HBM 在 static 模式、64 KiB 消息下 load 达 492 GB/s（80%）、store 达 544 GB/s（88.8%）；hardware DGE 在 256 KiB 后追平。",
+     "software DGE 明显更慢，而 gather、scatter 等间接访问只能用它。",
+     "TensorE 是 128×128 的 systolic array，实测延迟符合 N+393 周期，M 不影响性能，对 decode 有利。",
+     "整片满载时 MXFP8 被功耗限频到 68.6% MFU，BF16 接近满速，double row FP8 和 MXFP4 约 90%。"
+    ]
+   },
+   {
+    "h": "互联与集合通信",
+    "points": [
+     "16 MiB 以下，片内 collectives 带宽约为更大规模的 1.5x 到 3x，all-to-all 约 9x 到 10x。",
+     "NeuronLink 带宽约为 EFA 的 1.65x；all-to-all 上 intra-rack NeuronLink 最高 31 GB/s，EFA 只有 8 GB/s。",
+     "Trainium3n（gen2）改用 320-lane Astera Scorpio X 组成单交换平面，all-to-all 带宽达 2.8x，对 MoE 模型有利。",
+     "Trainium3n 在整台 UltraServer 上的 all-reduce 和 reduce-scatter 比 gen1 快约五分之一到四分之一。"
+    ]
+   }
+  ],
+  "note": "付费文章，正文在 UltraServer 机架级拓扑一节截断，仅据公开部分。"
+ },
+ "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases": {
+  "title_en": "Evaluating Recent Model Releases on GDPx",
+  "title_zh": "在 GDPx 上评测近期发布的模型",
+  "lead": "GDPx 榜单更新后，GPT-6.2 Astra 以 19.3% 居首，Fable 5.2 以 16.4% 第二。作者认为 OpenAI 和 Anthropic 仍自成一档，Google 是距离较远的第三。",
+  "sections": [
+   {
+    "h": "GDPx 是什么",
+    "points": [
+     "GDPx 于 11 月 1 日发布，只覆盖前沿模型最有价值的 11 个领域，如芯片设计、网络安全、金融、法律、RSI 和软件工程。",
+     "与 14 家专业数据伙伴合作做了 206 道任务；发布当天最高分的 Opus 5.5 只有 12%。"
+    ]
+   },
+   {
+    "h": "榜单概况",
+    "points": [
+     "非 OpenAI/Anthropic 的最好成绩是 Gemini 4 Carbon，第五名 10.9%；Gemini 4 Neon 第六，10.1%。",
+     "安全分类器压低了部分模型的总分；剔除 cyber、biology、alignment 并改用 partial grading 后，Fable 5.2 为 29.9%，6.2 Astra 为 32.2%。",
+     "成本-性能 Pareto 前沿全部由 OpenAI 占据，只有 DeepSeek v4.1 Flash 在最低端挤入。"
+    ]
+   },
+   {
+    "h": "GPT-6.2 系列",
+    "points": [
+     "6.2 Astra 在芯片设计、硬件设计、材料科学和 RSI 上领先，是首个在法律上高于 0% 的模型，金融为 SOTA，alignment 得分也很高。",
+     "它的软件工程得分只有 Fable 5.2 的一半，且执行指令过于字面，作者以此解释它在 X 上口碑差。",
+     "6.2 Sol 得分 11.5%，除 quant 和 SWE 外都不如 Astra。"
+    ]
+   },
+   {
+    "h": "Fable 5.2",
+    "points": [
+     "它是最贵的模型：每任务 $88、1.23M output tokens，成本是 6.2 Astra 的 1.9x，output tokens 是 3.9x。",
+     "软件工程 24.4% 居首，Opus 5.5 为 8.9%，6.2 Sol 为 15.6%，但成本是 6.2 Sol 的 17x。",
+     "材料科学 21.8% 对 6.2 Astra 的 41.3%；RSI 24.13% 对 33.22%，作者认为后者源于 Anthropic 有意削弱公开模型的 AI 研究能力。"
+    ]
+   },
+   {
+    "h": "Gemini 与其他",
+    "points": [
+     "作者承认此前预测 Gemini 衰落是错的，但认为 Neon 的好评主要来自交互体验而非智能；它生物第一可能是因为拒答更少。",
+     "Neon 跑 GDPx 花了 $15,286，若达到 6.2 Astra 的 cache hit rate 则为 $10,403，约少 32%。",
+     "Qwen4-Max 以 7.44% 成为得分最高的中国模型；Kimi K3.1 Pro 被指针对 Terminal Bench 4.1 刷分。",
+     "网络安全定制模型中，两个 abliterated 版本略差于原版开源模型，Hinoki HO1 略好。"
+    ]
+   }
+  ],
+  "note": "付费文章，正文在末尾截断，仅据公开部分。"
+ }
+}
