@@ -51,6 +51,7 @@
   .masthead { padding: 36px 0 14px; }
   .masthead h1 { font-family: var(--serif); font-size: 34px; line-height: 1.15; margin: 0; letter-spacing: .04em; }
   .masthead p { margin: 8px 0 0; color: var(--ink-2); font-size: 14px; }
+  .masthead .reload { color: var(--accent); font-size: 14px; padding: 6px 2px; }
   .list { list-style: none; margin: 0; padding: 0; }
   .item { border-bottom: 1px solid var(--line); }
   .item a {
@@ -282,7 +283,9 @@
       el('div', { class: 'wrap' },
         el('header', { class: 'masthead' },
           el('h1', {}, '热榜速读'),
-          el('p', {}, `${shown.length} 个来源 · 更新于 ${ago(data.updatedAt)}`),
+          el('p', {}, `${shown.length} 个来源 · 更新于 ${ago(data.updatedAt)} · `,
+            // A home-screen web app has no browser toolbar, so the page offers its own reload.
+            el('button', { class: 'reload', onclick: () => location.reload() }, '刷新')),
           el('div', { class: 'tiers' }, [1, 2, 3].map((t) =>
             el('button', {
               class: 'tier', 'aria-pressed': String(tiers.includes(t)), title: TIER_HINT[t],
@@ -316,6 +319,18 @@
       el('p', {}, '热榜没取到。'),
       el('button', { onclick: load }, '再试一次')));
   }
+
+  // Coming back to the page after a while (switching apps, or reopening it from the
+  // home screen) fetches the data again without waiting for a manual reload.
+  let loadedAt = Date.now();
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState !== 'visible' || !data || Date.now() - loadedAt < 5 * 60 * 1000) return;
+    getJson(DATA_URL, 15000).then((fresh) => {
+      if (!fresh) return;
+      loadedAt = Date.now();
+      if (fresh.updatedAt !== data.updatedAt) { data = fresh; render(); }
+    });
+  });
 
   window.addEventListener('hashchange', () => {
     if (!data) return;
