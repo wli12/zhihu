@@ -239,8 +239,9 @@ if (!sources.some((s) => s.updatedAt === now)) throw new Error('every source fai
 // missing from this table lands in 'life', after the listed ones.
 const TOPIC = {
   zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life',
-  ruanyifeng: 'ai', zhangxiaojun: 'ai', jiqizhixin: 'ai', semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai',
+  ruanyifeng: 'ai', jiqizhixin: 'ai', semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai',
   interconnects: 'ai', chinatalk: 'ai',
+  zhangxiaojun: 'podcast',
   latepost: 'biz', damodaran: 'biz', 'construction-physics': 'biz',
   v2ex: 'share', skills: 'share',
 };
