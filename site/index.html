@@ -300,7 +300,8 @@
         el('div', { class: 'wrap pills' }, inTopic.map((s) =>
           el('button', { class: 'tab', 'aria-current': String(current === s), onclick: go(s.id) }, s.name)))),
       el('div', { class: 'wrap' },
-        current ? section(current, read, false) : inTopic.map((s) => section(s, read, true)),
+        // Only the everything view is a preview; a topic shows each of its sources in full.
+        current ? section(current, read, false) : inTopic.map((s) => section(s, read, !topic)),
         el('div', { class: 'foot' })));
     app.querySelector('.tab[aria-current="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
   }
