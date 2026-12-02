@@ -66,6 +66,20 @@ const englishFeed = (id, name, sub, home, feed, { tier = 1, skip } = {}) => ({
   },
 });
 
+// A Chinese podcast on 小宇宙. There is no public API; the show's page embeds its
+// newest episodes as JSON. Episodes are audio only, so items link to the player page.
+const podcast = (id, tier, name, sub, pid) => ({
+  id, tier, name, sub, home: `https://www.xiaoyuzhoufm.com/podcast/${pid}`,
+  async fetch() {
+    const html = await getText(`https://www.xiaoyuzhoufm.com/podcast/${pid}`);
+    const page = JSON.parse(html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)[1]);
+    return page.props.pageProps.podcast.episodes.slice(0, 10).map((e) => ({
+      title: clean(e.title), url: `https://www.xiaoyuzhoufm.com/episode/${e.eid}`, excerpt: clean(e.description).slice(0, 240),
+      meta: [`${Math.round(e.duration / 60)} 分钟`], time: iso(e.pubDate),
+    }));
+  },
+});
+
 // tier is the depth rating shown as a filter on the page: 1 深度 (★★★), 2 有料 (★★), 3 消遣 (★).
 const SOURCES = [
   {
@@ -157,18 +171,13 @@ const SOURCES = [
       }));
     },
   },
-  {
-    id: 'zhangxiaojun', tier: 1, name: '张小珺', sub: '商业访谈录（播客）', home: 'https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962',
-    async fetch() {
-      // The podcast page embeds its episode list as JSON.
-      const html = await getText('https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962');
-      const page = JSON.parse(html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)[1]);
-      return page.props.pageProps.podcast.episodes.map((e) => ({
-        title: clean(e.title), url: `https://www.xiaoyuzhoufm.com/episode/${e.eid}`, excerpt: clean(e.description).slice(0, 240),
-        meta: [`${Math.round(e.duration / 60)} 分钟`], time: iso(e.pubDate),
-      }));
-    },
-  },
+  podcast('zhangxiaojun', 1, '张小珺', '商业访谈录', '626b46ea9cbbf0451cf5a962'),
+  podcast('latetalk', 1, '晚点聊', 'LateTalk', '61933ace1b4320461e91fd55'),
+  podcast('sv101', 2, '硅谷101', '科技深度专题', '5e5c52c9418a84a04625e6cc'),
+  podcast('42zhangjing', 2, '42章经', 'AI 创业', '648b0b641c48983391a63f98'),
+  podcast('luanfanshu', 2, '乱翻书', '互联网圆桌', '61358d971c5d56efe5bcb5d2'),
+  podcast('zhixing', 2, '知行小酒馆', '投资理财', '6013f9f58e2f7ee375cf4216'),
+  podcast('shangye', 2, '商业就是这样', '商业案例', '6022a180ef5fdaddc30bb101'),
   {
     id: 'ruanyifeng', tier: 2, name: '阮一峰', sub: '科技爱好者周刊', home: 'https://www.ruanyifeng.com/blog/weekly/',
     async fetch() {
@@ -241,7 +250,8 @@ const TOPIC = {
   zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life',
   ruanyifeng: 'ai', jiqizhixin: 'ai', semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai',
   interconnects: 'ai', chinatalk: 'ai',
-  zhangxiaojun: 'podcast',
+  zhangxiaojun: 'podcast', latetalk: 'podcast', sv101: 'podcast', '42zhangjing': 'podcast',
+  luanfanshu: 'podcast', zhixing: 'podcast', shangye: 'podcast',
   latepost: 'biz', damodaran: 'biz', 'construction-physics': 'biz',
   v2ex: 'share', skills: 'share',
 };
