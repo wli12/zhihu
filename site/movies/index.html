@@ -6,7 +6,12 @@
 <!--page-->
 <title>片单标记</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&display=swap">
+<!-- The numeral font is optional (the --num stack falls back to system fonts), so it
+     loads without holding up the first paint. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700&display=swap"></noscript>
 <style>
 /* Layout: a wall of numbered stubs. One list at a time; the list's own brand
    colour (Douban green, IMDb yellow) is the ink that fills a stub once seen. */
@@ -231,7 +236,11 @@ textarea { min-height: 84px; font-family: ui-monospace, Menlo, Consolas, monospa
     if (!o || typeof o !== 'object') return false;
     state.marks = o.marks && typeof o.marks === 'object' ? o.marks : {};
     state.avail = o.avail && typeof o.avail === 'object' ? o.avail : {};
-    if (Array.isArray(o.sources) && o.sources.length) state.sources = o.sources.filter((s) => s && s.id);
+    if (Array.isArray(o.sources) && o.sources.length) {
+      // A source from an old backup or another device may lack a name or tag.
+      state.sources = o.sources.filter((s) => s && s.id)
+        .map((s) => ({ ...s, name: String(s.name ?? ''), tag: String(s.tag ?? ''), tpl: String(s.tpl ?? '') }));
+    }
     if (o.list === 'db' || o.list === 'im') state.list = o.list;
     return true;
   }
@@ -298,7 +307,7 @@ textarea { min-height: 84px; font-family: ui-monospace, Menlo, Consolas, monospa
     $('#wall').innerHTML = rows.map((f) => {
       const r = inList(f, state.list), m = state.marks[f.id];
       const tags = state.sources.filter((s) => srcOf(f, s.id).a === 1)
-        .map((s) => `<span class="src" title="${esc(s.name)}有">${esc(s.tag || s.name.slice(0, 1))}</span>`).join('');
+        .map((s) => `<span class="src" title="${esc(s.name)}有">${esc(s.tag || String(s.name || '').slice(0, 1) || '·')}</span>`).join('');
       return `<li class="tile${m === 'seen' ? ' is-seen' : ''}" data-id="${esc(f.id)}">
         <button type="button" class="tile-main" data-open>
           <span class="rank">${r.rank}</span>
@@ -443,13 +452,25 @@ textarea { min-height: 84px; font-family: ui-monospace, Menlo, Consolas, monospa
     msg.textContent = `已导入：${Object.keys(state.marks).length} 条标记`;
   });
 
-  // A film that joins the Douban list later gets a new id; carry old marks over.
+  // A film's id can change: one that joins the Douban list moves from its IMDb key to
+  // its Douban id (the IMDb key is kept as alt), one that leaves it moves back, and
+  // Douban sometimes renumbers a film. The build lists every earlier id of a film in
+  // alts, so marks and sources stored under any of them move to the current id.
+  // Marks under ids that match no film are left alone, so a later list can claim them.
   function migrate() {
     for (const f of films) {
-      if (!f.alt) continue;
-      for (const bag of [state.marks, state.avail]) {
-        if (bag[f.alt] != null && bag[f.id] == null) bag[f.id] = bag[f.alt];
-        delete bag[f.alt];
+      const olds = [f.alt].concat(Array.isArray(f.alts) ? f.alts : [])
+        .filter((k, i, a) => k && k !== f.id && !byId.has(k) && a.indexOf(k) === i);
+      for (const k of olds) {
+        if (state.marks[k] != null) {
+          if (state.marks[f.id] == null) state.marks[f.id] = state.marks[k];
+          delete state.marks[k];
+        }
+        if (state.avail[k] != null) {
+          // Sources noted under either id are kept; the current id wins on a clash.
+          state.avail[f.id] = { ...state.avail[k], ...(state.avail[f.id] || {}) };
+          delete state.avail[k];
+        }
       }
     }
   }

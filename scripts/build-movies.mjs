@@ -9,6 +9,8 @@ const DOUBAN_URL =
   'https://raw.githubusercontent.com/freez-5/douban-top250-tracker/master/data/douban/current.json';
 const OUT = new URL('../site/movies/data/movies.json', import.meta.url);
 const IMDB = new URL('./movies/imdb-top250.json', import.meta.url);
+// The list as last published, to carry each film's earlier ids forward (see below).
+const PREVIOUS_URL = 'https://news.hackerfun.org/movies/data/movies.json';
 
 const norm = (s) => (s || '').toLowerCase().replace(/[\s\p{P}\p{S}]/gu, '');
 
@@ -49,6 +51,43 @@ for (const e of imdb) {
     films.push({ id: key, zh: e.zh, orig: e.title, year: e.year, imdb: im });
   }
 }
+
+// ---- Earlier ids ----
+// A film's id is its Douban id while it is on the Douban list and its IMDb key
+// otherwise, so it changes when the film joins or leaves the Douban list, or when
+// Douban renumbers it. The page keeps marks under the id they were made with; alts
+// lists every id the film has had, so those marks still find it.
+async function previousFilms() {
+  try {
+    const r = await fetch(PREVIOUS_URL, { signal: AbortSignal.timeout(20000) });
+    if (r.ok) { const d = await r.json(); if (Array.isArray(d.films)) return d.films; }
+  } catch {}
+  try { const d = JSON.parse(await readFile(OUT, 'utf8')); if (Array.isArray(d.films)) return d.films; } catch {}
+  return [];
+}
+const before = await previousFilms();
+const keysOf = (f) => [
+  f.id && 'id:' + f.id, f.db?.id && 'db:' + f.db.id, f.imdb?.tt && 'tt:' + f.imdb.tt,
+  f.alt && 'id:' + f.alt, ...(f.alts ?? []).map((a) => 'id:' + a),
+].filter(Boolean);
+const titleKeyOf = (f) => f.zh && f.year ? `zh:${norm(f.zh)}:${f.year}` : null;
+const prevByKey = new Map(), prevByTitle = new Map();
+for (const p of before) {
+  for (const k of keysOf(p)) if (!prevByKey.has(k)) prevByKey.set(k, p);
+  const t = titleKeyOf(p);
+  if (t) prevByTitle.set(t, prevByTitle.has(t) ? null : p); // ambiguous titles match nothing
+}
+const currentIds = new Set(films.map((f) => f.id));
+for (const f of films) {
+  const matches = new Set(keysOf(f).map((k) => prevByKey.get(k)).filter(Boolean));
+  if (!matches.size && prevByTitle.get(titleKeyOf(f))) matches.add(prevByTitle.get(titleKeyOf(f)));
+  const ids = new Set();
+  for (const p of matches) for (const id of [p.id, p.alt, ...(p.alts ?? [])]) if (id) ids.add(id);
+  ids.delete(f.id); ids.delete(f.alt);
+  for (const id of ids) if (currentIds.has(id)) ids.delete(id); // never claim another film's id
+  if (ids.size) f.alts = [...ids].sort();
+}
+console.log(`${films.filter((f) => f.alts).length} films carry earlier ids`);
 
 await mkdir(new URL('.', OUT), { recursive: true });
 const body = films.map((f) => JSON.stringify(f)).join(',\n');
