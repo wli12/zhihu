@@ -29,21 +29,47 @@ const iso = (v) => {
   const d = new Date(v);
   return Number.isNaN(d.getTime()) ? null : d.toISOString();
 };
+// A hand-maintained JSON file. A missing or malformed file is skipped with a warning
+// rather than stopping the whole run, so one typo cannot freeze the published data.
+async function readJsonFile(path, fallback = {}) {
+  let text;
+  try { text = await readFile(path, 'utf8'); } catch (err) {
+    if (err.code !== 'ENOENT') console.warn(`WARNING: cannot read ${path}: ${err.message}`);
+    return fallback;
+  }
+  try { return JSON.parse(text); } catch (err) {
+    console.warn(`WARNING: skipping ${path}, it is not valid JSON: ${err.message}`);
+    if (process.env.GITHUB_ACTIONS) console.log(`::warning file=${path}::not valid JSON, skipped: ${err.message}`);
+    return fallback;
+  }
+}
 const wan = (n) => (n >= 10000 ? `${(n / 10000).toFixed(1).replace(/\.0$/, '')} 万` : String(n));
 
+// Entity decoding in one pass, so "&amp;lt;" becomes "&lt;" and not "<".
+const NAMED = {
+  amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', mdash: '—', ndash: '–', hellip: '…',
+  lsquo: '‘', rsquo: '’', ldquo: '“', rdquo: '”', middot: '·', copy: '©', reg: '®', trade: '™', times: '×',
+};
+const decodeEntities = (s) =>
+  String(s ?? '').replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi, (m, e) => {
+    if (e[0] !== '#') return NAMED[e.toLowerCase()] ?? m;
+    const n = e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : Number(e.slice(1));
+    try { return String.fromCodePoint(n); } catch { return m; }
+  });
+// Only real tags and comments are removed: "<" must be followed by a tag name and
+// then only attribute-shaped text, so "a<b", "x < y > z" or "a<b 和 c>" survive.
+const TAG = /<!--[\s\S]*?-->|<\/?[a-z][a-z0-9-]*(?::[a-z][a-z0-9-]*)?(?:\s+[a-z_:][\w:.-]*(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s"'<>=`]+))?)*\s*\/?>/gi;
+const htmlToText = (html) => clean(decodeEntities(String(html ?? '').replace(TAG, ' ')));
+
 // Minimal feed reader: RSS <item> blocks and Atom <entry> blocks of well-formed feeds.
+// A field's text is XML first (CDATA, or escaped markup), then HTML: unwrap or
+// unescape the XML once, then drop the tags and decode the HTML entities.
 function feedItems(xml) {
-  const decode = (s) =>
-    clean(
-      String(s ?? '')
-        .replace(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/, '$1')
-        .replace(/&amp;(#?\w+;)/g, '&$1')
-        .replace(/&lt;/g, '<').replace(/&gt;/g, '>')
-        .replace(/<[^>]+>/g, ' ')
-        .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
-        .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
-        .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&'),
-    );
+  const decode = (s) => {
+    const raw = String(s ?? '');
+    const cdata = raw.match(/^\s*<!\[CDATA\[([\s\S]*?)\]\]>\s*$/);
+    return htmlToText(cdata ? cdata[1] : decodeEntities(raw));
+  };
   return [...xml.matchAll(/<(item|entry)>([\s\S]*?)<\/\1>/g)].map(([, , body]) => {
     const tag = (name) => decode(body.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`))?.[1]);
     return {
@@ -117,7 +143,7 @@ const SOURCES = [
       // The node's newest topics; the site-wide hot list was mostly small talk.
       const list = await getJson('https://www.v2ex.com/api/topics/show.json?node_name=create');
       return list.map((t) => ({
-        title: clean(t.title), url: t.url, excerpt: clean(t.content).slice(0, 300),
+        title: clean(t.title), url: t.url, excerpt: htmlToText(t.content).slice(0, 300),
         meta: [`${t.replies} 回复`], time: iso(t.created * 1000),
       }));
     },
@@ -129,7 +155,7 @@ const SOURCES = [
     id: 'skills', tier: 2, name: 'Skill 排行榜', sub: 'GitHub 星数', brief: true,
     home: 'https://github.com/search?q=agent+skills&type=repositories&s=stars&o=desc',
     async fetch() {
-      const zh = JSON.parse(await readFile(resolve(HERE, 'translations/skills.json'), 'utf8'));
+      const zh = await readJsonFile(resolve(HERE, 'translations/skills.json'));
       const search = (q) => getJson(
         `https://api.github.com/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=40`,
         { headers: {
@@ -262,30 +288,50 @@ for (const src of sources) src.topic = TOPIC[src.id] ?? 'life';
 // ---- Chinese titles for the English feeds ----
 // Translated by hand: translations/titles.json maps an English title to its Chinese
 // title; translations/semianalysis.json is an earlier batch that also carries a
-// Chinese summary. A post in neither file is shown in English.
+// Chinese summary. A key may also be the article's URL. Titles are matched loosely
+// (case, quotes, dashes and punctuation ignored), so a small edit to a title upstream
+// keeps its translation. A post in neither file is shown in English.
 // Reading digests (导读): Chinese summaries of individual articles, written by hand and
 // kept in digests/<source id>.json, keyed by article URL. Each has a lead, sections of
 // points, an optional note and the title's translation.
-async function digests(id) {
-  try { return JSON.parse(await readFile(resolve(HERE, 'digests', `${id}.json`), 'utf8')); } catch { return {}; }
+const digests = (id) => readJsonFile(resolve(HERE, 'digests', `${id}.json`));
+
+const titleKey = (s) => String(s ?? '').normalize('NFKC').toLowerCase().replace(/[\s\p{P}\p{S}]/gu, '');
+const urlKey = (u) => String(u ?? '').trim().replace(/^https?:\/\//i, '').replace(/^www\./i, '').replace(/[?#].*$/, '').replace(/\/+$/, '').toLowerCase();
+// A lookup by URL, exact title, then loose title.
+function table(obj) {
+  const exact = new Map(), loose = new Map(), urls = new Map();
+  for (const [k, v] of Object.entries(obj ?? {})) {
+    if (/^https?:\/\//i.test(k)) { urls.set(urlKey(k), v); continue; }
+    exact.set(k, v);
+    const lk = titleKey(k);
+    if (lk && !loose.has(lk)) loose.set(lk, v);
+  }
+  return (title, url) => urls.get(urlKey(url)) ?? exact.get(title) ?? loose.get(titleKey(title));
 }
 
 async function translate() {
-  const read = async (name) => JSON.parse(await readFile(resolve(HERE, 'translations', name), 'utf8'));
-  const titles = await read('titles.json');
-  const withSummary = await read('semianalysis.json');
+  const read = (name) => readJsonFile(resolve(HERE, 'translations', name));
+  const titles = table(await read('titles.json'));
+  const withSummary = table(await read('semianalysis.json'));
   let missing = 0;
   for (const src of sources.filter((s) => s.english)) {
     const byUrl = await digests(src.id);
     for (const it of src.items) {
       const en = it.original ?? it.title;
       const digest = byUrl[it.url];
-      if (digest) it.digest = { lead: digest.lead, sections: digest.sections, note: digest.note || undefined };
-      const zh = withSummary[en] ? { title: withSummary[en][0], excerpt: withSummary[en][1] }
-        : titles[en] ? { title: titles[en] }
+      if (digest) it.digest = { lead: digest.lead, sections: digest.sections ?? [], note: digest.note || undefined };
+      const pair = withSummary(en, it.url);
+      const title = titles(en, it.url);
+      const zh = Array.isArray(pair) && pair[0] ? { title: pair[0], excerpt: pair[1] }
+        : typeof title === 'string' && title ? { title }
         : digest?.title_zh && { title: digest.title_zh };
-      if (zh) Object.assign(it, { title: zh.title, excerpt: zh.excerpt ?? it.excerpt, original: en });
-      else { it.title = en; delete it.original; missing++; }
+      if (zh) {
+        Object.assign(it, { title: zh.title, original: en });
+        // The excerpt stays the feed's English one unless a Chinese summary exists;
+        // excerptEn tells the page to show it as secondary text.
+        if (zh.excerpt) { it.excerpt = zh.excerpt; delete it.excerptEn; } else if (it.excerpt) it.excerptEn = true;
+      } else { it.title = en; delete it.original; delete it.excerptEn; missing++; }
     }
   }
   console.log(`translation: ${missing} titles still in English`);

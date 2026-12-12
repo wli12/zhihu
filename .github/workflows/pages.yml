@@ -33,9 +33,14 @@ jobs:
         # Keeps the committed snapshot when the upstream list is unreachable.
         continue-on-error: true
         run: node scripts/build-movies.mjs
+      - name: Keep the live data when a push's fetch failed
+        # The committed site/data/hot.json is an old snapshot. A push deploys its code
+        # with the live data instead, or fails here (the live copy cannot be read) so
+        # the last good deployment stays live.
+        if: steps.fetch.outcome == 'failure' && github.event_name == 'push'
+        run: node scripts/keep-live-data.mjs
       - name: Stop scheduled runs when the fetch failed
-        # A push still deploys with the committed snapshot; a scheduled run
-        # fails here so the last good deployment stays live.
+        # A scheduled or manual run fails here so the last good deployment stays live.
         if: steps.fetch.outcome == 'failure' && github.event_name != 'push'
         run: exit 1
       - uses: actions/upload-pages-artifact@v4
