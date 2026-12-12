@@ -86,7 +86,13 @@
   /* ---------- source tabs ---------- */
   .tabs { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); }
   .tabs .wrap { display: flex; overflow-x: auto; scrollbar-width: none; }
-  .tabs .topics { gap: 22px; padding-top: 4px; border-bottom: 1px solid var(--line); }
+  /* Topics wrap onto a second line on a narrow screen rather than hiding off the edge. */
+  .tabs .topics { flex-wrap: wrap; overflow-x: visible; gap: 0 22px; padding-top: 4px; border-bottom: 1px solid var(--line); }
+  @media (max-width: 480px) { .tabs .topics { column-gap: 16px; } }
+  /* The source pills scroll sideways; a fade on an edge shows that more lie beyond it. */
+  .tabs .pills[data-more~="right"] { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 40px), transparent); }
+  .tabs .pills[data-more~="left"] { -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to left, #000 calc(100% - 40px), transparent); }
+  .tabs .pills[data-more~="left"][data-more~="right"] { -webkit-mask-image: linear-gradient(to right, transparent, #000 40px, #000 calc(100% - 40px), transparent); mask-image: linear-gradient(to right, transparent, #000 40px, #000 calc(100% - 40px), transparent); }
   .tabs .pills { gap: 6px; padding-top: 10px; padding-bottom: 10px; }
   .topic {
     flex: none; font-family: var(--serif); font-size: 17px; font-weight: 700; line-height: 1; white-space: nowrap;
@@ -122,6 +128,10 @@
   .compact .item h3 { font-size: 16px; }
   .compact .meta { margin-top: 4px; }
   .item .original { margin: 4px 0 0; font-size: 13px; color: var(--ink-3); }
+  /* An English summary under a Chinese title: kept, but clearly secondary. */
+  .item .lede.en { font-size: 13px; color: var(--ink-3); -webkit-line-clamp: 1; }
+  .stale-note { margin: 12px 0 0; padding: 8px 12px; border-radius: 6px; font-size: 14px; color: var(--accent); background: var(--accent-soft); }
+  .source-head .aged { font-family: var(--sans); font-size: 12px; font-weight: 400; color: var(--accent); margin-left: 8px; white-space: nowrap; }
   .digest { margin: -6px 0 18px 46px; font-size: 15px; line-height: 1.75; }
   .digest summary { cursor: pointer; color: var(--accent); font-size: 14px; padding: 6px 0; list-style: none; }
   .digest summary::-webkit-details-marker { display: none; }
@@ -137,6 +147,7 @@
   .foot { padding: 28px 0 64px; }
   .state { padding: 72px 0; text-align: center; color: var(--ink-2); }
   .state button { color: var(--accent); text-decoration: underline; }
+  .state.empty-topic { padding: 48px 0; }
   [hidden] { display: none !important; }
 </style>
 </head>
@@ -201,6 +212,35 @@
     if (mins < 60 * 24) return `${Math.floor(mins / 60)} 小时前`;
     return `${Math.floor(mins / 1440)} 天前`;
   }
+  // "3 小时" rather than "3 小时前", for sentences that say how long something lasted.
+  const span = (iso) => ago(iso).replace(/前$/, '').replace('刚刚', '不到 1 分钟');
+  const ageMs = (iso) => Date.now() - new Date(iso).getTime();
+  // A relative time that stays current while the page is open: the ticker below
+  // rewrites every [data-ago] element once a minute. '{}' in fmt is the time.
+  const timeText = (n) => n.dataset.fmt.replace('{}', (n.dataset.span ? span : ago)(n.dataset.ago));
+  function liveAgo(iso, fmt = '{}', props = {}) {
+    const n = el('span', { ...props, 'data-ago': iso, 'data-fmt': fmt });
+    n.textContent = timeText(n);
+    return n;
+  }
+
+  // The data is published several times an hour. When it is much older than that the
+  // fetch has been failing, and the page says so rather than passing old items off
+  // as current.
+  const STALE_MS = 6 * 60 * 60 * 1000;
+  // A source whose own last good fetch is this much older than the rest is marked.
+  const SOURCE_STALE_MS = 60 * 60 * 1000;
+  function staleNote() {
+    const note = el('p', { class: 'stale-note', role: 'status', 'data-stale-since': data.updatedAt },
+      liveAgo(data.updatedAt, '数据已有 {}没有更新，抓取可能出了问题；下面是那时的内容。', { 'data-span': '1' }));
+    note.hidden = !(ageMs(data.updatedAt) > STALE_MS);
+    return note;
+  }
+  function tick() {
+    for (const n of document.querySelectorAll('[data-ago]')) n.textContent = timeText(n);
+    for (const n of document.querySelectorAll('[data-stale-since]')) n.hidden = !(ageMs(n.dataset.staleSince) > STALE_MS);
+  }
+  setInterval(tick, 60 * 1000);
 
   function image(src, cls) {
     if (!src) return null;
@@ -237,6 +277,16 @@
       d.note && el('p', { class: 'note' }, d.note));
   }
 
+  // A translated title whose summary is still the feed's English one shows that
+  // summary in a smaller, muted line, marked as English.
+  const HAS_CJK = /[\u3400-\u9fff]/;
+  function excerptOf(it) {
+    const english = it.original && (it.excerptEn || !HAS_CJK.test(it.excerpt));
+    return english
+      ? el('p', { class: 'lede en', lang: 'en' }, it.excerpt)
+      : el('p', { class: 'lede' }, it.excerpt);
+  }
+
   function row(it, index, read, compact, brief) {
     return el('li', { class: 'item' + (read.has(it.url) ? ' read' : '') },
       el('a', { href: hrefFor(it), target: '_blank', rel: 'noopener noreferrer', onclick: (e) => openItem(e, it) },
@@ -244,20 +294,29 @@
         el('div', {},
           el('h3', {}, it.title),
           it.original && el('p', { class: 'original', lang: 'en' }, it.original),
-          (!compact || brief) && it.excerpt && !it.digest && el('p', { class: 'lede' }, it.excerpt),
+          (!compact || brief) && it.excerpt && !it.digest && excerptOf(it),
           el('div', { class: 'meta' },
             it.isNew && el('span', { class: 'tag' }, '新'),
             (it.meta || []).map((m) => el('span', {}, m)),
-            it.time && el('span', {}, ago(it.time)))),
+            it.time && liveAgo(it.time))),
         !compact && image(it.image, 'thumb')),
       it.digest && digestBlock(it.digest));
+  }
+
+  // A source that failed in the latest fetch keeps its earlier items; say how old they are.
+  function sourceAge(src) {
+    if (!src.items.length || src.updatedAt === data.updatedAt) return null;
+    if (!src.updatedAt) return el('span', { class: 'aged' }, '此来源暂时没取到新内容');
+    if (ageMs(src.updatedAt) - ageMs(data.updatedAt) < SOURCE_STALE_MS) return null;
+    return liveAgo(src.updatedAt, '此来源 {}更新', { class: 'aged', title: '这个来源最近几次没抓到，显示的是上次抓到的内容' });
   }
 
   function section(src, read, compact) {
     const items = compact ? src.items.slice(0, PREVIEW) : src.items;
     return el('section', { class: 'source' + (compact ? ' compact' : '') },
       el('div', { class: 'source-head' },
-        el('h2', {}, src.name, el('small', {}, src.sub), el('span', { class: 'stars', title: TIER_HINT[src.tier] }, STARS[src.tier])),
+        el('h2', {}, src.name, el('small', {}, src.sub), el('span', { class: 'stars', title: TIER_HINT[src.tier] }, STARS[src.tier]),
+          sourceAge(src)),
         !compact && el('a', { href: src.home, target: '_blank', rel: 'noopener noreferrer' }, '去原站 ↗')),
       items.length
         ? el('ol', { class: 'list' }, items.map((it, i) => row(it, i, read, compact, src.brief)))
@@ -270,25 +329,46 @@
   // topic, or a source id for that source's full list.
   const TOPICS = [['life', '生活'], ['ai', 'AI 科技'], ['podcast', '播客'], ['biz', '商业财经'], ['share', '分享']];
 
+  function readHash() {
+    try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; }
+  }
+  function showAllTiers() {
+    tiers = [1, 2, 3];
+    try { localStorage.setItem(TIERS_KEY, JSON.stringify(tiers)); } catch {}
+    render();
+  }
+
   function render() {
-    // A source whose depth level is switched off disappears from the navigation and
-    // the lists; if it was the one being viewed, fall back to the overview.
-    const hash = decodeURIComponent(location.hash.slice(1));
+    // A source whose depth level is switched off disappears from the lists. Its topic
+    // stays open, and a topic left with nothing says so instead of going blank.
+    const hash = readHash();
     const order = (s) => TOPICS.findIndex(([id]) => id === s.topic);
     const shown = data.sources.filter((s) => tiers.includes(s.tier)).sort((a, b) => order(a) - order(b));
     const current = shown.find((s) => s.id === hash);
-    const topic = current ? current.topic : (TOPICS.find(([id]) => `t-${id}` === hash) || [''])[0];
+    const hiddenSource = !current && data.sources.find((s) => s.id === hash);
+    const topic = current ? current.topic
+      : hiddenSource ? hiddenSource.topic
+      : (TOPICS.find(([id]) => `t-${id}` === hash) || [''])[0];
+    // An address that names nothing on the page any more (an old link, a removed
+    // source or topic) falls back to the overview, and the address is cleared.
+    if (hash && !current && !hiddenSource && !topic) {
+      try { history.replaceState(null, '', location.pathname + location.search); } catch {}
+    }
     const inTopic = topic ? shown.filter((s) => s.topic === topic) : shown;
     const read = readSet();
     const go = (to) => () => { location.hash = to; };
     document.title = current ? `${current.name} · 热榜速读` : '热榜速读';
+    const nothing = el('div', { class: 'state empty-topic' },
+      el('p', {}, topic ? '这个话题在当前星级下没有内容。' : '当前星级下没有内容。'),
+      el('button', { onclick: showAllTiers }, '显示全部星级'));
     app.replaceChildren(
       el('div', { class: 'wrap' },
         el('header', { class: 'masthead' },
           el('h1', {}, '热榜速读'),
-          el('p', {}, `${shown.length} 个来源 · 更新于 ${ago(data.updatedAt)} · `,
+          el('p', {}, `${shown.length} 个来源 · 更新于 `, liveAgo(data.updatedAt), ' · ',
             // A home-screen web app has no browser toolbar, so the page offers its own reload.
             el('button', { class: 'reload', onclick: () => location.reload() }, '刷新')),
+          staleNote(),
           el('div', { class: 'tiers' }, [1, 2, 3].map((t) =>
             el('button', {
               class: 'tier', 'aria-pressed': String(tiers.includes(t)), title: TIER_HINT[t],
@@ -297,16 +377,29 @@
       el('nav', { class: 'tabs' },
         el('div', { class: 'wrap topics' },
           el('button', { class: 'topic', 'aria-current': String(!topic), onclick: go('') }, '全部'),
-          TOPICS.filter(([id]) => shown.some((s) => s.topic === id)).map(([id, name]) =>
+          TOPICS.filter(([id]) => id === topic || shown.some((s) => s.topic === id)).map(([id, name]) =>
             el('button', { class: 'topic', 'aria-current': String(topic === id && !current), 'data-open': String(topic === id), onclick: go(`t-${id}`) }, name))),
-        el('div', { class: 'wrap pills' }, inTopic.map((s) =>
+        el('div', { class: 'wrap pills', onscroll: (e) => edges(e.currentTarget) }, inTopic.map((s) =>
           el('button', { class: 'tab', 'aria-current': String(current === s), onclick: go(s.id) }, s.name)))),
       el('div', { class: 'wrap' },
         // Only the everything view is a preview; a topic shows each of its sources in full.
-        current ? section(current, read, false) : inTopic.map((s) => section(s, read, !topic)),
+        current ? section(current, read, false)
+          : inTopic.length ? inTopic.map((s) => section(s, read, !topic))
+          : nothing,
         el('div', { class: 'foot' })));
     app.querySelector('.tab[aria-current="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+    const pills = app.querySelector('.pills');
+    if (pills) { edges(pills); requestAnimationFrame(() => edges(pills)); }
   }
+
+  // Marks which edges of the pill row have more pills beyond them (see the CSS fade).
+  function edges(row) {
+    const more = [];
+    if (row.scrollLeft > 2) more.push('left');
+    if (row.scrollLeft + row.clientWidth < row.scrollWidth - 2) more.push('right');
+    row.dataset.more = more.join(' ');
+  }
+  window.addEventListener('resize', () => { const p = app.querySelector('.pills'); if (p) edges(p); });
 
   async function getJson(url, timeoutMs) {
     try {
@@ -328,6 +421,7 @@
   // home screen) fetches the data again without waiting for a manual reload.
   let loadedAt = Date.now();
   document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') tick();
     if (document.visibilityState !== 'visible' || !data || Date.now() - loadedAt < 5 * 60 * 1000) return;
     getJson(DATA_URL, 15000).then((fresh) => {
       if (!fresh) return;
@@ -346,7 +440,8 @@
   // the extra history entry is what stops the destination from closing the tab.
   // Coming back to this entry (the back button) shows the list instead of leaving again.
   const go = location.hash.match(/^#go=(.+)$/);
-  const target = go && decodeURIComponent(go[1]);
+  let target = null;
+  try { target = go && decodeURIComponent(go[1]); } catch {}
   if (!target || !target.startsWith('https://www.zhihu.com/')) { load(); return; }
   window.addEventListener('pageshow', () => {
     const key = `hot-go:${target}`;
