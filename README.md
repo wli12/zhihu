@@ -1,18 +1,21 @@
 # 热榜速读
 
-把几个中文热榜和信息源放在一个安静的页面里：知乎热榜、知乎日报、V2EX、晚点、七档中文播客（张小珺商业访谈录、晚点聊、硅谷101、42章经、乱翻书、知行小酒馆、商业就是这样）、阮一峰周刊、果壳、机器之心、SemiAnalysis，以及六个英文来源（Dwarkesh、Import AI、Interconnects、ChinaTalk、Damodaran、Construction Physics）。点条目跳到原站。
+把几个中文热榜和信息源放在一个安静的页面里：知乎热榜、知乎日报、V2EX、晚点、七档中文播客（张小珺商业访谈录、晚点聊、硅谷101、42章经、乱翻书、知行小酒馆、商业就是这样）、阮一峰周刊、果壳、机器之心、GitHub 上的 Skill 排行榜，以及七个英文来源（SemiAnalysis、Dwarkesh、Import AI、Interconnects、ChinaTalk、Damodaran、Construction Physics）。点条目在新标签页打开原站，本页留在原处。
 
 线上地址：<https://news.hackerfun.org/>。
 
 每个来源有一个深度星级（★★★ 深度、★★ 有料、★ 消遣，标准与 HackerFun 主站相同，定义在 `scripts/fetch.mjs` 的 `tier` 字段），页面顶部的三个按钮按星级筛选来源。
 
-来源还按话题分成四类（生活、AI 科技、播客、商业财经、分享，对应 `scripts/fetch.mjs` 里的 `TOPIC` 表），页面顶部的导航栏按话题切换。
+来源还按话题分成五类（生活、AI 科技、播客、商业财经、分享，对应 `scripts/fetch.mjs` 里的 `TOPIC` 表），页面顶部的导航栏按话题切换。某个话题在当前星级下没有来源时，页面会提示，并给出“显示全部星级”的按钮。
+
+数据超过 6 小时没有更新时，页面顶部会提示数据可能过期；某个来源最近一次没抓到、沿用旧内容超过 1 小时时，它的标题旁会写“此来源 X 小时前更新”。页面上的“X 分钟前”每分钟自动刷新。
 
 - `site/` — 页面本体（单文件 `index.html`）和数据快照 `data/hot.json`
-- `scripts/fetch.mjs` — 逐个抓取各来源的公开接口或 RSS，生成 `site/data/hot.json`；某个来源失败时沿用它上一次的内容
-- `scripts/translations/` — 英文来源标题的中文翻译，人工维护（`titles.json` 只有标题，`semianalysis.json` 是早先连副标题一起翻的一批）；没翻译的新文章显示英文
+- `scripts/fetch.mjs` — 逐个抓取各来源的公开接口或 RSS，生成 `site/data/hot.json`；某个来源失败时沿用它上一次的内容（每个来源记有自己的 `updatedAt`），全部来源都失败时以非零状态退出
+- `scripts/translations/` — 英文来源标题的中文翻译，人工维护（`titles.json` 只有标题，`semianalysis.json` 是早先连副标题一起翻的一批）。键可以是英文标题，也可以是文章网址；标题按宽松方式匹配（忽略大小写、引号、破折号和标点），上游小改标题不会丢翻译。文件写坏时脚本跳过它并打印警告，不会中断抓取。没翻译的新文章显示英文；标题翻了而摘要没翻的，英文摘要以灰色小字显示
+- `scripts/digests/` — 英文文章的中文导读，人工维护，按文章网址索引
 - “Skill 排行榜”一栏是 GitHub 上星数最高的 agent skill 仓库（仓库搜索接口），每个仓库的一句话中文简介写在 `scripts/translations/skills.json`
-- `.github/workflows/pages.yml` — 抓取并部署到 GitHub Pages，由 Google Cloud Scheduler 每小时触发一次
+- `.github/workflows/pages.yml` — 抓取并部署到 GitHub Pages（自定义域名 news.hackerfun.org）。触发方式：推送代码；GitHub 定时任务每小时排四次（第 7、22、37、52 分钟，GitHub 常会跳过一部分）；也可以手动或由外部定时器通过 `workflow_dispatch` 触发。抓取全部失败时，定时 / 手动运行直接失败，线上保留上一次成功的部署；推送时改用线上现有的数据部署（`scripts/keep-live-data.mjs`），读不到线上数据就失败，绝不用仓库里旧的快照覆盖线上数据
 
 ## 本地预览
 
@@ -24,7 +27,7 @@ python3 -m http.server -d site  # 打开 http://localhost:8000
 ## 已知限制
 
 - 知乎的回答正文接口需要登录并有反爬校验，所以页面里只有热榜自带的问题说明摘录，看回答要跳转到知乎。
-- 手机上点条目是在当前标签页打开知乎：知乎的手机网页在拒绝“打开 App”后会关掉由别的网页打开的标签页。
+- 手机上点知乎条目会先在新标签页打开本站的一个中转地址（`#go=<网址>`），再由这个标签页跳到知乎：直接打开知乎链接会被交给知乎 App，而知乎的手机网页在拒绝“打开 App”后会关掉由别的网页用脚本打开的标签页。
 
 ## 片单标记（`site/movies/`）
 
@@ -32,7 +35,7 @@ python3 -m http.server -d site  # 打开 http://localhost:8000
 
 - `site/movies/index.html` — 页面本体；标记存在浏览器 localStorage，可在“播放源与备份”里导出 / 导入
 - `site/movies/data/movies.json` — 两个榜单合并后的片单（由脚本生成）
-- `scripts/build-movies.mjs` — 拉取豆瓣榜单快照并与 `scripts/movies/imdb-top250.json` 合并
+- `scripts/build-movies.mjs` — 拉取豆瓣榜单快照并与 `scripts/movies/imdb-top250.json` 合并；影片进出豆瓣榜或豆瓣换了编号时 id 会变，脚本把它用过的旧 id 记在 `alts` 里，页面据此把旧 id 下的标记迁到新 id
 - `site/movies/config.js` — 登录与云端同步的配置；留空时不显示登录，标记只存本地
 - 播放源默认有欧乐影院和爱壹帆，搜索网址可在页面里修改或添加
 
@@ -46,7 +49,7 @@ node scripts/build-movies.mjs   # 刷新片单
 
 1. 在 [Firebase 控制台](https://console.firebase.google.com/) 新建一个项目（免费的 Spark 方案即可）。
 2. **Authentication → 登录方法**：启用 “Google”；启用 “电子邮件/密码”，并勾选其中的 “电子邮件链接（无密码登录）”。
-3. **Authentication → 设置 → 授权网域**：添加网站的域名（GitHub Pages 是 `<用户名>.github.io`）。
+3. **Authentication → 设置 → 授权网域**：添加网站的域名（本站是 `news.hackerfun.org`）。
 4. **Firestore Database**：创建数据库（生产模式），把“规则”换成：
 
    ```
