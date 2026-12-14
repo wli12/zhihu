@@ -233,16 +233,6 @@ const SOURCES = [
     },
   },
   {
-    id: 'baoyu', tier: 2, name: '宝玉', sub: 'AI 文章翻译与点评', home: 'https://baoyu.io/',
-    async fetch() {
-      // The feed also carries English editions of his posts; keep the Chinese ones.
-      return feedItems(await getText('https://baoyu.io/feed.xml'))
-        .filter((i) => /[\u4e00-\u9fff]/.test(i.title))
-        .slice(0, 10)
-        .map((i) => ({ title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date) }));
-    },
-  },
-  {
     id: 'jisilu', tier: 2, name: '集思录', sub: '七日热帖', home: 'https://www.jisilu.cn/explore/',
     async fetch() {
       // No feed or API: the forum's "hot in 7 days" list is read from its HTML.
@@ -327,7 +317,7 @@ if (!sources.some((s) => s.updatedAt === now)) throw new Error('every source fai
 const TOPIC = {
   zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life',
   // In each topic the Chinese sources come first and the English ones after them.
-  ruanyifeng: 'ai', jiqizhixin: 'ai', baoyu: 'ai',
+  ruanyifeng: 'ai', jiqizhixin: 'ai',
   semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai', interconnects: 'ai', chinatalk: 'ai',
   latepost: 'biz', jisilu: 'biz',
   damodaran: 'biz', 'construction-physics': 'biz',
