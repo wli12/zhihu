@@ -78,17 +78,37 @@ function feedItems(xml) {
       date: tag('pubDate') || tag('published') || tag('updated'),
       description: tag('description') || tag('summary'),
       creator: tag('dc:creator'), author: tag('author'),
+      words: tag('content:encoded').split(' ').filter(Boolean).length,
     };
   });
 }
 
 // An English-language feed. Titles are given their Chinese translation later; see translate().
-const englishFeed = (id, name, sub, home, feed, { tier = 1, skip } = {}) => ({
+// substack: the newsletter's host. Its archive listing says which posts are for paying
+// subscribers and how long each is in full; set against the length of the public text
+// in the feed, that gives the share a non-subscriber can read.
+const englishFeed = (id, name, sub, home, feed, { tier = 1, skip, substack } = {}) => ({
   id, name, sub, home, tier, english: true,
   async fetch() {
-    return feedItems(await getText(feed)).filter((i) => !skip?.test(i.title)).slice(0, 10).map((i) => ({
-      title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date),
-    }));
+    const items = feedItems(await getText(feed)).filter((i) => !skip?.test(i.title)).slice(0, 10);
+    const posts = new Map();
+    if (substack) {
+      try {
+        const archive = await getJson(`https://${substack}/api/v1/archive?sort=new&limit=25`);
+        for (const post of archive.posts ?? archive) posts.set(post.canonical_url, post);
+      } catch (err) {
+        console.log(`${id}: no archive listing (${err.message}), paid posts are not marked`);
+      }
+    }
+    return items.map((i) => {
+      const post = posts.get(i.link);
+      const paid = post && post.audience !== 'everyone';
+      return {
+        title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date),
+        paid: paid || undefined,
+        free: paid && post.wordcount ? Math.min(100, Math.round((i.words / post.wordcount) * 100)) : undefined,
+      };
+    });
   },
 });
 
@@ -233,14 +253,18 @@ const SOURCES = [
       }));
     },
   },
-  englishFeed('semianalysis', 'SemiAnalysis', '半导体与算力', 'https://newsletter.semianalysis.com/', 'https://newsletter.semianalysis.com/feed'),
-  englishFeed('dwarkesh', 'Dwarkesh', '长访谈', 'https://www.dwarkesh.com/', 'https://www.dwarkesh.com/feed'),
-  englishFeed('importai', 'Import AI', 'AI 周报', 'https://jack-clark.net/', 'https://importai.substack.com/feed'),
-  englishFeed('interconnects', 'Interconnects', '模型与开源', 'https://www.interconnects.ai/', 'https://www.interconnects.ai/feed'),
-  englishFeed('chinatalk', 'ChinaTalk', '中国科技政策', 'https://www.chinatalk.media/', 'https://www.chinatalk.media/feed'),
+  englishFeed('semianalysis', 'SemiAnalysis', '半导体与算力', 'https://newsletter.semianalysis.com/', 'https://newsletter.semianalysis.com/feed',
+    { substack: 'newsletter.semianalysis.com' }),
+  englishFeed('dwarkesh', 'Dwarkesh', '长访谈', 'https://www.dwarkesh.com/', 'https://www.dwarkesh.com/feed', { substack: 'www.dwarkesh.com' }),
+  englishFeed('importai', 'Import AI', 'AI 周报', 'https://jack-clark.net/', 'https://importai.substack.com/feed',
+    { substack: 'importai.substack.com' }),
+  englishFeed('interconnects', 'Interconnects', '模型与开源', 'https://www.interconnects.ai/', 'https://www.interconnects.ai/feed',
+    { substack: 'www.interconnects.ai' }),
+  englishFeed('chinatalk', 'ChinaTalk', '中国科技政策', 'https://www.chinatalk.media/', 'https://www.chinatalk.media/feed',
+    { substack: 'www.chinatalk.media' }),
   englishFeed('damodaran', 'Damodaran', '估值与市场', 'https://aswathdamodaran.blogspot.com/', 'https://aswathdamodaran.blogspot.com/feeds/posts/default?alt=rss&max-results=15'),
   englishFeed('construction-physics', 'Construction Physics', '基建与制造', 'https://www.construction-physics.com/', 'https://www.construction-physics.com/feed',
-    { skip: /^Reading List\b/i }), // the weekly link round-ups; keep the essays
+    { skip: /^Reading List\b/i, substack: 'www.construction-physics.com' }), // the weekly link round-ups; keep the essays
 
 ];
 

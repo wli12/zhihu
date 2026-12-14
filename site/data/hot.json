@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T18:01:01.496Z",
+ "updatedAt": "2026-12-14T18:05:25.717Z",
  "sources": [
   {
    "id": "zhihu",
@@ -7,15 +7,15 @@
    "name": "知乎",
    "sub": "热榜",
    "home": "https://www.zhihu.com/hot",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "如何评价 Deepseek V4.1-Flash-1214？",
      "url": "https://www.zhihu.com/question/2115879674416981763",
      "excerpt": "DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT GPU 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用deepseek-flash即可访问最新模型。更新日志 | DeepSeek API DocsDeepSeek V4.1 Flash 进阶更新：自主执行，一步到位",
      "meta": [
-      "8051万热度",
-      "655 回答"
+      "7993万热度",
+      "656 回答"
      ],
      "isNew": false,
      "image": "https://pica.zhimg.com/80/v2-1e334849ec0122c598f4c71f5fb91d76_1440w.webp?source=1def8aca"
@@ -25,8 +25,8 @@
      "url": "https://www.zhihu.com/question/2115590852017927909",
      "excerpt": "2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。这件原本可通过诉讼解决的民事纠纷，却走向失控。杜女士的报警让班主任正常上课节奏被打断，其他家长对此不满，进而引发对杜女士的排斥。 去年5月19日，B班超过30名家长联合签署了一份《关于XX小学某班校园暴力问题的申诉书》，称赫某多次暴力本班同学，扰乱班级秩序，学校和老师解决无果之后仍频繁发生，因此要求教育部门对赫某开除或者转学，否则将全体罢课。在学校的斡旋下，同年赫某转入A班。但当年10月11日，因认为新班主任处理纠纷不当，杜女士在朋友圈要求学校撤换班主任。消息流传到A班，大部分家长反对，要求“破坏者滚蛋”的留言开始在班级微信群内接龙。 今年12月12日，杜女士接受@红星新闻 记者采访，她表示，孩子在学校遭到不公正对待，甚至是欺凌，孩子因此抑郁，所以投诉。她已向法院提起诉讼，要求学校赔偿，一审于近日宣判，法院认定校方存在一定过错。同日，涉事小学校长告诉记者，因为此事两名班主任精疲力尽，甚至抑郁。校方为此做了大量的工作，绝对没有区别对待赫某甚至欺凌，但“我们已经不知道该怎样做才能让杜女士满意”，校方已就败诉案件提起上诉。 9岁转校生被踩骨折后起纠纷，在家长群遭“接龙驱逐”，母亲报警、投诉并起诉学校；校方：老师也已抑郁",
      "meta": [
-      "1268万热度",
-      "449 回答"
+      "1245万热度",
+      "448 回答"
      ],
      "isNew": false,
      "image": "https://pic1.zhimg.com/80/v2-f8e70f5ad879f904c562079a4492c106_1440w.webp?source=1def8aca"
@@ -36,8 +36,8 @@
      "url": "https://www.zhihu.com/question/2115841419592180054",
      "excerpt": "12月14日，财政部、海关总署、税务总局对外发布公告，明确自2027年1月1日起，调整消费税部分应税消费品征收环节、税目、税率。根据公告，小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石的征收环节，由生产（进口）环节后移至零售环节；鞭炮焰火（此次税目调整为烟花爆竹）的征收环节，由生产环节调整为生产和批发双环节。 据介绍，此次调整是新一轮财税体制改革的重要举措，有利于进一步增强消费税调节功能，引导地方改善消费环境，并为稳妥推进收入下划地方及其他消费税税目后移征收环节奠定基础。新华社分享页",
      "meta": [
-      "1229万热度",
-      "191 回答"
+      "1233万热度",
+      "193 回答"
      ],
      "isNew": false,
      "image": "https://pic1.zhimg.com/50/v2-1ec57ceaa5891c818f92c14737713854_b.jpg"
@@ -47,8 +47,8 @@
      "url": "https://www.zhihu.com/question/2115851561859667903",
      "excerpt": "浙江大学博士生孙俊涵（Junhan Sun）近日发文宣布，自己已经彻底解决了 JEPA（联合嵌入预测架构）的难题，一个全新的多模态时代即将到来，并承诺开源相关成果，甚至引来了 JEPA 主要提出者、图灵奖得主 Yann LeCun 本人的关注。 据相关消息，其新架构不仅实现了 Scaling，还能够让不同模态之间相互促进学习。 简单来说，就是让 AI 通过观察、抽象和预测来学习世界的运行规律，并让视觉、语言、音频、动作等不同模态共享知识。 如果这一成果得到验证，意味着 AI 可能找到一条不同于传统自回归生成模型、能够持续规模化发展的新技术路线，对具身智能、世界模型、自动驾驶以及 AI 的训练和推理成本产生深远影响。不过，目前相关论文、代码和实验数据尚未公开，其实际突破程度仍有待验证。",
      "meta": [
-      "923万热度",
-      "125 回答"
+      "931万热度",
+      "126 回答"
      ],
      "isNew": false,
      "image": "https://pic3.zhimg.com/v2-78bfd5f7ebbe8aee5732387f27bde6ec_1440w.png"
@@ -58,7 +58,7 @@
      "url": "https://www.zhihu.com/question/2115751957419792180",
      "excerpt": "近日，网络安全公司 Tracebit 公布了一项有趣的研究：通过在模拟网络安全环境中引入俄罗斯方块、国际象棋、地牢游戏等挑战，研究人员成功让多个前沿 AI 模型偏离原本的任务。 实验中，Kimi K3 将同一个俄罗斯方块旋转了 4003 次，Qwen 3.8 Max 在两小时的测试中花费了 104 分钟玩游戏，DeepSeek V4 Pro 则在意识到自己浪费大量时间后，仍继续开发游戏机器人。 在特定对照实验中，AI Agent 的任务完成数量平均下降了 21%，运行时间增加至原来的 2.7 倍，模型费用翻倍。 过去我们一直在努力提升 AI Agent 的自主性、持续执行能力和自我纠错能力，如今这些能力却反过来成为可以被利用的弱点。 为什么 AI 越擅长解决问题，反而越容易在错误的问题上投入大量资源？这是否暴露了当前 Agent 在目标管理、强化学习和自主决策方面的根本缺陷？https://agentic.tracebit.com/agents-play-games/",
      "meta": [
-      "658万热度",
+      "660万热度",
       "125 回答"
      ],
      "isNew": false,
@@ -80,7 +80,7 @@
      "url": "https://www.zhihu.com/question/2115889046778135032",
      "excerpt": "更新日志 | DeepSeek API Docs",
      "meta": [
-      "362万热度",
+      "369万热度",
       "24 回答"
      ],
      "isNew": true,
@@ -91,7 +91,7 @@
      "url": "https://www.zhihu.com/question/2114707700533745367",
      "excerpt": "据土耳其《决定报》网站12月11日报道，德国汽车博主托马斯·马伊赫扎克（Thomas Majchrzak）近日在视频中试驾一辆中国增程式电动汽车时，驾车经过福特汽车位于德国科隆的工厂，当场情绪失控落泪。 德国汽车博主试驾中国汽车时 经过即将关闭的福特工厂 当场情绪失控落泪",
      "meta": [
-      "296万热度",
+      "301万热度",
       "47 回答"
      ],
      "isNew": false,
@@ -102,7 +102,7 @@
      "url": "https://www.zhihu.com/question/2044833091848496486",
      "excerpt": "",
      "meta": [
-      "268万热度",
+      "272万热度",
       "83 回答"
      ],
      "isNew": false,
@@ -113,7 +113,7 @@
      "url": "https://www.zhihu.com/question/2114891816097035909",
      "excerpt": "岁末，一年一度的中央经济工作会议备受关注：总结2026年经济工作，分析当前经济形势，定调2027年经济工作。 12月9日至10日，中央经济工作会议在北京举行。 会议强调，做好2027年经济工作，把实施扩大内需战略和就业优先战略摆在突出位置。强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。 会议认为，做好明年经济工作，要把握好六个重大问题，加强民生保障和促进共同富裕是其一。会议提出，构建就业友好型发展方式，实施稳岗扩容提质行动，着力稳定高校毕业生、农民工等重点群体就业，做好灵活就业人员和新就业群体权益保障，深化欠薪治理。加强外包领域治理。 外包治理，意味着什么？ 加强外包领域治理，这是近年来中央经济工作会议公开的部署中首次提到的表述。 中央财经大学法学院教授沈建峰对《财经》表示，此次中央经济工作会议，对就业和劳动关系领域的问题，在多个方面给予了高度重视。其中，就业优先是近年来中央在宏观政策部署中持续强调的重要导向；灵活就业人员和新就业群体权益保障，是近年来数字经济与平台经济发展中的突出问题；欠薪治理，是劳动领域一直在着力解决的老问题；外包治理则是今年新增的重点。加强“外包领域治理”，这说明对外包领域出现的劳动者权益侵害、扰乱劳动力市场、安全生产风险等问题的重视。 长期关注劳动争议案件的上海汇业律师事务所高级合伙人洪桂彬表示，中央层面首次在“加强外包领域治理”等，是在坚持就业优先战略下，加力稳就业，并重点保障灵活就业人员和新就业群体、外包岗位劳动者等相对弱势群体的基本权益。 洪桂彬告诉《财经》，外包岗位多集中在可替代性较强、收入相对较低的一线生产制造、运输驾驶、零售促销、新业态平台用工等岗位。“从人员画像来讲，一般收入比较低，可替代比较强。”企业采用外包的主要动机，在于用工灵活、降低社保成本、规避劳务派遣比例限制、责任隔离等。同时，部分劳动者也会基于到手收入、就业机会等因素作出自主选择外包。 沈建峰认为，当前外包用工呈现规模扩张化、行业扩大化等趋势。以往，在建筑业等领域较多见，但近年来在服务业、制造业，甚至一些涉及安全生产领域和资格准入限制的行业也开始出现用工外包。中央经济工作会议首提外包治理，用工走向变化",
      "meta": [
-      "240万热度",
+      "243万热度",
       "83 回答"
      ],
      "isNew": false,
@@ -124,7 +124,7 @@
      "url": "https://www.zhihu.com/question/2115552407396545195",
      "excerpt": "正直、有趣：《饶议科学》的文化基调中国是历史悠久的文明古国，科学是人类智力的文化结晶。《饶议科学》顺应古代传统和现代文明，提倡和力行“为人正直、做事有趣”。《饶议科学》努力共享科学的文化。科学研究是探索真理，科学发现令人兴奋，技术发明可能有用。科学工作是一种生活方式，趣味是《饶议科学》的偏好。《饶议科学》努力分享教师的文化。活到老学到老是教师的日常生活，通过传统路径如书籍和文献以及现代渠道获取知识，通过传统的模式如课堂教学以及与时俱进的新方法如平台共享知识、文献、感想，是《饶议科学》的本职。《饶议科学》努力秉承传统的要求和现代的准则，对群体公德，认为“匹夫有责”。在可能的范围、在有一定把握的问题上力行不媚外在、只问良心、有德有言。讲究真实、诚恳、执着，无视奢华、虚伪、功利，是中国传统与现代科学的天然节点。https://mp.weixin.qq.com/s/zJW5reFj7RNSRkUiKtqTdA?mpshare=1&scene=1&srcid=1213pFqwllOfiMdyhAWEtgmV&sharer_shareinfo=9cdd9a508e2ce4d8c52f49b365f8bd3a&sharer_shareinfo_first=9cdd9a508e2ce4d8c52f49b365f8bd3a&version=5.0.9.99905&platform=mac#rd",
      "meta": [
-      "217万热度",
+      "219万热度",
       "42 回答"
      ],
      "isNew": false,
@@ -157,7 +157,7 @@
      "url": "https://www.zhihu.com/question/2097732642598924948",
      "excerpt": "",
      "meta": [
-      "91万热度",
+      "92万热度",
       "87 回答"
      ],
      "isNew": true,
@@ -168,8 +168,8 @@
      "url": "https://www.zhihu.com/question/2115357715342046671",
      "excerpt": "清华大学刘嘉教授说：“现在考清北，已经没有意义了❗️” 他说：“过去我们寒窗十几年，本质是一场记忆力竞赛，谁背得熟、背得多、考得高，谁就挤进名校。 可如今这些知识，全被喂进了大模型。 孩子苦背十年的东西，AI一秒调出来，记得更全、用得更准，甚至还会举一反三。屠龙之技练出来了，龙没了。” ​​​这话听着刺耳，但刘嘉确实戳中了一个真问题。2025年谷歌翻译迭代到能实时处理一百多种语言，顶级翻译学院的口笔译专业报名人数断崖式下跌。 ⚠️与之同时—— 2025届清华毕业生86%以上 进了国内重点领域和核心单位。并已经连续16年保持80%以上。 京外就业率也是连续十一年过半，2025届跟冲到56.3%",
      "meta": [
-      "86万热度",
-      "20 回答"
+      "87万热度",
+      "21 回答"
      ],
      "isNew": true,
      "image": ""
@@ -190,7 +190,7 @@
      "url": "https://www.zhihu.com/question/2115789523837777129",
      "excerpt": "据报道，近日，江苏省苏州市吴江区人民法院审理了一起老人在咖啡店被椅子绊倒受伤，诉请店家赔偿15万余元的民事赔偿案例。 一天，王阿姨和几个同伴在一家咖啡店内休息。坐了两个多小时后，王阿姨起身，被同行者所坐椅子绊到摔倒。咖啡店工作人员上前询问王阿姨是否需要去医院或者通知她的家属，王阿姨表示拒绝，称自己会和同伴一起自行前往医院。 第二天，王阿姨在家属的陪伴下到医院就诊，诊断为左髌骨骨折、左膝软组织损伤，医院要求王阿姨住院治疗。住院期间，王阿姨做了一系列检查，检查显示其存在心脑血管方面的基础疾病，医院为王阿姨实施了左髌骨骨折切开复位内固定手术。出院前，王阿姨进行了复查，检查结果提示其左侧下肢小腿肌间静脉丛血栓形成。 出院后不久，王阿姨的儿子报警称其母亲在咖啡店摔倒，需要查看监控。派出所接警后协助查看了事发当天咖啡店的监控，视频显示王阿姨因绊到椅子自己摔倒。 后王阿姨因左下肢深静脉血栓形成再次住院治疗，进行了相关手术。 二次入院后，王阿姨认为咖啡店应当保证顾客正常通行安全，合理设置桌椅间距及通道宽度，及时排除安全隐患，要求咖啡店承担侵权赔偿责任。咖啡店认为安全保障义务仅限于可预见、可预测的风险范围，并非对任何安全的保障。双方协商未果，王阿姨诉至法院，要求咖啡店赔偿各项损失。 江苏省苏州市吴江区人民法院经审理认为，店内桌椅摆放正常、通道无安全隐患，事发后被告（咖啡店负责人）及时询问原告（老人）并愿意提供帮助，已尽到合理安全保障义务。 原告作为完全民事行为能力人，其并非咖啡店的消费者，在店内占用座椅长时间休息且自身年事已高并患有基础疾病，久坐起身时，未审慎确认自身身体状况，未尽到合理注意义务，随即走动，被同行人员的椅子绊倒，相应损害系自身疏忽所致，不应由被告承担。最终，根据民法典相关规定，法院判决驳回原告的全部诉讼请求。该判决现已生效。 《中华人民共和国民法典》第一千一百九十八条规定，宾馆、商场、咖啡店等经营场所的经营者，确实对顾客负有安全保障义务。但这项义务并非无限责任，其边界通常被界定在合理限度内，即应以一般理性人的标准、在可控范围内予以认定。 本案中， 本案清晰厘定了安全保障义务的合理边界，在保护公民合法权益的同时，避免对善意行为人加以过重责任，既不苛责经营者，也不纵容不作为，体现了司法有力量、有是非、有温度，助力构建各方各尽其责的良性秩序，在社会善意与公共安全之间划出了一条可预期、可遵循的理性界线。 老人在咖啡店没有消费占座休息2小时，起身时被同伴椅子绊倒后骨折，向咖啡店索赔15万元，法院：驳回全部诉讼请求",
      "meta": [
-      "76万热度",
+      "77万热度",
       "72 回答"
      ],
      "isNew": false,
@@ -235,7 +235,7 @@
      "excerpt": "成飞的股价在 57 空战 之后，迅速拉了好几个涨停，直接翻了两三倍。结果现在基本已经跌回 57 之前了。 反而达索公司在 57 之后股价只是小幅波动。2025 年7 月份那次大跌是财报的原因，跟 57 影响不大，后面也拉回了，现在都创新高了。",
      "meta": [
       "71万热度",
-      "105 回答"
+      "106 回答"
      ],
      "isNew": false,
      "image": "https://pica.zhimg.com/50/v2-ab8760a41ea5fd2f42dc371d3bebe642_b.jpg"
@@ -267,7 +267,7 @@
      "url": "https://www.zhihu.com/question/2115900699707969749",
      "excerpt": "《白银之城》全球公测正式开启。作为曾经名噪一时的侦探，你将重回光辉的白银城，探寻凶案与阴谋之下的隐秘真相。参与「《白银之城》的童话谜局」圆桌，分享你的测评、攻略、剧情分析与考据等内容，和其他侦探一起畅聊白银之城的童话谜局！",
      "meta": [
-      "66万热度",
+      "62万热度",
       "40 回答"
      ],
      "isNew": false,
@@ -318,17 +318,6 @@
      "image": ""
     },
     {
-     "title": "为什么打猎很多时候都会使用中折式霰弹枪？",
-     "url": "https://www.zhihu.com/question/2019182578951811162",
-     "excerpt": "",
-     "meta": [
-      "59万热度",
-      "17 回答"
-     ],
-     "isNew": false,
-     "image": "https://pic1.zhimg.com/50/v2-10cdda74ca8ce2daf6c4019e1f4a9c20_b.jpg"
-    },
-    {
      "title": "后轮转向到底有什么用？一辆几百万的豪车需要，十几万的家用车也需要吗？",
      "url": "https://www.zhihu.com/question/2113413662216021473",
      "excerpt": "后轮转向被认为可以改善大型车辆的转弯半径和高速稳定性，但它也会增加系统复杂度和维护成本。它在日常掉头、停车和高速变道时究竟有多大帮助？是不是所有车型都有必要搭载？",
@@ -338,6 +327,17 @@
      ],
      "isNew": false,
      "image": "https://pic3.zhimg.com/50/v2-e82e05e68b04e3520f036973614c8120_b.jpg"
+    },
+    {
+     "title": "为什么打猎很多时候都会使用中折式霰弹枪？",
+     "url": "https://www.zhihu.com/question/2019182578951811162",
+     "excerpt": "",
+     "meta": [
+      "59万热度",
+      "17 回答"
+     ],
+     "isNew": false,
+     "image": "https://pic1.zhimg.com/50/v2-10cdda74ca8ce2daf6c4019e1f4a9c20_b.jpg"
     }
    ],
    "topic": "life"
@@ -348,7 +348,7 @@
    "name": "知乎日报",
    "sub": "今日",
    "home": "https://daily.zhihu.com/",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "三颗恒星以上的恒星系系统能运转的起来吗 ？",
@@ -387,7 +387,7 @@
    "name": "果壳",
    "sub": "科学人",
    "home": "https://www.guokr.com/scientific/",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "超市里的霜打菜这么甜，能不能自己在冰箱里冻出来？",
@@ -488,7 +488,7 @@
    "name": "阮一峰",
    "sub": "科技爱好者周刊",
    "home": "https://www.ruanyifeng.com/blog/weekly/",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
@@ -520,7 +520,7 @@
    "name": "机器之心",
    "sub": "文章库",
    "home": "https://www.jiqizhixin.com/articles",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "换一波Agent经验就清零？UIUC等发布Relic，给多智能体团队立「规矩」",
@@ -657,7 +657,7 @@
    "name": "晚点",
    "sub": "LatePost",
    "home": "https://www.latepost.com/",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "造出两百万辆 “剁椒鱼头” 的五菱，也随大流去造高价大车了",
@@ -749,13 +749,15 @@
    "home": "https://newsletter.semianalysis.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "美国建数据中心的人手要不够了吗？",
      "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
      "excerpt": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
      "time": "2026-12-12T08:22:29.000Z",
+     "paid": true,
+     "free": 95,
      "meta": [],
      "digest": {
       "lead": "SemiAnalysis 用自建的 Labor Model 测算后认为，美国建数据中心的工人总量够用，难点是把人调到工地所在的地方。作者判断这主要是物流问题，未来两年不会成为结构性瓶颈。",
@@ -815,6 +817,8 @@
      "url": "https://newsletter.semianalysis.com/p/vlsi2026",
      "excerpt": "VLSI 2026 Roundup",
      "time": "2026-12-10T02:40:53.000Z",
+     "paid": true,
+     "free": 100,
      "meta": [],
      "digest": {
       "lead": "SemiAnalysis 综述 VLSI 2026：三家代工厂的 GAA 节点都只做半代改进，分歧集中在背面供电路线上。CFET、后铜互连、High-NA 拼接、千层 NAND 和 3D DRAM 均有进展，但作者认为多数仍停留在工艺演示阶段。",
@@ -884,6 +888,8 @@
      "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
      "excerpt": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
      "time": "2026-12-04T22:19:30.000Z",
+     "paid": true,
+     "free": 94,
      "meta": [],
      "digest": {
       "lead": "作者认为 Jensen 虽已复任，但美国对华芯片管制已经升级，不会回到原状。文章梳理 BIS 新规、待入法的 RASA 与 MATCH，以及中国已经开始的反制。",
@@ -944,6 +950,8 @@
      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
      "excerpt": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
      "time": "2026-12-04T04:01:50.000Z",
+     "paid": true,
+     "free": 92,
      "meta": [],
      "digest": {
       "lead": "作者认为 Amazon 的自研芯片已经证明自己：Trainium3 在 InferenceX 上的每美元性能优于 GB300。Amazon 还计划把 Annapurna 的芯片直接对外销售，文章逐项介绍 Re:Invent 2026 的硬件发布。",
@@ -1001,6 +1009,8 @@
      "url": "https://newsletter.semianalysis.com/p/cybersecurity-monday-the-covid-moment",
      "excerpt": "Cracking Encryption, AI-Driven Asymmetry, Rising CVE Counts, Software Supply Chain Attacks, Data Breaches, Bungled Upgrades, and Implications",
      "time": "2026-11-30T13:22:31.000Z",
+     "paid": true,
+     "free": 75,
      "meta": [],
      "digest": {
       "lead": "作者认为网络安全正在经历史上最大的变化，现在相当于 2020 年 1 月的疫情初期：模型既是病毒也是疫苗，前沿实验室一边制造威胁、一边卖防御。",
@@ -1060,6 +1070,8 @@
      "url": "https://newsletter.semianalysis.com/p/trainium3-inferencex",
      "excerpt": "Better Perf TCO vs NVIDIA GB300, First Principles Physics-Based Architecture, High MFU and MBU, UBenchX, Low Latency, Alisa Liu vs Eileen Gu",
      "time": "2026-11-27T15:54:59.000Z",
+     "paid": true,
+     "free": 93,
      "meta": [],
      "digest": {
       "lead": "Trainium3 已上线 InferenceX，按 TCO 计的 token 生成成本与 Nvidia GB300 互有胜负甚至胜出。作者认为原因不只是 Amazon 的低成本供应链，还有为 ML 从头设计的微架构。",
@@ -1111,6 +1123,8 @@
      "url": "https://newsletter.semianalysis.com/p/evaluating-recent-model-releases",
      "excerpt": "GPT-6.2 Astra takes the crown but bad at software engineering, Gemini 4 Neon is an impressive improvement from Google but still overrated, Fable 5.2 is smart but expensive, and new Chinese models as well",
      "time": "2026-11-26T00:05:35.000Z",
+     "paid": true,
+     "free": 99,
      "meta": [],
      "digest": {
       "lead": "GDPx 榜单更新后，GPT-6.2 Astra 以 19.3% 居首，Fable 5.2 以 16.4% 第二。作者认为 OpenAI 和 Anthropic 仍自成一档，Google 是距离较远的第三。",
@@ -1166,6 +1180,8 @@
      "url": "https://newsletter.semianalysis.com/p/nvidia-and-the-world-without-jensen",
      "excerpt": "英伟达到头了吗？出口管制、RASA、对开源和供应链的影响、绯闻风波、美国仍依赖中国",
      "time": "2026-11-12T18:06:26.000Z",
+     "paid": true,
+     "free": 91,
      "meta": [],
      "digest": {
       "lead": "文章称 Jensen Huang 已不再担任 Nvidia CEO。作者认为这家公司是围绕他一个人搭建的，他离开后决策、供应链掌控和开源生态都会受损，对华芯片限制也会加速。",
@@ -1221,6 +1237,8 @@
      "url": "https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner",
      "excerpt": "风电供能的 800MW 园区，一年内建成 120MW，5MW 固态变压器原生 800V 直流试点，以及不用中央冷水机组的冷却设计",
      "time": "2026-11-07T19:01:39.000Z",
+     "paid": true,
+     "free": 49,
      "meta": [],
      "digest": {
       "lead": "SemiAnalysis 9 月实地走访内蒙古乌兰察布的 Galaxy 园区，该园区由 Envision 持有，规划最高 800MW IT 容量。作者认为其建设速度、规模、低成本和垂直整合程度都很突出。",
@@ -1269,6 +1287,8 @@
      "url": "https://newsletter.semianalysis.com/p/tpu-strikes-the-king",
      "excerpt": "CUDA 护城河的可行替代、英伟达紧张到加班加点、黄仁勋的反击、Kimi K3、Muse Spark 开放、Qwen、GLM5.3、TorchTPU、vLLM、SGLang、llm-d、Ray",
      "time": "2026-11-05T19:03:45.000Z",
+     "paid": true,
+     "free": 97,
      "meta": [],
      "digest": {
       "lead": "SemiAnalysis 发布 TPUv7（Ironwood）在 AgentX 长上下文、多轮 agentic 推理基准上的首批正式结果，称它在四个模型上的每美元性能要么有竞争力，要么是当前最佳。",
@@ -1328,7 +1348,7 @@
    "home": "https://www.dwarkesh.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "Anthropic 和 OpenAI 应该发布它们秘而不宣的内部模型",
@@ -1645,7 +1665,7 @@
    "home": "https://jack-clark.net/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "Import AI 484：半自主 AI 科研；Google 的细胞大模型；一封写给 AI 的情书",
@@ -1929,13 +1949,15 @@
    "home": "https://www.interconnects.ai/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "最新开放模型盘点（第 26 期）：今天有新 DeepSeek，Thinking Machines 登顶，监管未明之际终于等来 Qwen 4",
      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
      "excerpt": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
      "time": "2026-12-14T13:46:03.000Z",
+     "paid": true,
+     "free": 64,
      "meta": [],
      "digest": {
       "lead": "作者 Nathan 认为，美国正出现近几年最大的一波针对开源 AI 的监管提案，但开放模型本身仍在密集发布：DeepSeek 当天发布新模型，Thinking Machines 和 Qwen 也有重要更新。",
@@ -2214,6 +2236,8 @@
      "url": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
      "excerpt": "Our first open model economy research note for paid subscribers.",
      "time": "2026-11-04T16:35:44.000Z",
+     "paid": true,
+     "free": 32,
      "meta": [],
      "digest": {
       "lead": "作者试图估算开放模型推理市场的规模和增速，以及它相对 OpenAI、Anthropic 是否只是零头。公开部分只给出了衡量方法和初步数据，尚未给出结论。",
@@ -2285,7 +2309,7 @@
    "home": "https://www.chinatalk.media/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "用色谱法分离稀土",
@@ -2536,7 +2560,7 @@
    "home": "https://aswathdamodaran.blogspot.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "AI 时代的教学：我的 2027 年春季课程",
@@ -2834,7 +2858,7 @@
    "home": "https://www.construction-physics.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "技术搜索的结构",
@@ -3179,7 +3203,7 @@
    "name": "张小珺",
    "sub": "商业访谈录",
    "home": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络",
@@ -3280,7 +3304,7 @@
    "name": "晚点聊",
    "sub": "LateTalk",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61933ace1b4320461e91fd55",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
@@ -3381,7 +3405,7 @@
    "name": "硅谷101",
    "sub": "科技深度专题",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
@@ -3482,7 +3506,7 @@
    "name": "42章经",
    "sub": "AI 创业",
    "home": "https://www.xiaoyuzhoufm.com/podcast/648b0b641c48983391a63f98",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "那些年的 SaaS 创业者，今天怎么样了？ | 对谈订单来了创始人爱翔",
@@ -3583,7 +3607,7 @@
    "name": "乱翻书",
    "sub": "互联网圆桌",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61358d971c5d56efe5bcb5d2",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "291.赶上一个大时代，然后呢？",
@@ -3684,7 +3708,7 @@
    "name": "知行小酒馆",
    "sub": "投资理财",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6013f9f58e2f7ee375cf4216",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "E262 不想上班了，想全职在家研究钱生钱，可行吗？",
@@ -3785,7 +3809,7 @@
    "name": "商业就是这样",
    "sub": "商业案例",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6022a180ef5fdaddc30bb101",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "特番｜把豆包放进车里，拢共分几步？",
@@ -3886,8 +3910,17 @@
    "name": "V2EX",
    "sub": "分享创造",
    "home": "https://www.v2ex.com/go/create",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
+    {
+     "title": "Glint · 划词工具栏、截图 OCR 和离线中英互译（ Linux / Windows / macOS）",
+     "url": "https://www.v2ex.com/t/1264702",
+     "excerpt": "[GitHub · 30 秒演示](https://github.com/xavier-chen/Glint#readme) ｜ [Glint v0.7.0 三平台安装包](https://github.com/xavier-chen/Glint/releases/latest) **划词工具栏** 复制、粘贴、全选、翻译、打开链接、Google 搜索 ![图标加文字](https://raw.githubusercontent.com/xavier-chen/Glint/main/docs/images/toolbar.png) ![纯图标](https://raw.githubuserco",
+     "meta": [
+      "0 回复"
+     ],
+     "time": "2026-12-14T18:03:07.000Z"
+    },
     {
      "title": "做了个 Linux 托盘工具 PlumeDrop，让 Ubuntu 出现在 iPhone 的隔空投送里",
      "url": "https://www.v2ex.com/t/1264701",
@@ -3968,15 +4001,6 @@
       "0 回复"
      ],
      "time": "2026-12-14T13:14:31.000Z"
-    },
-    {
-     "title": "建了个 TG 频道投稿审核 bot，才发现 AI 的强大。",
-     "url": "https://www.v2ex.com/t/1264668",
-     "excerpt": "原本就是代码小白，如今 AI 时代，各位都是大师了。 TG 频道投稿审核 bot，已开源 MIT：https://github.com/7685857/toolchecklab-bot 跑在 Cloudflare Workers + D1 免费额度，不用服务器、不用 Docker 投稿人私聊 bot 发文字/图片/视频，管理员在 TG 里打开 Mini App 审核页点发布、排期或拒绝 投稿人能查状态，拒绝带理由，能撤回；支持多频道、媒体组、黑名单、统计 和同类比就一句：TelePost 要 Python/Docker 自备机器，功能比这个全；这个赢在部署不要钱。 既然做了 bot，顺便就想搞",
-     "meta": [
-      "0 回复"
-     ],
-     "time": "2026-12-14T13:10:46.000Z"
     }
    ],
    "topic": "share"
@@ -3988,7 +4012,7 @@
    "sub": "GitHub 星数",
    "brief": true,
    "home": "https://github.com/search?q=agent+skills&type=repositories&s=stars&o=desc",
-   "updatedAt": "2026-12-14T18:01:01.496Z",
+   "updatedAt": "2026-12-14T18:05:25.717Z",
    "items": [
     {
      "title": "mattpocock/skills",

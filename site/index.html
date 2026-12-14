@@ -72,6 +72,7 @@
   }
   .meta { margin-top: 8px; font-size: 12px; color: var(--ink-3); display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
   .tag { color: var(--accent); background: var(--accent-soft); border-radius: 3px; padding: 0 5px; font-weight: 600; }
+  .tag.paid { color: var(--ink-2); background: transparent; border: 1px solid var(--line); font-weight: 400; }
   .thumb { width: 96px; height: 68px; object-fit: cover; border-radius: 6px; background: var(--line); }
   .item.read h3, .item.read .rank { color: var(--read); }
   @media (hover: hover) { .item a:hover h3 { text-decoration: underline; text-underline-offset: 4px; } }
@@ -287,6 +288,15 @@
       : el('p', { class: 'lede' }, it.excerpt);
   }
 
+  // A subscriber-only article is marked when a real part of it is behind the paywall.
+  // Many such posts keep nearly everything public and only hold back an appendix; those
+  // read as free and get no mark. `free` is the share of the text that is public.
+  function paidTag(it) {
+    if (!it.paid || it.free >= 90) return null;
+    return el('span', { class: 'tag paid', title: '付费订阅文章，数字是不付费能读到的比例' },
+      it.free ? `付费 · 免费可读 ${it.free}%` : '付费');
+  }
+
   function row(it, index, read, compact, brief) {
     return el('li', { class: 'item' + (read.has(it.url) ? ' read' : '') },
       el('a', { href: hrefFor(it), target: '_blank', rel: 'noopener noreferrer', onclick: (e) => openItem(e, it) },
@@ -297,6 +307,7 @@
           (!compact || brief) && it.excerpt && !it.digest && excerptOf(it),
           el('div', { class: 'meta' },
             it.isNew && el('span', { class: 'tag' }, '新'),
+            paidTag(it),
             (it.meta || []).map((m) => el('span', {}, m)),
             it.time && liveAgo(it.time))),
         !compact && image(it.image, 'thumb')),
