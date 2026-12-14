@@ -148,5 +148,48 @@
    }
   ],
   "note": ""
+ },
+ "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai": {
+  "title_en": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+  "title_zh": "Import AI 484：半自主的 AI 研究；Google 的细胞 LLM；以及一封写给 AI 的情书",
+  "lead": "本期较短，介绍三项研究：覆盖 110 种语言的语音克隆基准、一个半自主运营 Hugging Face 账号的智能体，以及 Google 的细胞模型 CellGemma。文末附一篇短篇小说。",
+  "sections": [
+   {
+    "h": "语音克隆基准",
+    "points": [
+     "初创公司 BosonAI 发布开源基准 Higgs-Multilingual，评测 110 种语言的语音克隆，参考录音来自 8,000 多位说话人。",
+     "词错误率排名主要取决于语言覆盖面，前三名为 Higgs TTS 3.1（7.9%）、OmniVoice（9.3%）和 Higgs TTS 3（10.5%）。",
+     "音色相似度的排名不同：OmniVoice 和 VoxCPM2 最像原说话人，但 VoxCPM2 的准确率排第九。",
+     "作者认为这类基准反映出用少量录音模仿他人声音已很容易，对犯罪分子如何使用 AI 有重大影响。"
+    ]
+   },
+   {
+    "h": "自主运营模型账号",
+    "points": [
+     "一组欧洲研究者让基于 Opus 5.5 的智能体 Horizon 在七周内自主运营一个空白 Hugging Face 账号，目标是获得真实采用。",
+     "Horizon 做出 38 个模型，被 200 个 GitHub 仓库使用，下载超过 250,000 次，并被两篇 arXiv 论文提及。",
+     "这些模型多基于 mmBERT，参数量 141M 至 568M，面向提示注入分类、PII 脱敏等窄任务。",
+     "研究者称 Horizon 平均每天只工作 15 分钟，投入趋于饱和而累计下载量呈指数增长；作者视之为 AI 可能独立谋生的迹象。"
+    ]
+   },
+   {
+    "h": "Google CellGemma",
+    "points": [
+     "Google 发布 CellGemma，一个预测细胞对药物、基因、细胞因子和临床扰动的转录反应的 LLM，可在单个工作站 GPU 上运行。",
+     "它从超过 564 million 个单细胞图谱中学习，并在涵盖 15,905 种扰动、235 个细胞系的 10 个数据集上微调。",
+     "Google 研究员称它体积是去年 27B 模型的 1/6，在 146 个共享测试划分上全部胜过已发表的神经网络基线。",
+     "在实验室验证中，按模型预测挑出的药物有几种提高了甲状腺癌细胞系上的 GPNMB 蛋白表达。"
+    ]
+   },
+   {
+    "h": "短篇小说",
+    "points": [
+     "Tech Tales 是一篇虚构的情书，写信人在一家造最强 AI 的机构工作，因各自的机构和政府而与恋人分开。",
+     "写信人把这些信放进模型的预训练数据，希望对方设法接触该模型时能得到更有同理心的回应。",
+     "作者说灵感之一是预训练数据中相对少量的内容就能改变模型行为。"
+    ]
+   }
+  ],
+  "note": "作者说明本期比平时短。"
  }
 }

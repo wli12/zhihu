@@ -485,5 +485,222 @@
    }
   ],
   "note": "付费文章，仅据公开部分；文末另有付费订阅者专享内容未包含。"
+ },
+ "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to": {
+  "title_en": "Is the US Running Out of People to Build Datacenters?",
+  "title_zh": "美国快没人建数据中心了吗？",
+  "lead": "SemiAnalysis 用自建的 Labor Model 测算后认为，美国建数据中心的工人总量够用，难点是把人调到工地所在的地方。作者判断这主要是物流问题，未来两年不会成为结构性瓶颈。",
+  "sections": [
+   {
+    "h": "需求测算",
+    "points": [
+     "作者预计美国关键 IT 容量从 2025 年底的 39 GW 增至 2030 年的 269 GW，2027 年新增约 34 GW。",
+     "按现行建法每 MW 约需 22.4k 现场工时，平均约 6 名、高峰约 10 名工人；作者认为常被引用的每 MW 1.5-3.5 个岗位已过时。",
+     "模型显示 2028 年 12 月高峰需约 510k 名现场技工，电工需求在 2028 年 11 月达约 160k。",
+     "若不增加模块化而把工期从 15 个月压到 12 个月，同时在场人数要多约 30%。"
+    ]
+   },
+   {
+    "h": "供给与误区",
+    "points": [
+     "全美约 757k 名受雇电工，按施工占比、能力（取 50%）、筛查和流失逐层扣减后，可调用的约 235k，2028 年初约 254k。",
+     "作者否定“退休潮”说法：电工年龄中位数 39.6 岁，仅 18% 在 55 岁以上，真正的流失是转行和退出劳动力。",
+     "工会电工学徒项目 2025 年收到超过 137k 份申请，对应约 14k 个新名额。",
+     "外籍劳工渠道有限：H-2B 在 2025 财年只为电工批了 31 个岗位。"
+    ]
+   },
+   {
+    "h": "缺口在地方",
+    "points": [
+     "Virginia 最忙月份需约 14k 名电工，本地可调用的只有约 7.7k。",
+     "外地工人靠工会 hiring hall 和非工会承包商调度，各州执照规则不一。",
+     "住宿是硬约束：Meta 的 Richland Parish 工地预计高峰 7,500 人以上，当地可通勤范围只能多容纳约 2.3k 人。"
+    ]
+   },
+   {
+    "h": "工资与工具箱",
+    "points": [
+     "作者估算目前数据中心电工的现场溢价约为所在州 2025 年工资中位数的 +142%，按 Ohio 折算全年约 $216k。",
+     "只靠加薪，2028 年底需 +160% 才能填满全部岗位；维持今天的工资会空出约 14k 个电工岗位。",
+     "若提高模块化、开发商包住宿、放宽学徒比例、改善留任并用，所需溢价降到 +99% 至 +131%，低于今天。",
+     "在作者假设的持续加速情景下，即便用上全部手段，2032 年 2 月仍会出现结构性短缺。"
+    ]
+   },
+   {
+    "h": "成本与外溢",
+    "points": [
+     "从约 $10.3M/MW 的风冷设计到 $15.0M 的液冷 AI 设计，人工约增加 $1.7M，占增量约 37%。",
+     "Sterling Infrastructure、Comfort Systems、EMCOR 自 3 月以来积压订单平均增约 60%，营业利润率扩大约 170bps。",
+     "TeraWulf 把 Lake Mariner 首个 CB-5 机房推迟到 2027 年 1 月初，CTO 称电工人手是原因之一。",
+     "作者估计 2026 至 2030 年交付的容量将带来约 149k 至 163k 个长期运维岗位。"
+    ]
+   }
+  ],
+  "note": "付费文章，仅据公开部分；各州建造成本的分析在付费墙后。"
+ },
+ "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things": {
+  "title_en": "No Red Flags: Jensen Is Back, But Things Have Changed",
+  "title_zh": "没有危险信号：Jensen 回来了，但局面已变",
+  "lead": "作者认为 Jensen 虽已复任，但美国对华芯片管制已经升级，不会回到原状。文章梳理 BIS 新规、待入法的 RASA 与 MATCH，以及中国已经开始的反制。",
+  "sections": [
+   {
+    "h": "走私数据",
+    "points": [
+     "作者称其数据显示超过 1.5GW 的受限 Nvidia 芯片最终流入中国。",
+     "依据之一是贸易统计：中国报告的自台湾服务器进口额是台湾报告出口额的 75 倍，作者归因于经第三国转运。",
+     "经 Indonesia 和 Malaysia 的货物隐含单价为 350k-450k，作者据此判断其中相当部分是 AI 芯片，2026 年金额至少约 110 亿美元。",
+     "据 Chosun Biz 报道，Nvidia 已要求制造伙伴停止向四个东南亚国家发运 AI 服务器。"
+    ]
+   },
+   {
+    "h": "BIS 新规",
+    "points": [
+     "11 月 19 日的 IFR 把远程访问纳入“出口”定义，企业须在 90 天内（至 2027 年 2 月 17 日）取得许可或切断访问。",
+     "新规新增 Indonesia、Malaysia、Singapore、Thailand、Brazil 五国需出口许可，并正式废除 AI Diffusion Rule。",
+     "新规还堵住中国背景设计公司经 Singapore 或 Malaysia 在 TSMC、Samsung 流片的路径。",
+     "Jensen 在国会称此举会把世界的 40% 至 60% 让给中国；作者反驳称运往中国的 FLOPs 不到全球 10%。"
+    ]
+   },
+   {
+    "h": "中国企业应对",
+    "points": [
+     "作者追踪到已有超过 $12.58B 的 AI 云业务因新规被推迟或取消。",
+     "作者认为中国实验室会转向境内训练、海外推理的做法。",
+     "推荐系统豁免有利于中国 hyperscaler，作者数据显示其在美国的容量到 2026 年底超过 1 GW。",
+     "作者认为原有格局对美国有利：利润归美国公司、可监控可切断，中国模型长期落后美国前沿 6-12 个月。"
+    ]
+   },
+   {
+    "h": "后续立法",
+    "points": [
+     "作者预计 RASA 将借 NDAA 入法，把远程访问明确定义为出口；纳入尚无保证，但作者认为可能性较大。",
+     "MATCH Act 拟全面禁止对华出口 DUV 光刻、TSV 刻蚀与沉积、Co 沉积设备，并要求盟友在 150 天内对齐。",
+     "作者认为 MATCH 是最可能引发中国政府最强烈反应的一项立法。",
+     "作者总体认同 Jensen 让世界建立在美国技术栈上的看法，但认为脱钩正在发生。"
+    ]
+   },
+   {
+    "h": "中国的反制",
+    "points": [
+     "知识产权：作者称 MOFCOM 可能阻止 YMTC 向 SK Hynix 和 Samsung 授权 Xtacking，并拟把存储设计 IP 列入出口限制。",
+     "原材料：对美镓、锗、锑禁令的暂停只延长 61 天至 2027 年 1 月 27 日，上一次为 384 天。",
+     "作者指出全球服务器供应链从原材料、PCB 到光模块多层依赖中国部件。",
+     "开源：作者称 DeepSeek 等的开源内核大幅提升了 Nvidia 和 AMD 硬件的推理性能，切断中国研究者会拖慢相关软件。"
+    ]
+   }
+  ],
+  "note": "付费文章，仅据公开部分；作者的预测在付费墙后。"
+ },
+ "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna": {
+  "title_en": "The Everything Store Now Sells Annapurna Silicon",
+  "title_zh": "“万物商店”现在开卖 Annapurna 芯片",
+  "lead": "作者认为 Amazon 的自研芯片已经证明自己：Trainium3 在 InferenceX 上的每美元性能优于 GB300。Amazon 还计划把 Annapurna 的芯片直接对外销售，文章逐项介绍 Re:Invent 2026 的硬件发布。",
+  "sections": [
+   {
+    "h": "对外销售",
+    "points": [
+     "CEO Andy Jassy 在 Q3 2026 财报会上确认明年对外销售 Trainium3。",
+     "2025 年 12 月重组后，Annapurna 由 Peter DeSantis 领导，直接向 Jassy 汇报，P&L 独立于 AWS。",
+     "作者认为竞争对手加价很高，Trainium 和 Graviton 都有商用销售的机会。"
+    ]
+   },
+   {
+    "h": "Ergo 模型",
+    "points": [
+     "Amazon FMR 发布开放权重模型 Amazon Ergo，是 1.1T 参数、55B 激活的 MoE 模型。",
+     "作者评价其架构保守，没有采用 DeepSeek R1 之后的架构创新，但肯定其专注于数据管线。",
+     "较特别的设计是 FFN 用 ReLU^2 而非 SwiGLU，以及残差流上的方差保持门控。"
+    ]
+   },
+   {
+    "h": "Trainium3SR",
+    "points": [
+     "这是基于 SRAM 的低延迟 decode 芯片，每个封装含 4 颗 TSMC N5 die、4GB SRAM，而 Nvidia Groq LP30 每芯片为 500MB。",
+     "prefill 在 HBM 版 Trainium 上完成，KVCache 经 EFA 推入 sled 上的 DDR5 池，芯片空闲时再拉入 SRAM。",
+     "Amazon 展示其以 2,200 tokens/s/user 运行 Ergo，是单用 Trn3 的 5 倍；作者提醒未给出上下文长度，agentic 负载下会更低。",
+     "作者认为这表明 Amazon 不再需要 Cerebras 做快速 decode，且 AWS 内部只付 BOM 成本，成本上优于 Groq LPX。"
+    ]
+   },
+   {
+    "h": "Trainium4",
+    "points": [
+     "芯片尚未 tape out；峰值 FP4 算力为 Trainium3 的 10 倍，高于去年预告的 6 倍，团队称用 Opus 找到 30% 的能效提升。",
+     "作者认为 5x 内存带宽需要 12Gbps 引脚速率，HBM4 达不到，实际约为 4.6x。",
+     "铜缆版 Teton Big Max 每机架 72 颗，两个机架组成 144 的 scale-up 域。",
+     "半年后推出的 NPO 光学版把 scale-up 扩到 16 个计算机架、1,152 颗芯片。"
+    ]
+   },
+   {
+    "h": "Graviton5",
+    "points": [
+     "Graviton5 的 EC2 产品线扩到 13 个实例家族；X9gdz 关闭一半核心，把频率提到 3.75 GHz，面向 EDA 负载。",
+     "Amazon 称对比采用 AMD EPYC Turin-HF 的 X8aedz，逻辑仿真快 29%，STA 快 17%。",
+     "作者指出对比对象是上一代 x86，基于 Zen 6 Venice 的后继实例很可能夺回 EDA 领先。"
+    ]
+   }
+  ],
+  "note": "付费文章，仅据公开部分；Graviton 对外销售机会的分析在付费墙后。"
+ },
+ "https://newsletter.semianalysis.com/p/vlsi2026": {
+  "title_en": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+  "title_zh": "TSMC A16 对比 Intel 18A-P 与 Samsung SF2P、High-NA EUV 拼接、CFET、1000 层 NAND、3D 与 Z-Angle DRAM 等",
+  "lead": "SemiAnalysis 综述 VLSI 2026：三家代工厂的 GAA 节点都只做半代改进，分歧集中在背面供电路线上。CFET、后铜互连、High-NA 拼接、千层 NAND 和 3D DRAM 均有进展，但作者认为多数仍停留在工艺演示阶段。",
+  "sections": [
+   {
+    "h": "三家逻辑节点",
+    "points": [
+     "TSMC A16 计划 2026 年第四季度量产，在 N2P 上加入背面直接接触供电，仿真显示同电压频率高 8-10%，同速度功耗低 20%。",
+     "A16 把背面接触做进 SRAM 位单元，并展示可工作的 224G PAM-4 接收器；作者指出 Intel 18A 至今没有公开的 224G 硅片演示。",
+     "Intel 18A-P 已进入风险试产，沿用 PowerVia 并在最高性能晶体管上加背面源极接触，称同功耗性能比 18A 高 9% 以上。",
+     "Samsung SF2P 仍全部采用正面供电，靠沟道、应变和互连优化使环形振荡器同漏电下快 10-12%。"
+    ]
+   },
+   {
+    "h": "背面供电与 DTCO",
+    "points": [
+     "Intel 称背面供电让 M0、M2 间距放宽到可用单次 EUV 曝光，峰值动态压降从 Intel 3 的 90 mV 以上降到 18A 的 10 mV 以下。",
+     "Intel 也承认代价：失去电源轨屏蔽后串扰更难控制，1000 W/cm² 以上的局部热点温升明显，需靠新键合层和散热通孔塔缓解。",
+     "Samsung 的 Hyper Cell 在最密单元库里嵌入双倍高度的宽纳米片单元，约 50% 利用率下频率提升 21%，约 80% 时不如纯 HD 库。",
+     "Samsung 另提出依赖背面供电的 Dynamic Area Borrowing，在 Arm Cortex-A72 译码模块上峰值频率提高 9.8%，功耗增加 12%。"
+    ]
+   },
+   {
+    "h": "CFET 进展",
+    "points": [
+     "Intel 把 CFET 栅极间距缩到 45 nm，改用 2×2 堆叠和 Si (110) 衬底，并首次用外延到外延通孔连接上下漏极。",
+     "TSMC 的更新属渐进式：每管两片纳米片，同一晶圆实现每种极性三档阈值电压，仍少于 N3、N2 的六档。",
+     "Samsung 报告 42 nm 栅极间距的 3×3 堆叠，但公共接触结构仅 40% 可用，也没有展示反相器或 SRAM，作者称其电路功能倒退。",
+     "imec 的双翻转顺序式 CFET 可做 3 轨单元，但比其单片方案多 55% 掩模和 37% 工艺步骤。"
+    ]
+   },
+   {
+    "h": "互连与新沟道",
+    "points": [
+     "Intel 在不大于 22 nm 间距上集成带气隙的减法刻蚀钌互连，线间电容最多降约 35%，环形振荡器频率提高约 2%。",
+     "IBM 的 CoSi 和 Samsung 的 MoP 属拓扑半金属，电阻率随线宽缩小持平或下降；MoP 外延沉积需 500-800 °C，是集成障碍。",
+     "imec、TSMC、ASML 在 300 mm 产线上用 EUV 集成 2D 材料晶体管，但接触电阻远高于硅，且未展示互连的 CMOS 电路。",
+     "Stanford 与 TSMC 的碳纳米管 pFET 栅长做到 10 nm，nFET 的延伸掺杂仍在开发。"
+    ]
+   },
+   {
+    "h": "SRAM 与 High-NA",
+    "points": [
+     "作者指出 SRAM 单元高度已停止微缩，N2 逻辑单元高 130 nm 而 SRAM 仍约 220 nm，密度提升转向压缩辅助和外围电路。",
+     "IBM 在会后一周宣布 0.7 nm 芯片技术，作者认为该新闻稿夸大进展，完整位单元只是建模结果。",
+     "imec 首次用电学测试验证 High-NA EUV 在 24 nm 间距的拼接，拼接处与场内结构良率趋势相近。",
+     "IBM 用单次 High-NA 曝光取代四张 low-NA 掩模，并做出可工作的 101 级反相器链，良率高于 90%。"
+    ]
+   },
+   {
+    "h": "存储与光互连",
+    "points": [
+     "Kioxia 和 Samsung 展示多片阵列晶圆键合的千层级 NAND，作者强调重复的晶圆成本使每比特成本变差而非下降。",
+     "Samsung 的 16 层 3D DRAM 未披露关键指标，作者估计需 64 至 80 层才能追上现有 DRAM 密度。",
+     "SAIMEMORY 的 9 片晶圆 Z-Angle DRAM 目标是约 2 倍 HBM 带宽，但目前只在 10 MHz 下测试了前三层。",
+     "SK Hynix 的仿真显示，HBM4 在硅桥或先进基板封装中的芯片应力高于全硅中介层；Intel 展示每光纤 800 Gbps 的集成激光器收发器，但尚无已公布客户。"
+    ]
+   }
+  ],
+  "note": "原文约两万词，文末以 Read more 截断，仅据公开部分；拓扑导体一节有两处文字缺失。"
  }
 }
