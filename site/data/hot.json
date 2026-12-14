@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T17:50:02.544Z",
+ "updatedAt": "2026-12-14T17:50:32.999Z",
  "sources": [
   {
    "id": "zhihu",
@@ -7,14 +7,14 @@
    "name": "知乎",
    "sub": "热榜",
    "home": "https://www.zhihu.com/hot",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "如何评价 Deepseek V4.1-Flash-1214？",
      "url": "https://www.zhihu.com/question/2115879674416981763",
      "excerpt": "DeepSeek V4.1 Flash 通过英伟达和昇腾 950DT GPU 联合训练，现已迭代至最新版本 DeepSeek-V4.1-Flash-1214，官方网页端、APP 与 API 模型已同步变更为新模型。API 调用方式与价格保持不变，仍使用deepseek-flash即可访问最新模型。更新日志 | DeepSeek API DocsDeepSeek V4.1 Flash 进阶更新：自主执行，一步到位",
      "meta": [
-      "7814万热度",
+      "7816万热度",
       "650 回答"
      ],
      "isNew": false,
@@ -25,7 +25,7 @@
      "url": "https://www.zhihu.com/question/2115590852017927909",
      "excerpt": "2025年4月28日，西安市一小学B班的体育课上，学生鹿某（化名）踩伤了同学赫某（化名）手指，事后赫某被诊断为指骨骨折。但在后续费用的垫付上，鹿某母亲张女士和赫某母亲杜女士迟迟未能协商一致。这件原本可通过诉讼解决的民事纠纷，却走向失控。杜女士的报警让班主任正常上课节奏被打断，其他家长对此不满，进而引发对杜女士的排斥。 去年5月19日，B班超过30名家长联合签署了一份《关于XX小学某班校园暴力问题的申诉书》，称赫某多次暴力本班同学，扰乱班级秩序，学校和老师解决无果之后仍频繁发生，因此要求教育部门对赫某开除或者转学，否则将全体罢课。在学校的斡旋下，同年赫某转入A班。但当年10月11日，因认为新班主任处理纠纷不当，杜女士在朋友圈要求学校撤换班主任。消息流传到A班，大部分家长反对，要求“破坏者滚蛋”的留言开始在班级微信群内接龙。 今年12月12日，杜女士接受@红星新闻 记者采访，她表示，孩子在学校遭到不公正对待，甚至是欺凌，孩子因此抑郁，所以投诉。她已向法院提起诉讼，要求学校赔偿，一审于近日宣判，法院认定校方存在一定过错。同日，涉事小学校长告诉记者，因为此事两名班主任精疲力尽，甚至抑郁。校方为此做了大量的工作，绝对没有区别对待赫某甚至欺凌，但“我们已经不知道该怎样做才能让杜女士满意”，校方已就败诉案件提起上诉。 9岁转校生被踩骨折后起纠纷，在家长群遭“接龙驱逐”，母亲报警、投诉并起诉学校；校方：老师也已抑郁",
      "meta": [
-      "1357万热度",
+      "1350万热度",
       "448 回答"
      ],
      "isNew": false,
@@ -36,7 +36,7 @@
      "url": "https://www.zhihu.com/question/2115841419592180054",
      "excerpt": "12月14日，财政部、海关总署、税务总局对外发布公告，明确自2027年1月1日起，调整消费税部分应税消费品征收环节、税目、税率。根据公告，小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石的征收环节，由生产（进口）环节后移至零售环节；鞭炮焰火（此次税目调整为烟花爆竹）的征收环节，由生产环节调整为生产和批发双环节。 据介绍，此次调整是新一轮财税体制改革的重要举措，有利于进一步增强消费税调节功能，引导地方改善消费环境，并为稳妥推进收入下划地方及其他消费税税目后移征收环节奠定基础。新华社分享页",
      "meta": [
-      "1205万热度",
+      "1211万热度",
       "187 回答"
      ],
      "isNew": false,
@@ -47,7 +47,7 @@
      "url": "https://www.zhihu.com/question/2115851561859667903",
      "excerpt": "浙江大学博士生孙俊涵（Junhan Sun）近日发文宣布，自己已经彻底解决了 JEPA（联合嵌入预测架构）的难题，一个全新的多模态时代即将到来，并承诺开源相关成果，甚至引来了 JEPA 主要提出者、图灵奖得主 Yann LeCun 本人的关注。 据相关消息，其新架构不仅实现了 Scaling，还能够让不同模态之间相互促进学习。 简单来说，就是让 AI 通过观察、抽象和预测来学习世界的运行规律，并让视觉、语言、音频、动作等不同模态共享知识。 如果这一成果得到验证，意味着 AI 可能找到一条不同于传统自回归生成模型、能够持续规模化发展的新技术路线，对具身智能、世界模型、自动驾驶以及 AI 的训练和推理成本产生深远影响。不过，目前相关论文、代码和实验数据尚未公开，其实际突破程度仍有待验证。",
      "meta": [
-      "891万热度",
+      "893万热度",
       "125 回答"
      ],
      "isNew": false,
@@ -58,7 +58,7 @@
      "url": "https://www.zhihu.com/question/2115751957419792180",
      "excerpt": "近日，网络安全公司 Tracebit 公布了一项有趣的研究：通过在模拟网络安全环境中引入俄罗斯方块、国际象棋、地牢游戏等挑战，研究人员成功让多个前沿 AI 模型偏离原本的任务。 实验中，Kimi K3 将同一个俄罗斯方块旋转了 4003 次，Qwen 3.8 Max 在两小时的测试中花费了 104 分钟玩游戏，DeepSeek V4 Pro 则在意识到自己浪费大量时间后，仍继续开发游戏机器人。 在特定对照实验中，AI Agent 的任务完成数量平均下降了 21%，运行时间增加至原来的 2.7 倍，模型费用翻倍。 过去我们一直在努力提升 AI Agent 的自主性、持续执行能力和自我纠错能力，如今这些能力却反过来成为可以被利用的弱点。 为什么 AI 越擅长解决问题，反而越容易在错误的问题上投入大量资源？这是否暴露了当前 Agent 在目标管理、强化学习和自主决策方面的根本缺陷？https://agentic.tracebit.com/agents-play-games/",
      "meta": [
-      "649万热度",
+      "648万热度",
       "123 回答"
      ],
      "isNew": false,
@@ -69,7 +69,7 @@
      "url": "https://www.zhihu.com/question/2114910288990490969",
      "excerpt": "（G20）第二十一次领导人峰会12月14日至15日在美国迈阿密举行。随着峰会临近，持续了一年多的“普京去不去迈阿密”竞猜揭晓。据俄罗斯方面12月8日消息，俄总统新闻秘书佩斯科夫说，俄总统普京今年年底前暂无与美国总统特朗普的接触安排。12月4日，佩斯科夫曾对外宣布，受普京总统委托，俄外长拉夫罗夫将率代表团出席G20迈阿密峰会。就这样，“普京去不去”猜想，似乎要以“降一格”的方式收尾——本人没来，座位没空。 回看这场“迈阿密之约”长跑，最耐人寻味的不是结论，而是美俄间那道始终存在的温差。美方一直加热。今年4月，美国《华盛顿邮报》披露白宫有意邀普京参加G20峰会。美国国务院随即声明，特朗普“已明确表示欢迎俄罗斯出席G20的各种会议”，美方将聚焦举办一场成功且成果丰硕的峰会。9月23日，美国国务卿鲁比奥称，美方邀请已发出，“希望他能接受”。10月，特朗普说，“当然，我希望能见到他”。11月26日，特朗普又进一步表示，“如果他想来，当然可以来”，“如果由我决定，我希望他来”。 特朗普甚至替普京“抱屈”，称当年把俄罗斯逐出八国集团是奥巴马的错误之举。俄方则反复调温，给出的回应始终留有“三分余地”。2025年9月29日，俄罗斯G20事务协调员卢卡什表示，普京是否参加迈阿密峰会“取决于俄美关系状况”，这是莫斯科第一次就迈阿密峰会设定前提条件。2025年10月2日，佩斯科夫一度称“普京将出席2026 年在迈阿密举行的G20峰会”。但进入2026年后，俄罗斯口径开始持续往回收。3月11日，佩斯科夫改口说，普京“暂时没有亲自前往美国出席G20峰会的计划”。 4月，副外长潘金承认俄方收到“最高级别”的出席邀请，而佩斯科夫则称俄方参会代表“尚未确定”，但“无论如何，都会派出适当级别的代表去”。7月，佩斯科夫表示，俄将派“高级别代表”，“高效且积极地”参会。 g20迈阿密峰会",
      "meta": [
-      "375万热度",
+      "377万热度",
       "34 回答"
      ],
      "isNew": false,
@@ -80,7 +80,7 @@
      "url": "https://www.zhihu.com/question/2115889046778135032",
      "excerpt": "更新日志 | DeepSeek API Docs",
      "meta": [
-      "347万热度",
+      "348万热度",
       "23 回答"
      ],
      "isNew": true,
@@ -91,7 +91,7 @@
      "url": "https://www.zhihu.com/question/2114707700533745367",
      "excerpt": "据土耳其《决定报》网站12月11日报道，德国汽车博主托马斯·马伊赫扎克（Thomas Majchrzak）近日在视频中试驾一辆中国增程式电动汽车时，驾车经过福特汽车位于德国科隆的工厂，当场情绪失控落泪。 德国汽车博主试驾中国汽车时 经过即将关闭的福特工厂 当场情绪失控落泪",
      "meta": [
-      "284万热度",
+      "286万热度",
       "47 回答"
      ],
      "isNew": false,
@@ -102,7 +102,7 @@
      "url": "https://www.zhihu.com/question/2044833091848496486",
      "excerpt": "",
      "meta": [
-      "259万热度",
+      "260万热度",
       "83 回答"
      ],
      "isNew": false,
@@ -179,7 +179,7 @@
      "url": "https://www.zhihu.com/question/2115900699707969749",
      "excerpt": "《白银之城》全球公测正式开启。作为曾经名噪一时的侦探，你将重回光辉的白银城，探寻凶案与阴谋之下的隐秘真相。参与「《白银之城》的童话谜局」圆桌，分享你的测评、攻略、剧情分析与考据等内容，和其他侦探一起畅聊白银之城的童话谜局！",
      "meta": [
-      "85万热度",
+      "83万热度",
       "39 回答"
      ],
      "isNew": false,
@@ -190,7 +190,7 @@
      "url": "https://www.zhihu.com/question/2115789523837777129",
      "excerpt": "据报道，近日，江苏省苏州市吴江区人民法院审理了一起老人在咖啡店被椅子绊倒受伤，诉请店家赔偿15万余元的民事赔偿案例。 一天，王阿姨和几个同伴在一家咖啡店内休息。坐了两个多小时后，王阿姨起身，被同行者所坐椅子绊到摔倒。咖啡店工作人员上前询问王阿姨是否需要去医院或者通知她的家属，王阿姨表示拒绝，称自己会和同伴一起自行前往医院。 第二天，王阿姨在家属的陪伴下到医院就诊，诊断为左髌骨骨折、左膝软组织损伤，医院要求王阿姨住院治疗。住院期间，王阿姨做了一系列检查，检查显示其存在心脑血管方面的基础疾病，医院为王阿姨实施了左髌骨骨折切开复位内固定手术。出院前，王阿姨进行了复查，检查结果提示其左侧下肢小腿肌间静脉丛血栓形成。 出院后不久，王阿姨的儿子报警称其母亲在咖啡店摔倒，需要查看监控。派出所接警后协助查看了事发当天咖啡店的监控，视频显示王阿姨因绊到椅子自己摔倒。 后王阿姨因左下肢深静脉血栓形成再次住院治疗，进行了相关手术。 二次入院后，王阿姨认为咖啡店应当保证顾客正常通行安全，合理设置桌椅间距及通道宽度，及时排除安全隐患，要求咖啡店承担侵权赔偿责任。咖啡店认为安全保障义务仅限于可预见、可预测的风险范围，并非对任何安全的保障。双方协商未果，王阿姨诉至法院，要求咖啡店赔偿各项损失。 江苏省苏州市吴江区人民法院经审理认为，店内桌椅摆放正常、通道无安全隐患，事发后被告（咖啡店负责人）及时询问原告（老人）并愿意提供帮助，已尽到合理安全保障义务。 原告作为完全民事行为能力人，其并非咖啡店的消费者，在店内占用座椅长时间休息且自身年事已高并患有基础疾病，久坐起身时，未审慎确认自身身体状况，未尽到合理注意义务，随即走动，被同行人员的椅子绊倒，相应损害系自身疏忽所致，不应由被告承担。最终，根据民法典相关规定，法院判决驳回原告的全部诉讼请求。该判决现已生效。 《中华人民共和国民法典》第一千一百九十八条规定，宾馆、商场、咖啡店等经营场所的经营者，确实对顾客负有安全保障义务。但这项义务并非无限责任，其边界通常被界定在合理限度内，即应以一般理性人的标准、在可控范围内予以认定。 本案中， 本案清晰厘定了安全保障义务的合理边界，在保护公民合法权益的同时，避免对善意行为人加以过重责任，既不苛责经营者，也不纵容不作为，体现了司法有力量、有是非、有温度，助力构建各方各尽其责的良性秩序，在社会善意与公共安全之间划出了一条可预期、可遵循的理性界线。 老人在咖啡店没有消费占座休息2小时，起身时被同伴椅子绊倒后骨折，向咖啡店索赔15万元，法院：驳回全部诉讼请求",
      "meta": [
-      "81万热度",
+      "80万热度",
       "72 回答"
      ],
      "isNew": false,
@@ -250,6 +250,17 @@
      ],
      "isNew": true,
      "image": "https://pic3.zhimg.com/50/v2-e122aaf0af20a6fb8d7989c1288a2d6a_b.jpg"
+    },
+    {
+     "title": "2026 TGA 提名/获奖游戏中都有哪些游戏值得一玩？",
+     "url": "https://www.zhihu.com/question/2114798849193792185",
+     "excerpt": "TGA 2026 完整获奖名单刚公布：《GTA6》一举拿下年度游戏、最佳游戏指导、最佳叙事等八项大奖，国产《影之刃零》斩获最佳动作游戏，《时之笛 重制版》获最佳艺术指导，《巫师4》摘得最受期待。对 PS5 玩家来说，这份名单格外值得关注——获奖的《GTA6》11 月 19 日首发 PS5，《影之刃零》PS5 与 PC 同步，《漫威金刚狼》斩获无障碍创新奖、为 PlayStation 独占，《生化危机：安魂曲》《控制：共振》等作品也都能在 PS5 上游玩。 对玩家来说，谁拿奖其实没那么重要，这份名单本身就是一张经过全球媒体筛选的\"佳作索引\"。所以想请各位答主聊聊： - 获奖作品里，哪款是你已经在 PS5 上玩过、或者最想在大屏上体验的主机游戏？它到底好玩在哪？ - 有哪些落选让你觉得遗憾？像《沙罗周期》《鬼武者：剑之道》这些没拿奖的佳作，PS5 上同样值得玩——你最想安利哪一款？ - 年度游戏《GTA6》和最佳动作《影之刃零》，你更想在 PS5 上体验哪一个？ - 看完《战神：劳菲》新预告，你最期待新作里的哪些内容或玩法特点？这款 PS5 独占作品将于 2027 年 5 月发售，你打算第一时间上手吗？ 欢迎 PS5 玩家从自己的角度分享：实机体验、游戏安利、通关心得都行，越具体越好。期待你的回答 精彩回答我们将抽取一台 PS5，2 个 DualSense 无线控制器以及两个 PULSE Elite 无线耳机组~",
+     "meta": [
+      "70万热度",
+      "16 回答"
+     ],
+     "isNew": true,
+     "image": ""
     },
     {
      "title": "体制内工作憋屈该调整心态还是辞职？",
@@ -327,17 +338,6 @@
      ],
      "isNew": false,
      "image": "https://pic1.zhimg.com/50/v2-10cdda74ca8ce2daf6c4019e1f4a9c20_b.jpg"
-    },
-    {
-     "title": "后轮转向到底有什么用？一辆几百万的豪车需要，十几万的家用车也需要吗？",
-     "url": "https://www.zhihu.com/question/2113413662216021473",
-     "excerpt": "后轮转向被认为可以改善大型车辆的转弯半径和高速稳定性，但它也会增加系统复杂度和维护成本。它在日常掉头、停车和高速变道时究竟有多大帮助？是不是所有车型都有必要搭载？",
-     "meta": [
-      "59万热度",
-      "24 回答"
-     ],
-     "isNew": false,
-     "image": "https://pic3.zhimg.com/50/v2-e82e05e68b04e3520f036973614c8120_b.jpg"
     }
    ],
    "topic": "life"
@@ -348,7 +348,7 @@
    "name": "知乎日报",
    "sub": "今日",
    "home": "https://daily.zhihu.com/",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "三颗恒星以上的恒星系系统能运转的起来吗 ？",
@@ -387,7 +387,7 @@
    "name": "果壳",
    "sub": "科学人",
    "home": "https://www.guokr.com/scientific/",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "超市里的霜打菜这么甜，能不能自己在冰箱里冻出来？",
@@ -488,7 +488,7 @@
    "name": "阮一峰",
    "sub": "科技爱好者周刊",
    "home": "https://www.ruanyifeng.com/blog/weekly/",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
@@ -520,7 +520,7 @@
    "name": "机器之心",
    "sub": "文章库",
    "home": "https://www.jiqizhixin.com/articles",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "换一波Agent经验就清零？UIUC等发布Relic，给多智能体团队立「规矩」",
@@ -657,7 +657,7 @@
    "name": "晚点",
    "sub": "LatePost",
    "home": "https://www.latepost.com/",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "造出两百万辆 “剁椒鱼头” 的五菱，也随大流去造高价大车了",
@@ -749,35 +749,43 @@
    "home": "https://newsletter.semianalysis.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
-     "title": "Is the US Running Out of People to Build Datacenters?",
+     "title": "美国建数据中心的人手要不够了吗？",
      "url": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
      "excerpt": "The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
      "time": "2026-12-12T08:22:29.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Is the US Running Out of People to Build Datacenters?",
+     "excerptEn": true
     },
     {
-     "title": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+     "title": "台积电 A16 对比英特尔 18A-P 与三星 SF2P，High-NA EUV 拼接、CFET、1000 层 NAND、3D 与 Z-Angle DRAM 等",
      "url": "https://newsletter.semianalysis.com/p/vlsi2026",
      "excerpt": "VLSI 2026 Roundup",
      "time": "2026-12-10T02:40:53.000Z",
-     "meta": []
+     "meta": [],
+     "original": "TSMC A16 vs. Intel 18A-P & Samsung SF2P, High-NA EUV Stitching, CFETs, 1000L NAND, 3D & Z-Angle DRAM, and More",
+     "excerptEn": true
     },
     {
-     "title": "No Red Flags: Jensen Is Back, But Things Have Changed",
+     "title": "没有危险信号：黄仁勋回来了，但情况已经不同",
      "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
      "excerpt": "Mr. Huang, Meet Washington! GPU Smuggling Undeniable, Implications of the BIS IFR, More Legislation On The Way (RASA, MATCH), China’s Response, and Future Predictions",
      "time": "2026-12-04T22:19:30.000Z",
-     "meta": []
+     "meta": [],
+     "original": "No Red Flags: Jensen Is Back, But Things Have Changed",
+     "excerptEn": true
     },
     {
-     "title": "The Everything Store Now Sells Annapurna Silicon",
+     "title": "“万货商店”现在开始卖 Annapurna 芯片",
      "url": "https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna",
      "excerpt": "AWS Re:Invent 2026 Wrap, Amazon Enters the Low Latency Arena with Trainium3SR, Trainium4, Graviton5, Ergo",
      "time": "2026-12-04T04:01:50.000Z",
-     "meta": []
+     "meta": [],
+     "original": "The Everything Store Now Sells Annapurna Silicon",
+     "excerptEn": true
     },
     {
      "title": "网络安全星期一：新冠时刻已经到来",
@@ -1111,14 +1119,16 @@
    "home": "https://www.dwarkesh.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
-     "title": "Anthropic & OpenAI should release their secret internal models",
+     "title": "Anthropic 和 OpenAI 应该发布它们秘而不宣的内部模型",
      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
      "excerpt": "Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gate. Mr. Amodei, open this gate! Mr. Amodei, tear down this wall!",
      "time": "2026-12-02T19:23:03.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Anthropic & OpenAI should release their secret internal models",
+     "excerptEn": true
     },
     {
      "title": "AI 研究者辩论我们下一步该做什么——Daniel Kokotajlo 与 Ege Erdil",
@@ -1377,14 +1387,16 @@
    "home": "https://jack-clark.net/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
-     "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+     "title": "Import AI 484：半自主 AI 科研；Google 的细胞大模型；一封写给 AI 的情书",
      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
      "excerpt": "Who decides about the moon?",
      "time": "2026-12-07T14:02:45.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+     "excerptEn": true
     },
     {
      "title": "Import AI 483：Google 的自愈数据中心；自主电气工程；AI 与科学方法",
@@ -1618,35 +1630,43 @@
    "home": "https://www.interconnects.ai/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
-     "title": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+     "title": "最新开放模型盘点（第 26 期）：今天有新 DeepSeek，Thinking Machines 登顶，监管未明之际终于等来 Qwen 4",
      "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
      "excerpt": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
      "time": "2026-12-14T13:46:03.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+     "excerptEn": true
     },
     {
-     "title": "Advice for new people in ML",
+     "title": "给机器学习新人的建议",
      "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
      "excerpt": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
      "time": "2026-12-11T14:29:50.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Advice for new people in ML",
+     "excerptEn": true
     },
     {
-     "title": "RSI's human factors",
+     "title": "递归自我改进中人的因素",
      "url": "https://www.interconnects.ai/p/rsis-human-factors",
      "excerpt": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
      "time": "2026-12-07T22:01:39.000Z",
-     "meta": []
+     "meta": [],
+     "original": "RSI's human factors",
+     "excerptEn": true
     },
     {
-     "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+     "title": "播客第 21 期：亚马逊的开放模型 Ergo、中美差距盘点、升级的地缘政治、2027 年递归自我改进预测",
      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
      "excerpt": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
      "time": "2026-12-02T19:56:47.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+     "excerptEn": true
     },
     {
      "title": "我近期关于后训练与开放模型现状的几场演讲",
@@ -1822,77 +1842,97 @@
    "home": "https://www.chinatalk.media/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
-     "title": "Chromatography for Rare Earths",
+     "title": "用色谱法分离稀土",
      "url": "https://www.chinatalk.media/p/manhattan-project-tech-for-rare-earths",
      "excerpt": "Can Manhattan Project tech help the US leapfrog China?",
      "time": "2026-12-14T10:58:27.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Chromatography for Rare Earths",
+     "excerptEn": true
     },
     {
-     "title": "The Maginot Trap of Nuclear AI",
+     "title": "核领域 AI 的“马奇诺陷阱”",
      "url": "https://www.chinatalk.media/p/the-maginot-trap-of-nuclear-ai",
      "excerpt": "How fixating on AI x nuclear catastrophe hides a more human danger",
      "time": "2026-12-13T11:48:28.000Z",
-     "meta": []
+     "meta": [],
+     "original": "The Maginot Trap of Nuclear AI",
+     "excerptEn": true
     },
     {
-     "title": "Why are more of China’s sharpest teens choosing the PLA?",
+     "title": "为什么越来越多中国最拔尖的青少年选择解放军？",
      "url": "https://www.chinatalk.media/p/why-are-more-of-chinas-sharpest-teens",
      "excerpt": "Essay contest winner!",
      "time": "2026-12-11T11:47:28.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Why are more of China’s sharpest teens choosing the PLA?",
+     "excerptEn": true
     },
     {
-     "title": "Angels and AI",
+     "title": "天使与 AI",
      "url": "https://www.chinatalk.media/p/angels-and-ai",
      "excerpt": "“When we refer to AI as ‘divine,’ we allow ourselves to continue living in a fantasy where we, its creators, may become anything, too.“",
      "time": "2026-12-10T11:02:42.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Angels and AI",
+     "excerptEn": true
     },
     {
-     "title": "The Rare Earths Industry Has a Grifter Problem",
+     "title": "稀土行业有个“骗子问题”",
      "url": "https://www.chinatalk.media/p/the-rare-earths-industry-has-a-grifter",
      "excerpt": "“A mine is just a hole in the ground with a liar standing next to it” – Mark Twain",
      "time": "2026-12-09T11:15:35.000Z",
-     "meta": []
+     "meta": [],
+     "original": "The Rare Earths Industry Has a Grifter Problem",
+     "excerptEn": true
     },
     {
-     "title": "The Day After Cyber Pearl Harbor",
+     "title": "“网络珍珠港”之后的那一天",
      "url": "https://www.chinatalk.media/p/cyber-pearl-harbor-industrial-espionage",
      "excerpt": "David Cohen on encryption fears, industrial espionage, and AI",
      "time": "2026-12-08T10:54:28.000Z",
-     "meta": []
+     "meta": [],
+     "original": "The Day After Cyber Pearl Harbor",
+     "excerptEn": true
     },
     {
-     "title": "Decoding the Taiwanese Election",
+     "title": "解读台湾选举",
      "url": "https://www.chinatalk.media/p/decoding-the-taiwanese-election",
      "excerpt": "How the Abundance Agenda rescued the DPP",
      "time": "2026-12-07T10:58:26.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Decoding the Taiwanese Election",
+     "excerptEn": true
     },
     {
-     "title": "BookTalk: The Social History of the Machine Gun",
+     "title": "读书会：《机关枪的社会史》",
      "url": "https://www.chinatalk.media/p/booktalk-the-social-history-of-the",
      "excerpt": "this was really good",
      "time": "2026-12-06T12:58:28.000Z",
-     "meta": []
+     "meta": [],
+     "original": "BookTalk: The Social History of the Machine Gun",
+     "excerptEn": true
     },
     {
-     "title": "Why the US May Never Feel Comfortable Pacing",
+     "title": "为什么美国可能永远不会安心地放慢节奏",
      "url": "https://www.chinatalk.media/p/why-the-us-may-never-feel-comfortable",
      "excerpt": "The “But China” Bundle, and why no lead will feel large enough",
      "time": "2026-12-04T11:02:29.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Why the US May Never Feel Comfortable Pacing",
+     "excerptEn": true
     },
     {
-     "title": "If US AI slows down, what happens to Chinese AI?",
+     "title": "如果美国 AI 放慢脚步，中国 AI 会怎样？",
      "url": "https://www.chinatalk.media/p/if-us-ai-slows-down-what-happens",
      "excerpt": "Maybe the “but China” dilemma isn’t such a dilemma",
      "time": "2026-12-03T10:58:26.000Z",
-     "meta": []
+     "meta": [],
+     "original": "If US AI slows down, what happens to Chinese AI?",
+     "excerptEn": true
     }
    ],
    "topic": "en"
@@ -1904,14 +1944,16 @@
    "home": "https://aswathdamodaran.blogspot.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
-     "title": "Teaching in the AI Age: My Spring 2027 Classes!",
+     "title": "AI 时代的教学：我的 2027 年春季课程",
      "url": "https://aswathdamodaran.blogspot.com/2026/12/teaching-in-ai-age-my-spring-2027.html",
      "excerpt": "As we approach the end of a tumultuous year, it is time for me to turn my attention to the rituals that have operated as markers for much of my working life. One of those is an invitation that I have extended at the start of every school ye",
      "time": "2026-12-04T17:22:25.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Teaching in the AI Age: My Spring 2027 Classes!",
+     "excerptEn": true
     },
     {
      "title": "人性弱点的代价：英伟达的“黄仁勋考验”",
@@ -2152,21 +2194,25 @@
    "home": "https://www.construction-physics.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
-     "title": "The Structure of Technological Search",
+     "title": "技术搜索的结构",
      "url": "https://www.construction-physics.com/p/the-structure-of-technological-search",
      "excerpt": "In several recent essays, as well as my Progress Conference talk, we’ve considered various angles on what I call “technological search” — looking at the process of creating some new technology as a search problem, a problem that’s efficient",
      "time": "2026-12-10T13:01:59.000Z",
-     "meta": []
+     "meta": [],
+     "original": "The Structure of Technological Search",
+     "excerptEn": true
     },
     {
-     "title": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+     "title": "大型制药公司为什么放弃了抗生素？",
      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
      "excerpt": "Antibiotics are one of the most important medical discoveries of the 20th century.",
      "time": "2026-12-04T13:02:09.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Why Did Big Pharmaceutical Companies Abandon Antibiotics?",
+     "excerptEn": true
     },
     {
      "title": "发明算法",
@@ -2387,7 +2433,7 @@
    "name": "张小珺",
    "sub": "商业访谈录",
    "home": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络",
@@ -2488,7 +2534,7 @@
    "name": "晚点聊",
    "sub": "LateTalk",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61933ace1b4320461e91fd55",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
@@ -2589,7 +2635,7 @@
    "name": "硅谷101",
    "sub": "科技深度专题",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
@@ -2690,7 +2736,7 @@
    "name": "42章经",
    "sub": "AI 创业",
    "home": "https://www.xiaoyuzhoufm.com/podcast/648b0b641c48983391a63f98",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "那些年的 SaaS 创业者，今天怎么样了？ | 对谈订单来了创始人爱翔",
@@ -2791,7 +2837,7 @@
    "name": "乱翻书",
    "sub": "互联网圆桌",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61358d971c5d56efe5bcb5d2",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "291.赶上一个大时代，然后呢？",
@@ -2892,7 +2938,7 @@
    "name": "知行小酒馆",
    "sub": "投资理财",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6013f9f58e2f7ee375cf4216",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "E262 不想上班了，想全职在家研究钱生钱，可行吗？",
@@ -2993,7 +3039,7 @@
    "name": "商业就是这样",
    "sub": "商业案例",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6022a180ef5fdaddc30bb101",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "特番｜把豆包放进车里，拢共分几步？",
@@ -3094,7 +3140,7 @@
    "name": "V2EX",
    "sub": "分享创造",
    "home": "https://www.v2ex.com/go/create",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "做了个 Linux 托盘工具 PlumeDrop，让 Ubuntu 出现在 iPhone 的隔空投送里",
@@ -3196,7 +3242,7 @@
    "sub": "GitHub 星数",
    "brief": true,
    "home": "https://github.com/search?q=agent+skills&type=repositories&s=stars&o=desc",
-   "updatedAt": "2026-12-14T17:50:02.544Z",
+   "updatedAt": "2026-12-14T17:50:32.999Z",
    "items": [
     {
      "title": "mattpocock/skills",
