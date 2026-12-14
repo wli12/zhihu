@@ -274,11 +274,13 @@ if (!sources.some((s) => s.updatedAt === now)) throw new Error('every source fai
 // missing from this table lands in 'life', after the listed ones.
 const TOPIC = {
   zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life',
-  ruanyifeng: 'ai', jiqizhixin: 'ai', semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai',
-  interconnects: 'ai', chinatalk: 'ai',
+  ruanyifeng: 'ai', jiqizhixin: 'ai',
+  latepost: 'biz',
+  // Every English-language source, whatever its subject.
+  semianalysis: 'en', dwarkesh: 'en', importai: 'en', interconnects: 'en', chinatalk: 'en',
+  damodaran: 'en', 'construction-physics': 'en',
   zhangxiaojun: 'podcast', latetalk: 'podcast', sv101: 'podcast', '42zhangjing': 'podcast',
   luanfanshu: 'podcast', zhixing: 'podcast', shangye: 'podcast',
-  latepost: 'biz', damodaran: 'biz', 'construction-physics': 'biz',
   v2ex: 'share', skills: 'share',
 };
 const position = (id) => { const i = Object.keys(TOPIC).indexOf(id); return i < 0 ? Infinity : i; };
