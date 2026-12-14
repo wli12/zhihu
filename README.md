@@ -1,6 +1,6 @@
 # 热榜速读
 
-把几个中文热榜和信息源放在一个安静的页面里：知乎热榜、知乎日报、V2EX、晚点、七档中文播客（张小珺商业访谈录、晚点聊、硅谷101、42章经、乱翻书、知行小酒馆、商业就是这样）、阮一峰周刊、果壳、机器之心、GitHub 上的 Skill 排行榜，以及七个英文来源（SemiAnalysis、Dwarkesh、Import AI、Interconnects、ChinaTalk、Damodaran、Construction Physics）。点条目在新标签页打开原站，本页留在原处。
+把几个中文热榜和信息源放在一个安静的页面里：知乎热榜、知乎日报、V2EX、晚点、七档中文播客（张小珺商业访谈录、晚点聊、硅谷101、42章经、乱翻书、知行小酒馆、商业就是这样）、阮一峰周刊、果壳、机器之心、宝玉的博客、集思录、GitHub 上的 Skill 排行榜，以及七个英文来源（SemiAnalysis、Dwarkesh、Import AI、Interconnects、ChinaTalk、Damodaran、Construction Physics）。点条目在新标签页打开原站，本页留在原处。
 
 线上地址：<https://news.hackerfun.org/>。
 
