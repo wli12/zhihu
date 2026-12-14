@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T18:12:59.718Z",
+ "updatedAt": "2026-12-14T18:13:31.586Z",
  "sources": [
   {
    "id": "zhihu",
@@ -7,7 +7,7 @@
    "name": "知乎",
    "sub": "热榜",
    "home": "https://www.zhihu.com/hot",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "如何评价 Deepseek V4.1-Flash-1214？",
@@ -348,7 +348,7 @@
    "name": "知乎日报",
    "sub": "今日",
    "home": "https://daily.zhihu.com/",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "三颗恒星以上的恒星系系统能运转的起来吗 ？",
@@ -387,7 +387,7 @@
    "name": "果壳",
    "sub": "科学人",
    "home": "https://www.guokr.com/scientific/",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "超市里的霜打菜这么甜，能不能自己在冰箱里冻出来？",
@@ -488,7 +488,7 @@
    "name": "阮一峰",
    "sub": "科技爱好者周刊",
    "home": "https://www.ruanyifeng.com/blog/weekly/",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
@@ -520,7 +520,7 @@
    "name": "机器之心",
    "sub": "文章库",
    "home": "https://www.jiqizhixin.com/articles",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "换一波Agent经验就清零？UIUC等发布Relic，给多智能体团队立「规矩」",
@@ -657,7 +657,7 @@
    "name": "宝玉",
    "sub": "AI 文章翻译与点评",
    "home": "https://baoyu.io/",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "我用 GPT 6 Astra 做了一个 3D 版的《桃花源记》（文中含提示词）",
@@ -733,250 +733,13 @@
    "topic": "ai"
   },
   {
-   "id": "latepost",
-   "tier": 1,
-   "name": "晚点",
-   "sub": "LatePost",
-   "home": "https://www.latepost.com/",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
-   "items": [
-    {
-     "title": "造出两百万辆 “剁椒鱼头” 的五菱，也随大流去造高价大车了",
-     "url": "https://www.latepost.com/news/dj_detail?id=3860",
-     "excerpt": "柳州微型电车十年，低价小车也躲不开行业竞争。",
-     "meta": [
-      "昨天"
-     ]
-    },
-    {
-     "title": "对话王若宸：OpenAI 的 20 个月后，我更相信创业公司才能做成物理 AI",
-     "url": "https://www.latepost.com/news/dj_detail?id=3859",
-     "excerpt": "“做好大脑，只解决了三成的问题。”",
-     "meta": [
-      "12月13日"
-     ]
-    },
-    {
-     "title": "AI 如何激活专业数据？一家食品科技公司的新解法",
-     "url": "https://www.latepost.com/news/dj_detail?id=3858",
-     "excerpt": "从经验驱动迈向 AI 驱动。",
-     "meta": [
-      "12月11日"
-     ]
-    },
-    {
-     "title": "晚点独家丨Kimi 将发首款 Flash 模型，能用国产芯片推理",
-     "url": "https://www.latepost.com/news/dj_detail?id=3857",
-     "excerpt": "从追求模型上限，到开始考虑模型效率。",
-     "meta": [
-      "12月10日"
-     ]
-    },
-    {
-     "title": "对话萤火虫金舸：用蔚来的资源，造一款不像蔚来的车",
-     "url": "https://www.latepost.com/news/dj_detail?id=3856",
-     "excerpt": "萤火虫累计销售超过了 10 万辆，金舸说要有 “平常心”。",
-     "meta": [
-      "12月10日"
-     ]
-    },
-    {
-     "title": "阶跃星辰期权纠纷：那些等不到上市的期权",
-     "url": "https://www.latepost.com/news/dj_detail?id=3855",
-     "excerpt": "记录阶跃星辰 40 多位离职员工的期权纠纷，以及一份期权建议。",
-     "meta": [
-      "12月10日"
-     ]
-    },
-    {
-     "title": "LibTV 再次首发顶尖视频模型，模型公司竞争走向应用端",
-     "url": "https://www.latepost.com/news/dj_detail?id=3854",
-     "excerpt": "AI 视频创作者终于拥有了更多选择。",
-     "meta": [
-      "12月09日"
-     ]
-    },
-    {
-     "title": "开发周期从 “按月算” 到 “按周算”，大品牌开始用 AI 做新品",
-     "url": "https://www.latepost.com/news/dj_detail?id=3853",
-     "excerpt": "大品牌开始用 AI 在投产前跑完调研与测款。",
-     "meta": [
-      "12月09日"
-     ]
-    },
-    {
-     "title": "中国 ICT 产业，正在共建一块新的黑土地",
-     "url": "https://www.latepost.com/news/dj_detail?id=3852",
-     "excerpt": "“你磨豆腐，我发豆芽。”",
-     "meta": [
-      "12月09日"
-     ]
-    },
-    {
-     "title": "晚点独家丨美团开店孵化品牌：零食便利、生鲜超市、加盟酒店",
-     "url": "https://www.latepost.com/news/dj_detail?id=3851",
-     "excerpt": "当轻的模式难以维持增长，互联网平台开始做得更重。",
-     "meta": [
-      "12月09日"
-     ]
-    }
-   ],
-   "topic": "biz"
-  },
-  {
-   "id": "jisilu",
-   "tier": 2,
-   "name": "集思录",
-   "sub": "七日热帖",
-   "home": "https://www.jisilu.cn/explore/",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
-   "items": [
-    {
-     "title": "为什么全体股民感觉很痛苦，而市场上却没有便宜货？金币贴",
-     "url": "https://www.jisilu.cn/question/527629",
-     "meta": [
-      "股票",
-      "165 回复",
-      "1.7 万 浏览"
-     ]
-    },
-    {
-     "title": "即便自宫未必成功，读巴菲特致股东信有感",
-     "url": "https://www.jisilu.cn/question/527727",
-     "meta": [
-      "其他",
-      "71 回复",
-      "6218 浏览"
-     ]
-    },
-    {
-     "title": "在大大的垃圾堆里挖呀挖呀挖——写给未来的自己和爱捡垃圾的爱国同路人（2027年起）",
-     "url": "https://www.jisilu.cn/question/527683",
-     "meta": [
-      "其他",
-      "73 回复",
-      "8146 浏览"
-     ]
-    },
-    {
-     "title": "今年看起来没法扭亏了",
-     "url": "https://www.jisilu.cn/question/527706",
-     "meta": [
-      "其他",
-      "86 回复",
-      "9160 浏览"
-     ]
-    },
-    {
-     "title": "小股指铺--一个贴水人的十年路（连载）",
-     "url": "https://www.jisilu.cn/question/527606",
-     "meta": [
-      "套利",
-      "66 回复",
-      "1.2 万 浏览"
-     ]
-    },
-    {
-     "title": "光伏转债基本面排名如何",
-     "url": "https://www.jisilu.cn/question/527647",
-     "meta": [
-      "债券/可转债",
-      "51 回复",
-      "8403 浏览"
-     ]
-    },
-    {
-     "title": "恒生科技指数会不会开启梦中的五年五倍剧本？",
-     "url": "https://www.jisilu.cn/question/527735",
-     "meta": [
-      "其他",
-      "64 回复",
-      "5919 浏览"
-     ]
-    },
-    {
-     "title": "2027年是什么行情",
-     "url": "https://www.jisilu.cn/question/527676",
-     "meta": [
-      "其他",
-      "34 回复",
-      "4862 浏览"
-     ]
-    },
-    {
-     "title": "闻泰和荷兰安世谁更急？",
-     "url": "https://www.jisilu.cn/question/527596",
-     "meta": [
-      "债券/可转债",
-      "63 回复",
-      "8766 浏览"
-     ]
-    },
-    {
-     "title": "2026年12月11日投资提示：给控股股东送钱",
-     "url": "https://www.jisilu.cn/question/527685",
-     "meta": [
-      "其他",
-      "43 回复",
-      "6726 浏览"
-     ]
-    },
-    {
-     "title": "抄大道的底？泡泡玛特，有兴趣吗",
-     "url": "https://www.jisilu.cn/question/527719",
-     "meta": [
-      "股票",
-      "82 回复",
-      "6838 浏览"
-     ]
-    },
-    {
-     "title": "高息股的春天要来了吗",
-     "url": "https://www.jisilu.cn/question/527750",
-     "meta": [
-      "其他",
-      "42 回复",
-      "5204 浏览"
-     ]
-    },
-    {
-     "title": "黄金是不是到底了",
-     "url": "https://www.jisilu.cn/question/527703",
-     "meta": [
-      "其他",
-      "32 回复",
-      "4620 浏览"
-     ]
-    },
-    {
-     "title": "2026-12-8 可转债 调仓",
-     "url": "https://www.jisilu.cn/question/527589",
-     "meta": [
-      "债券/可转债",
-      "41 回复",
-      "4471 浏览"
-     ]
-    },
-    {
-     "title": "当前低价转债分析",
-     "url": "https://www.jisilu.cn/question/527782",
-     "meta": [
-      "债券/可转债",
-      "5 回复",
-      "1131 浏览"
-     ]
-    }
-   ],
-   "topic": "biz"
-  },
-  {
    "id": "semianalysis",
    "name": "SemiAnalysis",
    "sub": "半导体与算力",
    "home": "https://newsletter.semianalysis.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "美国建数据中心的人手要不够了吗？",
@@ -1566,7 +1329,7 @@
      "original": "The Iron(wood) Throne: Google's TPU Stakes Its Claim on Inference"
     }
    ],
-   "topic": "en"
+   "topic": "ai"
   },
   {
    "id": "dwarkesh",
@@ -1575,7 +1338,7 @@
    "home": "https://www.dwarkesh.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "Anthropic 和 OpenAI 应该发布它们秘而不宣的内部模型",
@@ -1883,7 +1646,7 @@
      "excerptEn": true
     }
    ],
-   "topic": "en"
+   "topic": "ai"
   },
   {
    "id": "importai",
@@ -1892,7 +1655,7 @@
    "home": "https://jack-clark.net/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "Import AI 484：半自主 AI 科研；Google 的细胞大模型；一封写给 AI 的情书",
@@ -2167,7 +1930,7 @@
      "excerptEn": true
     }
    ],
-   "topic": "en"
+   "topic": "ai"
   },
   {
    "id": "interconnects",
@@ -2176,7 +1939,7 @@
    "home": "https://www.interconnects.ai/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "最新开放模型盘点（第 26 期）：今天有新 DeepSeek，Thinking Machines 登顶，监管未明之际终于等来 Qwen 4",
@@ -2527,7 +2290,7 @@
      "excerptEn": true
     }
    ],
-   "topic": "en"
+   "topic": "ai"
   },
   {
    "id": "chinatalk",
@@ -2536,7 +2299,7 @@
    "home": "https://www.chinatalk.media/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "用色谱法分离稀土",
@@ -2778,7 +2541,244 @@
      "excerptEn": true
     }
    ],
-   "topic": "en"
+   "topic": "ai"
+  },
+  {
+   "id": "latepost",
+   "tier": 1,
+   "name": "晚点",
+   "sub": "LatePost",
+   "home": "https://www.latepost.com/",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
+   "items": [
+    {
+     "title": "造出两百万辆 “剁椒鱼头” 的五菱，也随大流去造高价大车了",
+     "url": "https://www.latepost.com/news/dj_detail?id=3860",
+     "excerpt": "柳州微型电车十年，低价小车也躲不开行业竞争。",
+     "meta": [
+      "昨天"
+     ]
+    },
+    {
+     "title": "对话王若宸：OpenAI 的 20 个月后，我更相信创业公司才能做成物理 AI",
+     "url": "https://www.latepost.com/news/dj_detail?id=3859",
+     "excerpt": "“做好大脑，只解决了三成的问题。”",
+     "meta": [
+      "12月13日"
+     ]
+    },
+    {
+     "title": "AI 如何激活专业数据？一家食品科技公司的新解法",
+     "url": "https://www.latepost.com/news/dj_detail?id=3858",
+     "excerpt": "从经验驱动迈向 AI 驱动。",
+     "meta": [
+      "12月11日"
+     ]
+    },
+    {
+     "title": "晚点独家丨Kimi 将发首款 Flash 模型，能用国产芯片推理",
+     "url": "https://www.latepost.com/news/dj_detail?id=3857",
+     "excerpt": "从追求模型上限，到开始考虑模型效率。",
+     "meta": [
+      "12月10日"
+     ]
+    },
+    {
+     "title": "对话萤火虫金舸：用蔚来的资源，造一款不像蔚来的车",
+     "url": "https://www.latepost.com/news/dj_detail?id=3856",
+     "excerpt": "萤火虫累计销售超过了 10 万辆，金舸说要有 “平常心”。",
+     "meta": [
+      "12月10日"
+     ]
+    },
+    {
+     "title": "阶跃星辰期权纠纷：那些等不到上市的期权",
+     "url": "https://www.latepost.com/news/dj_detail?id=3855",
+     "excerpt": "记录阶跃星辰 40 多位离职员工的期权纠纷，以及一份期权建议。",
+     "meta": [
+      "12月10日"
+     ]
+    },
+    {
+     "title": "LibTV 再次首发顶尖视频模型，模型公司竞争走向应用端",
+     "url": "https://www.latepost.com/news/dj_detail?id=3854",
+     "excerpt": "AI 视频创作者终于拥有了更多选择。",
+     "meta": [
+      "12月09日"
+     ]
+    },
+    {
+     "title": "开发周期从 “按月算” 到 “按周算”，大品牌开始用 AI 做新品",
+     "url": "https://www.latepost.com/news/dj_detail?id=3853",
+     "excerpt": "大品牌开始用 AI 在投产前跑完调研与测款。",
+     "meta": [
+      "12月09日"
+     ]
+    },
+    {
+     "title": "中国 ICT 产业，正在共建一块新的黑土地",
+     "url": "https://www.latepost.com/news/dj_detail?id=3852",
+     "excerpt": "“你磨豆腐，我发豆芽。”",
+     "meta": [
+      "12月09日"
+     ]
+    },
+    {
+     "title": "晚点独家丨美团开店孵化品牌：零食便利、生鲜超市、加盟酒店",
+     "url": "https://www.latepost.com/news/dj_detail?id=3851",
+     "excerpt": "当轻的模式难以维持增长，互联网平台开始做得更重。",
+     "meta": [
+      "12月09日"
+     ]
+    }
+   ],
+   "topic": "biz"
+  },
+  {
+   "id": "jisilu",
+   "tier": 2,
+   "name": "集思录",
+   "sub": "七日热帖",
+   "home": "https://www.jisilu.cn/explore/",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
+   "items": [
+    {
+     "title": "为什么全体股民感觉很痛苦，而市场上却没有便宜货？金币贴",
+     "url": "https://www.jisilu.cn/question/527629",
+     "meta": [
+      "股票",
+      "165 回复",
+      "1.7 万 浏览"
+     ]
+    },
+    {
+     "title": "即便自宫未必成功，读巴菲特致股东信有感",
+     "url": "https://www.jisilu.cn/question/527727",
+     "meta": [
+      "其他",
+      "71 回复",
+      "6218 浏览"
+     ]
+    },
+    {
+     "title": "在大大的垃圾堆里挖呀挖呀挖——写给未来的自己和爱捡垃圾的爱国同路人（2027年起）",
+     "url": "https://www.jisilu.cn/question/527683",
+     "meta": [
+      "其他",
+      "73 回复",
+      "8146 浏览"
+     ]
+    },
+    {
+     "title": "今年看起来没法扭亏了",
+     "url": "https://www.jisilu.cn/question/527706",
+     "meta": [
+      "其他",
+      "86 回复",
+      "9161 浏览"
+     ]
+    },
+    {
+     "title": "小股指铺--一个贴水人的十年路（连载）",
+     "url": "https://www.jisilu.cn/question/527606",
+     "meta": [
+      "套利",
+      "66 回复",
+      "1.2 万 浏览"
+     ]
+    },
+    {
+     "title": "光伏转债基本面排名如何",
+     "url": "https://www.jisilu.cn/question/527647",
+     "meta": [
+      "债券/可转债",
+      "51 回复",
+      "8403 浏览"
+     ]
+    },
+    {
+     "title": "恒生科技指数会不会开启梦中的五年五倍剧本？",
+     "url": "https://www.jisilu.cn/question/527735",
+     "meta": [
+      "其他",
+      "64 回复",
+      "5920 浏览"
+     ]
+    },
+    {
+     "title": "2027年是什么行情",
+     "url": "https://www.jisilu.cn/question/527676",
+     "meta": [
+      "其他",
+      "34 回复",
+      "4862 浏览"
+     ]
+    },
+    {
+     "title": "闻泰和荷兰安世谁更急？",
+     "url": "https://www.jisilu.cn/question/527596",
+     "meta": [
+      "债券/可转债",
+      "63 回复",
+      "8766 浏览"
+     ]
+    },
+    {
+     "title": "2026年12月11日投资提示：给控股股东送钱",
+     "url": "https://www.jisilu.cn/question/527685",
+     "meta": [
+      "其他",
+      "43 回复",
+      "6726 浏览"
+     ]
+    },
+    {
+     "title": "抄大道的底？泡泡玛特，有兴趣吗",
+     "url": "https://www.jisilu.cn/question/527719",
+     "meta": [
+      "股票",
+      "82 回复",
+      "6839 浏览"
+     ]
+    },
+    {
+     "title": "高息股的春天要来了吗",
+     "url": "https://www.jisilu.cn/question/527750",
+     "meta": [
+      "其他",
+      "42 回复",
+      "5205 浏览"
+     ]
+    },
+    {
+     "title": "黄金是不是到底了",
+     "url": "https://www.jisilu.cn/question/527703",
+     "meta": [
+      "其他",
+      "32 回复",
+      "4620 浏览"
+     ]
+    },
+    {
+     "title": "2026-12-8 可转债 调仓",
+     "url": "https://www.jisilu.cn/question/527589",
+     "meta": [
+      "债券/可转债",
+      "41 回复",
+      "4471 浏览"
+     ]
+    },
+    {
+     "title": "当前低价转债分析",
+     "url": "https://www.jisilu.cn/question/527782",
+     "meta": [
+      "债券/可转债",
+      "5 回复",
+      "1132 浏览"
+     ]
+    }
+   ],
+   "topic": "biz"
   },
   {
    "id": "damodaran",
@@ -2787,7 +2787,7 @@
    "home": "https://aswathdamodaran.blogspot.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "AI 时代的教学：我的 2027 年春季课程",
@@ -3076,7 +3076,7 @@
      "excerptEn": true
     }
    ],
-   "topic": "en"
+   "topic": "biz"
   },
   {
    "id": "construction-physics",
@@ -3085,7 +3085,7 @@
    "home": "https://www.construction-physics.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "技术搜索的结构",
@@ -3422,7 +3422,7 @@
      "excerptEn": true
     }
    ],
-   "topic": "en"
+   "topic": "biz"
   },
   {
    "id": "zhangxiaojun",
@@ -3430,7 +3430,7 @@
    "name": "张小珺",
    "sub": "商业访谈录",
    "home": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "160. 齐俊元第二次创业的4小时访谈：洁癖、赛车、最乖的和最叛逆的、Personal Agent爆发脉络和新的网络",
@@ -3531,7 +3531,7 @@
    "name": "晚点聊",
    "sub": "LateTalk",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61933ace1b4320461e91fd55",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "192: 直击AI数学冲击：瘫坐、投怀、反击，人类还剩什么？",
@@ -3632,7 +3632,7 @@
    "name": "硅谷101",
    "sub": "科技深度专题",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
@@ -3733,7 +3733,7 @@
    "name": "42章经",
    "sub": "AI 创业",
    "home": "https://www.xiaoyuzhoufm.com/podcast/648b0b641c48983391a63f98",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "那些年的 SaaS 创业者，今天怎么样了？ | 对谈订单来了创始人爱翔",
@@ -3834,7 +3834,7 @@
    "name": "乱翻书",
    "sub": "互联网圆桌",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61358d971c5d56efe5bcb5d2",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "291.赶上一个大时代，然后呢？",
@@ -3935,7 +3935,7 @@
    "name": "知行小酒馆",
    "sub": "投资理财",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6013f9f58e2f7ee375cf4216",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "E262 不想上班了，想全职在家研究钱生钱，可行吗？",
@@ -4036,7 +4036,7 @@
    "name": "商业就是这样",
    "sub": "商业案例",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6022a180ef5fdaddc30bb101",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "特番｜把豆包放进车里，拢共分几步？",
@@ -4137,7 +4137,7 @@
    "name": "V2EX",
    "sub": "分享创造",
    "home": "https://www.v2ex.com/go/create",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "Glint · 划词工具栏、截图 OCR 和离线中英互译（ Linux / Windows / macOS）",
@@ -4239,7 +4239,7 @@
    "sub": "GitHub 星数",
    "brief": true,
    "home": "https://github.com/search?q=agent+skills&type=repositories&s=stars&o=desc",
-   "updatedAt": "2026-12-14T18:12:59.718Z",
+   "updatedAt": "2026-12-14T18:13:31.586Z",
    "items": [
     {
      "title": "mattpocock/skills",

@@ -326,11 +326,11 @@ if (!sources.some((s) => s.updatedAt === now)) throw new Error('every source fai
 // missing from this table lands in 'life', after the listed ones.
 const TOPIC = {
   zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life',
+  // In each topic the Chinese sources come first and the English ones after them.
   ruanyifeng: 'ai', jiqizhixin: 'ai', baoyu: 'ai',
+  semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai', interconnects: 'ai', chinatalk: 'ai',
   latepost: 'biz', jisilu: 'biz',
-  // Every English-language source, whatever its subject.
-  semianalysis: 'en', dwarkesh: 'en', importai: 'en', interconnects: 'en', chinatalk: 'en',
-  damodaran: 'en', 'construction-physics': 'en',
+  damodaran: 'biz', 'construction-physics': 'biz',
   zhangxiaojun: 'podcast', latetalk: 'podcast', sv101: 'podcast', '42zhangjing': 'podcast',
   luanfanshu: 'podcast', zhixing: 'podcast', shangye: 'podcast',
   v2ex: 'share', skills: 'share',
