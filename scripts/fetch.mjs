@@ -233,24 +233,6 @@ const SOURCES = [
     },
   },
   {
-    id: 'jisilu', tier: 2, name: '集思录', sub: '七日热帖', home: 'https://www.jisilu.cn/explore/',
-    async fetch() {
-      // No feed or API: the forum's "hot in 7 days" list is read from its HTML.
-      const html = await getText('https://www.jisilu.cn/home/explore/sort_type-hot__day-7');
-      return html.split('<div class="aw-item">').slice(1).map((block) => {
-        const link = block.match(/<h4>\s*<a[^>]*href="(https:\/\/www\.jisilu\.cn\/question\/\d+)"[^>]*>([\s\S]*?)<\/a>/);
-        if (!link) return null;
-        const text = (re) => clean((block.match(re)?.[1] ?? '').replace(/<[^>]+>/g, ''));
-        const replies = text(/<em>(\d+)<\/em>/);
-        const views = text(/(\d+)\s*次浏览/);
-        return {
-          title: clean(link[2].replace(/<[^>]+>/g, '')), url: link[1],
-          meta: [text(/aw-question-tags">([\s\S]*?)<\/span>/), replies && `${replies} 回复`, views && `${wan(Number(views))} 浏览`],
-        };
-      }).filter(Boolean).slice(0, 15);
-    },
-  },
-  {
     id: 'guokr', tier: 2, name: '果壳', sub: '科学人', home: 'https://www.guokr.com/scientific/',
     async fetch() {
       const list = await getJson('https://www.guokr.com/beta/proxy/science_api/articles?retrieve_type=by_category&page=1');
@@ -319,7 +301,7 @@ const TOPIC = {
   // In each topic the Chinese sources come first and the English ones after them.
   ruanyifeng: 'ai', jiqizhixin: 'ai',
   semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai', interconnects: 'ai', chinatalk: 'ai',
-  latepost: 'biz', jisilu: 'biz',
+  latepost: 'biz',
   damodaran: 'biz', 'construction-physics': 'biz',
   zhangxiaojun: 'podcast', latetalk: 'podcast', sv101: 'podcast', '42zhangjing': 'podcast',
   luanfanshu: 'podcast', zhixing: 'podcast', shangye: 'podcast',
