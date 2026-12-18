@@ -470,13 +470,14 @@
   };
 
   window.addEventListener('hashchange', (e) => {
-    // A #go link is meant to open a new tab. Where there are no tabs (the page added to
-    // the home screen runs as a standalone app) the tap only changes this page's hash.
-    // Put the hash back so Back returns to the same view, then go to the address.
+    // A #go link is meant to open a new tab. In a browser without tabs (the one an app
+    // opens for a link, for instance) the tap only changes this page's hash. Put the
+    // hash back so Back returns to the same view, then go to Zhihu by the address its
+    // app does not claim: going to the claimed one from here opens the app outright.
     const dest = goTarget(location.hash);
     if (dest) {
       history.replaceState(null, '', new URL(e.oldURL).hash || location.pathname + location.search);
-      location.assign(dest);
+      location.assign(outsideAppClaim(dest));
       return;
     }
     if (!data) return;
