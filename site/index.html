@@ -260,8 +260,8 @@
   // Phones are told apart by user agent rather than pointer type, because an iPad
   // reports a different pointer type with and without a keyboard attached.
   const IS_PHONE = /iPhone|iPod|Android.*Mobile/.test(navigator.userAgent);
-  // Any zhihu.com address, including Zhihu Daily on daily.zhihu.com: the app claims them all.
-  const isZhihu = (url) => /^https:\/\/([a-z0-9-]+\.)?zhihu\.com\//.test(url);
+  // The hop below is only ever used for the main Zhihu site.
+  const isZhihu = (url) => url.startsWith('https://www.zhihu.com/');
   // Only the main site needs the hop; Zhihu Daily opens fine as a plain link.
   //
   // Added to the home screen, this page runs as a standalone app with no tabs. A link
@@ -273,7 +273,7 @@
   const STANDALONE = navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches;
   const OUTSIDE_HOP = 'https://wli12.github.io/zhihu/';
   const hrefFor = (it) => {
-    if (!it.url.startsWith('https://www.zhihu.com/')) return it.url;
+    if (!isZhihu(it.url)) return it.url;
     const go = `#go=${encodeURIComponent(it.url)}`;
     return STANDALONE ? OUTSIDE_HOP + go : IS_PHONE ? go : it.url;
   };
