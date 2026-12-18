@@ -262,20 +262,19 @@
   const IS_PHONE = /iPhone|iPod|Android.*Mobile/.test(navigator.userAgent);
   // The hop below is only ever used for the main Zhihu site.
   const isZhihu = (url) => url.startsWith('https://www.zhihu.com/');
-  // Only the main site needs the hop; Zhihu Daily opens fine as a plain link.
+  // Only the main site needs special handling; Zhihu Daily opens fine as a plain link.
   //
-  // Added to the home screen, this page runs as a standalone app with no tabs. A link
-  // straight to www.zhihu.com from there is handed to the Zhihu app with no way to
-  // decline, on phones and tablets alike. So the link goes to this site's old github.io
-  // address instead: being another origin, it opens in the system's in-app browser,
-  // redirects back to this page with the #go part intact, and the hop then runs there
-  // as it would in an ordinary browser tab.
+  // Zhihu's apple-app-site-association file gives its iOS app every www.zhihu.com
+  // address under /question/* (also /people, /topic, /p, /pin). Opening such an address
+  // from the home-screen version of this page goes straight into the app with no chance
+  // to decline. The same page is served at //question/<id>, with a doubled slash, and
+  // that path is outside the claimed patterns, so the system leaves it to the browser.
   const STANDALONE = navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches;
-  const OUTSIDE_HOP = 'https://wli12.github.io/zhihu/';
+  const outsideAppClaim = (url) => url.replace('https://www.zhihu.com/question/', 'https://www.zhihu.com//question/');
   const hrefFor = (it) => {
     if (!isZhihu(it.url)) return it.url;
-    const go = `#go=${encodeURIComponent(it.url)}`;
-    return STANDALONE ? OUTSIDE_HOP + go : IS_PHONE ? go : it.url;
+    if (STANDALONE) return outsideAppClaim(it.url);
+    return IS_PHONE ? `#go=${encodeURIComponent(it.url)}` : it.url;
   };
   function openItem(e, it) {
     markRead(it.url);
