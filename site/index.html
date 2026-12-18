@@ -266,20 +266,13 @@
   const IS_PHONE = /iPhone|iPod|Android.*Mobile/.test(navigator.userAgent);
   // The hop below is only ever used for the main Zhihu site.
   const isZhihu = (url) => url.startsWith('https://www.zhihu.com/');
-  // Only the main site needs special handling; Zhihu Daily opens fine as a plain link.
-  //
-  // Zhihu's apple-app-site-association file gives its iOS app every www.zhihu.com
-  // address under /question/* (also /people, /topic, /p, /pin). Opening such an address
-  // from the home-screen version of this page goes straight into the app with no chance
-  // to decline. The same page is served at //question/<id>, with a doubled slash, and
-  // that path is outside the claimed patterns, so the system leaves it to the browser.
+  // Only the main site needs the hop; Zhihu Daily opens fine as a plain link.
+  // (Zhihu's iOS app claims www.zhihu.com/question/*. Linking to //question/<id>
+  // instead was tried and did not keep the app from opening, so the ordinary address
+  // is used everywhere.)
   const STANDALONE = navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches;
-  const outsideAppClaim = (url) => url.replace('https://www.zhihu.com/question/', 'https://www.zhihu.com//question/');
-  const hrefFor = (it) => {
-    if (!isZhihu(it.url)) return it.url;
-    if (STANDALONE) return outsideAppClaim(it.url);
-    return IS_PHONE ? `#go=${encodeURIComponent(it.url)}` : it.url;
-  };
+  const hrefFor = (it) =>
+    IS_PHONE && !STANDALONE && isZhihu(it.url) ? `#go=${encodeURIComponent(it.url)}` : it.url;
   function openItem(e, it) {
     markRead(it.url);
     e.currentTarget.parentNode.classList.add('read');
@@ -388,7 +381,6 @@
       try { history.replaceState(null, '', location.pathname + location.search); } catch {}
     }
     const inTopic = topic ? shown.filter((s) => s.topic === topic) : shown;
-    const zhihuSample = data.sources.find((x) => x.id === 'zhihu')?.items[0]?.url;
     const read = readSet();
     const go = (to) => () => { location.hash = to; };
     document.title = current ? `${current.name} · 热榜速读` : '热榜速读';
@@ -423,13 +415,6 @@
         // Which build is running and how the page was opened: link handling depends on
         // both, so this line is what to quote when a link misbehaves.
         el('div', { class: 'foot' },
-          // iOS remembers, per site, whether its links open in the app. Once "open in the
-          // app" has been chosen, every Zhihu question link goes straight there, whatever
-          // this page does. Long-pressing a plain Zhihu link and choosing "打开" switches
-          // it back, so here is a plain one to long-press.
-          zhihuSample && el('p', {}, '知乎条目总是直接进 App？',
-            el('a', { href: zhihuSample, target: '_blank', rel: 'noopener noreferrer' }, '长按这里'),
-            '，在弹出的菜单里选“打开”（不要选“在知乎中打开”），之后系统就会留在浏览器里。'),
           el('p', {}, `版本 ${BUILD} · ${STANDALONE ? '主屏幕应用' : '浏览器'} · ${IS_PHONE ? '手机' : '平板或电脑'}`))));
     app.querySelector('.tab[aria-current="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
     const pills = app.querySelector('.pills');
@@ -482,12 +467,11 @@
   window.addEventListener('hashchange', (e) => {
     // A #go link is meant to open a new tab. In a browser without tabs (the one an app
     // opens for a link, for instance) the tap only changes this page's hash. Put the
-    // hash back so Back returns to the same view, then go to Zhihu by the address its
-    // app does not claim: going to the claimed one from here opens the app outright.
+    // hash back so Back returns to the same view, then go to the address.
     const dest = goTarget(location.hash);
     if (dest) {
       history.replaceState(null, '', new URL(e.oldURL).hash || location.pathname + location.search);
-      location.assign(outsideAppClaim(dest));
+      location.assign(dest);
       return;
     }
     if (!data) return;
