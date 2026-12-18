@@ -262,7 +262,9 @@
   const IS_PHONE = /iPhone|iPod|Android.*Mobile/.test(navigator.userAgent);
   // Any zhihu.com address, including Zhihu Daily on daily.zhihu.com: the app claims them all.
   const isZhihu = (url) => /^https:\/\/([a-z0-9-]+\.)?zhihu\.com\//.test(url);
-  const hrefFor = (it) => (IS_PHONE && isZhihu(it.url) ? `#go=${encodeURIComponent(it.url)}` : it.url);
+  // Only the main site needs the hop; Zhihu Daily opens fine as a plain link.
+  const hrefFor = (it) =>
+    IS_PHONE && it.url.startsWith('https://www.zhihu.com/') ? `#go=${encodeURIComponent(it.url)}` : it.url;
   function openItem(e, it) {
     markRead(it.url);
     e.currentTarget.parentNode.classList.add('read');
@@ -446,7 +448,21 @@
     });
   });
 
-  window.addEventListener('hashchange', () => {
+  const goTarget = (hash) => {
+    const m = hash.match(/^#go=(.+)$/);
+    try { const url = m && decodeURIComponent(m[1]); return url && isZhihu(url) ? url : null; } catch { return null; }
+  };
+
+  window.addEventListener('hashchange', (e) => {
+    // A #go link is meant to open a new tab. Where there are no tabs (the page added to
+    // the home screen runs as a standalone app) the tap only changes this page's hash.
+    // Put the hash back so Back returns to the same view, then go to the address.
+    const dest = goTarget(location.hash);
+    if (dest) {
+      history.replaceState(null, '', new URL(e.oldURL).hash || location.pathname + location.search);
+      location.assign(dest);
+      return;
+    }
     if (!data) return;
     render();
     window.scrollTo(0, 0);
@@ -455,10 +471,8 @@
   // A tab opened for #go=<url> moves on to that address. It uses assign, not replace:
   // the extra history entry is what stops the destination from closing the tab.
   // Coming back to this entry (the back button) shows the list instead of leaving again.
-  const go = location.hash.match(/^#go=(.+)$/);
-  let target = null;
-  try { target = go && decodeURIComponent(go[1]); } catch {}
-  if (!target || !isZhihu(target)) { load(); return; }
+  const target = goTarget(location.hash);
+  if (!target) { load(); return; }
   window.addEventListener('pageshow', () => {
     const key = `hot-go:${target}`;
     let seen = null;
