@@ -44,7 +44,9 @@ jobs:
         if: steps.fetch.outcome == 'failure' && github.event_name != 'push'
         run: exit 1
       - name: Stamp the page with the commit it was built from
-        run: sed -i "s/'__BUILD__'\\.startsWith('__') ? '本地' : '__BUILD__'/'${GITHUB_SHA::7}'/" site/index.html && grep -c "${GITHUB_SHA::7}" site/index.html
+        run: |
+          sed -i "s/'__BUILD__'\\.startsWith('__') ? '本地' : '__BUILD__'/'${GITHUB_SHA::7}'/" site/index.html
+          grep -c "const BUILD = '${GITHUB_SHA::7}'" site/index.html
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
