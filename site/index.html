@@ -289,13 +289,17 @@
       : el('p', { class: 'lede' }, it.excerpt);
   }
 
-  // A subscriber-only article is marked when a real part of it is behind the paywall.
-  // Many such posts keep nearly everything public and only hold back an appendix; those
-  // read as free and get no mark. `free` is the share of the text that is public.
+  // How much of a subscriber-only article is public; `free` is that share of its text.
+  // SemiAnalysis puts a paywall on every post but usually holds back only an appendix,
+  // so "付费" would mislead for most of them:
+  //   90% or more public: no mark, it reads as a free article;
+  //   70-90%: a neutral "免费可读 N%", the body is public and a closing section is not;
+  //   under 70%: "付费", a real part of the article is behind the paywall.
   function paidTag(it) {
     if (!it.paid || it.free >= 90) return null;
-    return el('span', { class: 'tag paid', title: '付费订阅文章，数字是不付费能读到的比例' },
-      it.free ? `付费 · 免费可读 ${it.free}%` : '付费');
+    const title = '订阅文章，数字是不付费能读到的比例（按字数）';
+    if (!it.free) return el('span', { class: 'tag paid', title }, '付费');
+    return el('span', { class: 'tag paid', title }, it.free >= 70 ? `免费可读 ${it.free}%` : `付费 · 免费可读 ${it.free}%`);
   }
 
   function row(it, index, read, compact, brief) {
