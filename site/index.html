@@ -145,7 +145,7 @@
   .digest .note { margin: 12px 0 0; font-size: 13px; color: var(--ink-3); }
   .compact .digest { margin-top: -8px; margin-bottom: 8px; }
   @media (max-width: 480px) { .digest { margin-left: 36px; } }
-  .foot { padding: 28px 0 64px; }
+  .foot { padding: 28px 0 64px; font-size: 12px; color: var(--ink-3); }
   .state { padding: 72px 0; text-align: center; color: var(--ink-2); }
   .state button { color: var(--accent); text-decoration: underline; }
   .state.empty-topic { padding: 48px 0; }
@@ -259,6 +259,8 @@
   // Zhihu by script (see the end of this file), which the app does not intercept.
   // Phones are told apart by user agent rather than pointer type, because an iPad
   // reports a different pointer type with and without a keyboard attached.
+  // Replaced with the commit id when the site is deployed.
+  const BUILD = '__BUILD__'.startsWith('__') ? '本地' : '__BUILD__';
   const IS_PHONE = /iPhone|iPod|Android.*Mobile/.test(navigator.userAgent);
   // The hop below is only ever used for the main Zhihu site.
   const isZhihu = (url) => url.startsWith('https://www.zhihu.com/');
@@ -415,7 +417,10 @@
         current ? section(current, read, false)
           : inTopic.length ? inTopic.map((s) => section(s, read, !topic))
           : nothing,
-        el('div', { class: 'foot' })));
+        // Which build is running and how the page was opened: link handling depends on
+        // both, so this line is what to quote when a link misbehaves.
+        el('div', { class: 'foot' },
+          `版本 ${BUILD} · ${STANDALONE ? '主屏幕应用' : '浏览器'} · ${IS_PHONE ? '手机' : '平板或电脑'}`)));
     app.querySelector('.tab[aria-current="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
     const pills = app.querySelector('.pills');
     if (pills) { edges(pills); requestAnimationFrame(() => edges(pills)); }
