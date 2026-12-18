@@ -146,6 +146,8 @@
   .compact .digest { margin-top: -8px; margin-bottom: 8px; }
   @media (max-width: 480px) { .digest { margin-left: 36px; } }
   .foot { padding: 28px 0 64px; font-size: 12px; color: var(--ink-3); }
+  .foot p { margin: 0 0 8px; }
+  .foot a { color: var(--accent); }
   .state { padding: 72px 0; text-align: center; color: var(--ink-2); }
   .state button { color: var(--accent); text-decoration: underline; }
   .state.empty-topic { padding: 48px 0; }
@@ -386,6 +388,7 @@
       try { history.replaceState(null, '', location.pathname + location.search); } catch {}
     }
     const inTopic = topic ? shown.filter((s) => s.topic === topic) : shown;
+    const zhihuSample = data.sources.find((x) => x.id === 'zhihu')?.items[0]?.url;
     const read = readSet();
     const go = (to) => () => { location.hash = to; };
     document.title = current ? `${current.name} · 热榜速读` : '热榜速读';
@@ -420,7 +423,14 @@
         // Which build is running and how the page was opened: link handling depends on
         // both, so this line is what to quote when a link misbehaves.
         el('div', { class: 'foot' },
-          `版本 ${BUILD} · ${STANDALONE ? '主屏幕应用' : '浏览器'} · ${IS_PHONE ? '手机' : '平板或电脑'}`)));
+          // iOS remembers, per site, whether its links open in the app. Once "open in the
+          // app" has been chosen, every Zhihu question link goes straight there, whatever
+          // this page does. Long-pressing a plain Zhihu link and choosing "打开" switches
+          // it back, so here is a plain one to long-press.
+          zhihuSample && el('p', {}, '知乎条目总是直接进 App？',
+            el('a', { href: zhihuSample, target: '_blank', rel: 'noopener noreferrer' }, '长按这里'),
+            '，在弹出的菜单里选“打开”（不要选“在知乎中打开”），之后系统就会留在浏览器里。'),
+          el('p', {}, `版本 ${BUILD} · ${STANDALONE ? '主屏幕应用' : '浏览器'} · ${IS_PHONE ? '手机' : '平板或电脑'}`))));
     app.querySelector('.tab[aria-current="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
     const pills = app.querySelector('.pills');
     if (pills) { edges(pills); requestAnimationFrame(() => edges(pills)); }
