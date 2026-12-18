@@ -263,8 +263,20 @@
   // Any zhihu.com address, including Zhihu Daily on daily.zhihu.com: the app claims them all.
   const isZhihu = (url) => /^https:\/\/([a-z0-9-]+\.)?zhihu\.com\//.test(url);
   // Only the main site needs the hop; Zhihu Daily opens fine as a plain link.
-  const hrefFor = (it) =>
-    IS_PHONE && it.url.startsWith('https://www.zhihu.com/') ? `#go=${encodeURIComponent(it.url)}` : it.url;
+  //
+  // Added to the home screen, this page runs as a standalone app with no tabs. A link
+  // straight to www.zhihu.com from there is handed to the Zhihu app with no way to
+  // decline, on phones and tablets alike. So the link goes to this site's old github.io
+  // address instead: being another origin, it opens in the system's in-app browser,
+  // redirects back to this page with the #go part intact, and the hop then runs there
+  // as it would in an ordinary browser tab.
+  const STANDALONE = navigator.standalone === true || window.matchMedia('(display-mode: standalone)').matches;
+  const OUTSIDE_HOP = 'https://wli12.github.io/zhihu/';
+  const hrefFor = (it) => {
+    if (!it.url.startsWith('https://www.zhihu.com/')) return it.url;
+    const go = `#go=${encodeURIComponent(it.url)}`;
+    return STANDALONE ? OUTSIDE_HOP + go : IS_PHONE ? go : it.url;
+  };
   function openItem(e, it) {
     markRead(it.url);
     e.currentTarget.parentNode.classList.add('read');
