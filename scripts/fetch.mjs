@@ -253,65 +253,12 @@ const SOURCES = [
       }));
     },
   },
-  // ---- 其他: candidates on trial, kept apart from the main topics ----
   {
     id: 'huanqiukexue', tier: 2, name: '环球科学', sub: '《科学美国人》中文版', home: 'https://www.huanqiukexue.com/',
     async fetch() {
       return feedItems(await getText('https://www.huanqiukexue.com/?feed=rss2')).map((i) => ({
         title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date),
       }));
-    },
-  },
-  {
-    id: 'dili360', tier: 2, name: '中国国家地理', sub: '官网文章', home: 'https://www.dili360.com/',
-    async fetch() {
-      // No feed: article links are read from the home page. Links given in full are the
-      // site's own announcements, so only the site-relative ones are kept.
-      const html = await getText('https://www.dili360.com/');
-      const seen = new Set();
-      return [...html.matchAll(/<a[^>]+href="(\/article\/[^"]+\.htm)"[^>]*>([\s\S]*?)<\/a>/g)]
-        .map(([, path, inner]) => ({
-          url: `https://www.dili360.com${path}`,
-          title: clean(inner.replace(/<[^>]+>/g, ' ')).replace(/\s*作者[:：].*$/, ''),
-        }))
-        .filter((x) => x.title.length > 5 && !seen.has(x.url) && seen.add(x.url))
-        .slice(0, 15);
-    },
-  },
-  {
-    id: 'thepaper-sixiang', tier: 2, name: '澎湃', sub: '思想', home: 'https://www.thepaper.cn/channel_25952',
-    async fetch() {
-      // The channel page embeds its article list as JSON.
-      const html = await getText('https://www.thepaper.cn/channel_25952');
-      const page = JSON.parse(html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)[1]).props.pageProps;
-      return [...(page.topData?.data?.recommendImg ?? []), ...page.data.data.list].map((a) => ({
-        title: clean(a.name), url: `https://www.thepaper.cn/newsDetail_forward_${a.contId}`,
-        meta: [clean(a.nodeInfo?.name), clean(a.pubTime)],
-      }));
-    },
-  },
-  {
-    id: 'gcores', tier: 2, name: '机核', sub: '游戏与流行文化', home: 'https://www.gcores.com/',
-    async fetch() {
-      return feedItems(await getText('https://www.gcores.com/rss')).slice(0, 15).map((i) => ({
-        title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date),
-      }));
-    },
-  },
-  {
-    id: 'douban-books', tier: 2, name: '豆瓣读书', sub: '新书速递', home: 'https://book.douban.com/latest',
-    async fetch() {
-      const html = await getText('https://book.douban.com/latest');
-      return html.split('<li class="media clearfix">').slice(1).map((block) => {
-        const link = block.match(/<h2[^>]*>\s*<a[^>]*href="(https:\/\/book\.douban\.com\/subject\/\d+\/)"[^>]*>([\s\S]*?)<\/a>/);
-        if (!link) return null;
-        const text = (re) => clean((block.match(re)?.[1] ?? '').replace(/<[^>]+>/g, ''));
-        const rating = text(/<span class="font-small fleft">([\d.]+)<\/span>/);
-        return {
-          title: clean(link[2]), url: link[1], excerpt: text(/subject-abstract[^>]*>([\s\S]*?)<\/p>/),
-          meta: [rating && `豆瓣 ${rating}`, text(/\((\d+人评价)\)/)],
-        };
-      }).filter(Boolean).slice(0, 20);
     },
   },
   podcast('gushifm', 2, '故事FM', '亲历者自述', '5e280fad418a84a0461fb38b'),
@@ -362,7 +309,7 @@ if (!sources.some((s) => s.updatedAt === now)) throw new Error('every source fai
 // its own order; within a topic, sources appear in the order written here. A source
 // missing from this table lands in 'life', after the listed ones.
 const TOPIC = {
-  zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life',
+  zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life', huanqiukexue: 'life',
   // In each topic the Chinese sources come first and the English ones after them.
   ruanyifeng: 'ai', jiqizhixin: 'ai',
   semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai', interconnects: 'ai', chinatalk: 'ai',
@@ -370,10 +317,8 @@ const TOPIC = {
   damodaran: 'biz', 'construction-physics': 'biz',
   zhangxiaojun: 'podcast', latetalk: 'podcast', sv101: 'podcast', '42zhangjing': 'podcast',
   luanfanshu: 'podcast', zhixing: 'podcast', shangye: 'podcast',
+  gushifm: 'podcast', suijibodong: 'podcast', huzuohuyou: 'podcast', ritan: 'podcast',
   v2ex: 'share', skills: 'share',
-  // On trial; within the topic, text sources first, then podcasts.
-  huanqiukexue: 'other', dili360: 'other', 'thepaper-sixiang': 'other', gcores: 'other', 'douban-books': 'other',
-  gushifm: 'other', suijibodong: 'other', huzuohuyou: 'other', ritan: 'other',
 };
 const position = (id) => { const i = Object.keys(TOPIC).indexOf(id); return i < 0 ? Infinity : i; };
 sources.sort((a, b) => position(a.id) - position(b.id));
