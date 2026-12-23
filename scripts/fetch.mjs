@@ -265,6 +265,23 @@ const SOURCES = [
   podcast('suijibodong', 2, '随机波动', '泛文化', '5e7cc741418a84a046b0c2bd'),
   podcast('huzuohuyou', 2, '忽左忽右', '历史文化沙龙', '5e4ee557418a84a0466737b7'),
   podcast('ritan', 2, '日谈公园', '聊天', '5e280faa418a84a0461f9ad8'),
+  // ---- 其他: candidates on trial, kept apart from the main topics ----
+  {
+    id: 'nsd', tier: 1, name: '北大国发院', sub: '观点', home: 'https://www.nsd.pku.edu.cn/sylm/gd/index.htm',
+    async fetch() {
+      // The school's "观点" page lists its scholars' essays; each links to the article itself.
+      const html = await getText('https://www.nsd.pku.edu.cn/sylm/gd/index.htm');
+      const list = html.slice(html.indexOf('class="page-header">观点'));
+      return [...list.matchAll(/<h4 class="title"><a href="([^"]+)"[^>]*>([\s\S]*?)<\/a><\/h4>\s*<span class="date">([\d-]+)<\/span>/g)]
+        .map(([, href, title, date]) => ({
+          title: clean(title.replace(/<[^>]+>/g, '')),
+          url: new URL(href.replace(/&amp;/g, '&'), 'https://www.nsd.pku.edu.cn/sylm/gd/index.htm').href,
+          time: iso(`${date}T08:00:00+08:00`),
+        }))
+        .sort((a, b) => (a.time < b.time ? 1 : -1))
+        .slice(0, 15);
+    },
+  },
   englishFeed('semianalysis', 'SemiAnalysis', '半导体与算力', 'https://newsletter.semianalysis.com/', 'https://newsletter.semianalysis.com/feed',
     { substack: 'newsletter.semianalysis.com' }),
   englishFeed('dwarkesh', 'Dwarkesh', '长访谈', 'https://www.dwarkesh.com/', 'https://www.dwarkesh.com/feed', { substack: 'www.dwarkesh.com' }),
@@ -319,6 +336,8 @@ const TOPIC = {
   luanfanshu: 'podcast', zhixing: 'podcast', shangye: 'podcast',
   gushifm: 'podcast', suijibodong: 'podcast', huzuohuyou: 'podcast', ritan: 'podcast',
   v2ex: 'share', skills: 'share',
+  // On trial.
+  nsd: 'other',
 };
 const position = (id) => { const i = Object.keys(TOPIC).indexOf(id); return i < 0 ? Infinity : i; };
 sources.sort((a, b) => position(a.id) - position(b.id));
