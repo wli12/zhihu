@@ -282,6 +282,15 @@ const SOURCES = [
         .slice(0, 15);
     },
   },
+  {
+    id: 'ftchinese', tier: 1, name: 'FT中文网', sub: '一周热门', home: 'https://www.ftchinese.com/',
+    async fetch() {
+      return feedItems(await getText('https://www.ftchinese.com/rss/hotstoryby7day'))
+        .filter((i) => !/新闻小测/.test(i.title))
+        .slice(0, 15)
+        .map((i) => ({ title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date) }));
+    },
+  },
   englishFeed('semianalysis', 'SemiAnalysis', '半导体与算力', 'https://newsletter.semianalysis.com/', 'https://newsletter.semianalysis.com/feed',
     { substack: 'newsletter.semianalysis.com' }),
   englishFeed('dwarkesh', 'Dwarkesh', '长访谈', 'https://www.dwarkesh.com/', 'https://www.dwarkesh.com/feed', { substack: 'www.dwarkesh.com' }),
@@ -337,7 +346,7 @@ const TOPIC = {
   gushifm: 'podcast', suijibodong: 'podcast', huzuohuyou: 'podcast', ritan: 'podcast',
   v2ex: 'share', skills: 'share',
   // On trial.
-  nsd: 'other',
+  ftchinese: 'other', nsd: 'other',
 };
 const position = (id) => { const i = Object.keys(TOPIC).indexOf(id); return i < 0 ? Infinity : i; };
 sources.sort((a, b) => position(a.id) - position(b.id));
