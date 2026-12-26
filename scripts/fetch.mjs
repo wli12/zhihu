@@ -87,10 +87,12 @@ function feedItems(xml) {
 // substack: the newsletter's host. Its archive listing says which posts are for paying
 // subscribers and how long each is in full; set against the length of the public text
 // in the feed, that gives the share a non-subscriber can read.
-const englishFeed = (id, name, sub, home, feed, { tier = 1, skip, substack } = {}) => ({
-  id, name, sub, home, tier, english: true,
+const englishFeed = (id, name, sub, home, feed, { tier = 1, skip, substack, take = 10, why } = {}) => ({
+  id, name, sub, home, tier, why, english: true,
   async fetch() {
-    const items = feedItems(await getText(feed)).filter((i) => !skip?.test(i.title)).slice(0, 10);
+    const all = feedItems(await getText(feed)).filter((i) => !skip?.test(i.title));
+    // Some newsletters send an article twice, as text and as a short video note; keep the text.
+    const items = all.filter((i) => !all.some((o) => o !== i && o.title === i.title && o.words > i.words)).slice(0, take);
     const posts = new Map();
     if (substack) {
       try {
@@ -111,6 +113,23 @@ const englishFeed = (id, name, sub, home, feed, { tier = 1, skip, substack } = {
     });
   },
 });
+
+// A writer whose site has no feed: `list` returns the newest essays as {title, url}, and each
+// essay's own page says which month it is from. That page is read once; after that the date
+// comes from the data already published.
+const englishSite = (id, name, sub, home, list, { tier = 1, why } = {}) => ({
+  id, name, sub, home, tier, why, english: true,
+  async fetch() {
+    const known = new Map((before?.sources?.find((s) => s.id === id)?.items ?? []).map((i) => [i.url, i.time]));
+    return (await Promise.all((await list()).map(async (i) => {
+      if (i.time) return i;
+      if (known.get(i.url)) return { ...i, monthOnly: true, time: known.get(i.url) };
+      const month = htmlToText(await getText(i.url)).match(new RegExp(`(?:${MONTHS.join('|')}) 20\\d\\d`))?.[0];
+      return { ...i, monthOnly: true, time: month ? iso(`1 ${month} 12:00 UTC`) : null };
+    }))).sort((a, b) => ((a.time ?? '') < (b.time ?? '') ? 1 : -1));
+  },
+});
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 
 // A Chinese podcast on 小宇宙. There is no public API; the show's page embeds its
 // newest episodes as JSON. Episodes are audio only, so items link to the player page.
@@ -291,8 +310,101 @@ const SOURCES = [
         .map((i) => ({ title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date) }));
     },
   },
-  // ---- First-hand writing by the people in the news, and guides that link straight to it ----
-  englishFeed('eladgil', 'Elad Gil', '硅谷投资人', 'https://blog.eladgil.com/', 'https://blog.eladgil.com/feed', { substack: 'blog.eladgil.com' }),
+  // ---- 个人博客: people writing first-hand about what they do. `why` is shown on the page. ----
+  englishFeed('eladgil', 'Elad Gil', '硅谷投资人', 'https://blog.eladgil.com/', 'https://blog.eladgil.com/feed', {
+    substack: 'blog.eladgil.com', take: 5,
+    why: '硅谷知名的独立投资人，早期投过一批明星公司，看得到各家 AI 公司的内部节奏。一年只写几篇，但常成为圈内讨论的起点，《2027 年 AI 的十倍加速》就是他写的。',
+  }),
+  englishSite('paulgraham', 'Paul Graham', 'YC 联合创始人', 'https://paulgraham.com/articles.html', async () => {
+    const html = await getText('https://paulgraham.com/articles.html');
+    return [...html.matchAll(/<a href="([a-z0-9]+\.html)">([^<]+)<\/a>/g)].slice(0, 5)
+      .map(([, page, title]) => ({ title: htmlToText(title), url: `https://paulgraham.com/${page}` }));
+  }, { why: '2005 年创办创业孵化器 Y Combinator，看过几千家公司从零开始。文章讲怎么创业、怎么思考、怎么写作，几乎没有行话，写的是规律而不是新闻，放几年再读也不过时。' }),
+  englishSite('amodei', 'Dario Amodei', 'Anthropic CEO', 'https://www.darioamodei.com/', async () => {
+    const html = await getText('https://www.darioamodei.com/');
+    return [...html.matchAll(/<a href="(\/(?:essay|post)\/[^"]+)"[^>]*>([^<]+)<\/a>/g)]
+      .map(([, path, title]) => ({ title: htmlToText(title), url: `https://www.darioamodei.com${path}` }));
+  }, { why: '头部 AI 公司掌门人亲自写的长文，谈 AI 的风险、监管和对社会的影响，最长的一篇有两万多词。他的判断会直接影响行业和政策。读的时候要记得他有公司立场。' }),
+  englishFeed('drfeifei', '李飞飞', '斯坦福教授、AI 科学家', 'https://drfeifei.substack.com/', 'https://drfeifei.substack.com/feed', {
+    skip: /^Coming soon$/i, substack: 'drfeifei.substack.com', take: 5,
+    why: 'ImageNet 的缔造者，创办了做空间智能的 World Labs（今年并入 AMD）。文章不多，每篇都讲清一个大问题：世界模型是什么、AI 为什么要保持开放科学。',
+  }),
+  {
+    id: 'karpathy', tier: 1, name: 'Andrej Karpathy', sub: 'AI 研究员', home: 'https://karpathy.bearblog.dev/blog/', english: true,
+    why: 'OpenAI 创始成员、前特斯拉 AI 负责人。最会把大模型讲明白的人之一，“软件 3.0”这类说法就出自他。年度大模型复盘尤其值得看。',
+    async fetch() {
+      // Two blogs: short essays on Bear, long technical pieces on GitHub Pages.
+      const feeds = await Promise.all(['https://karpathy.bearblog.dev/feed/', 'https://karpathy.github.io/feed.xml'].map(getText));
+      return feeds.flatMap(feedItems)
+        // The GitHub feed has no summaries: its descriptions are whole pages, styles included.
+        .map((i) => ({ title: i.title, url: i.link.replace(/^http:/, 'https:'), time: iso(i.date), excerpt: /[{}]/.test(i.description) ? '' : i.description.slice(0, 240) }))
+        .sort((a, b) => (a.time < b.time ? 1 : -1)).slice(0, 5);
+    },
+  },
+  englishFeed('mollick', 'Ethan Mollick', '沃顿商学院教授', 'https://www.oneusefulthing.org/', 'https://www.oneusefulthing.org/feed', {
+    substack: 'www.oneusefulthing.org', take: 5,
+    why: '专门研究 AI 怎么改变工作和教育。每次新模型出来他都亲手试，再写给普通人看，也常和企业高管聊落地情况。一个月一两篇，全部免费，是这一栏里最实用的。',
+  }),
+  englishFeed('evans', 'Benedict Evans', '科技行业分析师', 'https://www.ben-evans.com/essays', 'https://www.ben-evans.com/benedictevans?format=rss', {
+    take: 5,
+    why: '前 a16z 合伙人，现在独立写作。擅长用历史上的技术周期对照今天的 AI，专问“谁能赚到钱”，不知道的就直说不知道。一年四五篇，篇篇有分量。',
+  }),
+  englishSite('marks', 'Howard Marks', '橡树资本联合创始人', 'https://www.oaktreecapital.com/insights/memos', async () => {
+    const html = await getText('https://www.oaktreecapital.com/insights/memos');
+    return [...html.matchAll(/datetime=">?([\d-]{10})T[^>]*>[^<]*<\/time>\s*<a class="oc-title-link" href="(\/insights\/memo\/[^"]+)">([^<]+)/g)]
+      .slice(0, 5).map(([, date, path, title]) => ({ title: htmlToText(title), url: `https://www.oaktreecapital.com${path}`, time: iso(`${date}T12:00:00Z`) }));
+  }, { why: '投资备忘录写了三十多年，巴菲特说过收到会第一个打开。讲市场周期、风险和泡沫，最近五篇里有三篇在谈 AI 和泡沫。想懂财经，这是最好的一手材料之一。' }),
+  englishFeed('danwang', 'Dan Wang', '中国科技观察者', 'https://danwang.co/', 'https://danwang.co/feed/', {
+    take: 5,
+    why: '在中国做过多年科技产业分析，著有《Breakneck》。以年度长信出名，一封一万多词，把硅谷和中国放在一起比较，有大量亲历细节。一年通常只有一封，多在年初发。',
+  }),
+  englishFeed('brooks', 'Rodney Brooks', '机器人学家、iRobot 联合创始人', 'https://rodneybrooks.com/blog/', 'https://rodneybrooks.com/feed/', {
+    take: 5,
+    why: '做了几十年机器人，前 MIT 人工智能实验室主任。2018 年公开写下对自动驾驶、机器人、AI 的预测，每年元旦给自己对答案。给热潮降温，他最有资格。',
+  }),
+  englishFeed('normaltech', 'AI as Normal Technology', '普林斯顿两位学者', 'https://www.normaltech.ai/', 'https://www.normaltech.ai/feed', {
+    substack: 'www.normaltech.ai', take: 5,
+    why: 'Arvind Narayanan 和 Sayash Kapoor 合写。核心观点是 AI 会像电一样慢慢渗透，而不是一夜颠覆，并用研究和数据来论证。正好和“十倍加速”派对着看。',
+  }),
+  englishFeed('raschka', 'Sebastian Raschka', '大模型技术作者', 'https://magazine.sebastianraschka.com/', 'https://magazine.sebastianraschka.com/feed', {
+    skip: /Video Course/i, substack: 'magazine.sebastianraschka.com', take: 5,
+    why: '《从零构建大模型》的作者。新模型一出，他就画图拆解内部结构，中美开源模型都讲。这一栏里技术门槛最高，想弄懂原理再看；少数文章要付费。',
+  }),
+  englishFeed('deanball', 'Dean Ball', 'AI 政策', 'https://www.hyperdimensional.co/', 'https://www.hyperdimensional.co/feed', {
+    tier: 2, substack: 'www.hyperdimensional.co', take: 5,
+    why: '在白宫参与过美国 AI 政策的制定，现在在 OpenAI 工作。讲监管背后的真实考虑，外人很少能写出来。给两星是因为话题偏美国政策，而且有雇主立场。',
+  }),
+  englishFeed('jasonwei', 'Jason Wei', 'AI 研究员', 'https://www.jasonwei.net/blog', 'https://www.jasonwei.net/blog?format=rss', {
+    tier: 2, take: 5,
+    why: '“思维链”论文的第一作者，先后在谷歌和 OpenAI 做研究。写一线研究员眼里的行业变化和职业体会，坦率好读。给两星是因为每篇只有几百到一千来词，点到为止。',
+  }),
+  englishFeed('dalio', 'Ray Dalio', '桥水基金创始人', 'https://raydalio.substack.com/', 'https://raydalio.substack.com/feed', {
+    tier: 2, substack: 'raydalio.substack.com', take: 5,
+    why: '从债务周期和大国兴衰看宏观经济，数据扎实，全部免费。给两星是因为他反复用同一套“大周期”框架，读过几篇后新意会变少，也常顺带推自己的书。',
+  }),
+  englishFeed('kk', 'Kevin Kelly', '《连线》创始执行主编', 'https://kk.org/thetechnium/', 'https://kk.org/thetechnium/feed/', {
+    tier: 2, skip: /^Weekly Links/i, take: 5,
+    why: '《失控》的作者，每周一篇短文，角度新鲜，也常写亲身走访中国的见闻。给两星是因为篇幅短，更像灵感随笔，不是深入分析。',
+  }),
+  {
+    id: 'wangchuan', tier: 2, name: '王川', sub: '硅谷投资观察（中文）', home: 'https://chuan.us/',
+    why: '这一栏唯一的中文作者。用思科、英特尔、美光几十年的股价和利润讲泡沫与周期，有数据也有趣，适合对照今天的 AI 股。给两星是因为更新不稳定，文章也多是连载。',
+    async fetch() {
+      const [xml, page] = await Promise.all([getText('https://chuan.us/feed'), getText('https://chuan.us/')]);
+      // The feed's dates are when a post was uploaded, often weeks late and several at once;
+      // the front page gives the day each was written, as （MM/DD/YYYY） after the link.
+      const written = (url) => {
+        const at = page.indexOf(`href="${url}"`);
+        const [, m, d, y] = (at < 0 ? '' : htmlToText(page.slice(at - 3, at + 600).replace(/^[^>]*>/, ''))).match(/[（(](\d{1,2})\/(\d{1,2})\/(\d{4})[)）]/) ?? [];
+        return y && iso(`${y}-${m.padStart(2, '0')}-${d.padStart(2, '0')}T12:00:00Z`);
+      };
+      return feedItems(xml).slice(0, 5).map((i) => {
+        const url = i.link.replace(/\?utm_.*$/, '');
+        return { title: i.title.replace(/^王川\s*[:：]\s*/, ''), url, excerpt: i.description.slice(0, 240), time: written(url) || iso(i.date) };
+      });
+    },
+  },
+  // ---- Guides to what people are writing and posting, linking straight to the originals ----
   {
     // The posts on X that the AI world is discussing. X itself cannot be read without paying;
     // the AINews newsletter (now part of Latent Space) reads it daily and links every post.
@@ -423,13 +535,17 @@ const TOPIC = {
   ruanyifeng: 'ai', jiqizhixin: 'ai',
   semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai', interconnects: 'ai', chinatalk: 'ai',
   damodaran: 'ai', 'construction-physics': 'ai',
+  // 个人博客: three stars first, then two.
+  eladgil: 'blog', paulgraham: 'blog', amodei: 'blog', drfeifei: 'blog', karpathy: 'blog', mollick: 'blog',
+  evans: 'blog', marks: 'blog', danwang: 'blog', brooks: 'blog', normaltech: 'blog', raschka: 'blog',
+  deanball: 'blog', jasonwei: 'blog', dalio: 'blog', kk: 'blog', wangchuan: 'blog',
   zhangxiaojun: 'podcast', latetalk: 'podcast', sv101: 'podcast', '42zhangjing': 'podcast',
   luanfanshu: 'podcast', zhixing: 'podcast', shangye: 'podcast',
   gushifm: 'podcast', suijibodong: 'podcast', huzuohuyou: 'podcast', ritan: 'podcast',
   v2ex: 'share', skills: 'share',
   // On trial.
   ftchinese: 'other', nsd: 'other',
-  eladgil: 'other', xposts: 'other', 'tldr-founders': 'other', techmeme: 'other',
+  xposts: 'other', 'tldr-founders': 'other', techmeme: 'other',
 };
 const position = (id) => { const i = Object.keys(TOPIC).indexOf(id); return i < 0 ? Infinity : i; };
 sources.sort((a, b) => position(a.id) - position(b.id));

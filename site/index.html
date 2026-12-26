@@ -123,6 +123,7 @@
   .source-head a { flex: none; font-size: 13px; color: var(--accent); text-decoration: none; }
   .source .more { display: block; padding: 12px 0 2px; font-size: 14px; color: var(--accent); }
   .source .list { padding-bottom: 0; }
+  .source .why { margin: 0; padding: 12px 0; font-size: 14px; line-height: 1.7; color: var(--ink-2); border-bottom: 1px solid var(--line); }
   .source .empty { color: var(--ink-3); font-size: 14px; padding: 16px 0; margin: 0; }
   .compact .item a { padding: 12px 0; }
   .compact .rank { font-size: 18px; }
@@ -312,6 +313,13 @@
     return el('span', { class: 'tag paid', title }, it.free >= 70 ? `免费可读 ${it.free}%` : `付费 · 免费可读 ${it.free}%`);
   }
 
+  // An item's age; past two months the month it is from says more than a count of days.
+  function when({ time, monthOnly }) {
+    if (!monthOnly && ageMs(time) < 60 * 86400000) return liveAgo(time);
+    const d = new Date(time);
+    return el('span', {}, `${d.getFullYear()} 年 ${d.getMonth() + 1} 月`);
+  }
+
   function row(it, index, read, compact, brief) {
     return el('li', { class: 'item' + (read.has(it.url) ? ' read' : '') },
       el('a', { href: hrefFor(it), target: '_blank', rel: 'noopener noreferrer', onclick: (e) => openItem(e, it) },
@@ -324,7 +332,7 @@
             it.isNew && el('span', { class: 'tag' }, '新'),
             paidTag(it),
             (it.meta || []).map((m) => el('span', {}, m)),
-            it.time && liveAgo(it.time))),
+            it.time && when(it))),
         !compact && image(it.image, 'thumb')),
       it.digest && digestBlock(it.digest));
   }
@@ -338,22 +346,25 @@
   }
 
   function section(src, read, compact) {
-    const items = compact ? src.items.slice(0, PREVIEW) : src.items;
+    // Personal blogs are many and slow-moving, so the overview shows fewer posts of each.
+    const preview = src.topic === 'blog' ? 2 : PREVIEW;
+    const items = compact ? src.items.slice(0, preview) : src.items;
     return el('section', { class: 'source' + (compact ? ' compact' : '') },
       el('div', { class: 'source-head' },
         el('h2', {}, src.name, el('small', {}, src.sub), el('span', { class: 'stars', title: TIER_HINT[src.tier] }, STARS[src.tier]),
           sourceAge(src)),
         !compact && el('a', { href: src.home, target: '_blank', rel: 'noopener noreferrer' }, '去原站 ↗')),
+      !compact && src.why && el('p', { class: 'why' }, src.why),
       items.length
         ? el('ol', { class: 'list' }, items.map((it, i) => row(it, i, read, compact, src.brief)))
         : el('p', { class: 'empty' }, '这个来源暂时没取到。'),
-      compact && src.items.length > PREVIEW &&
+      compact && src.items.length > preview &&
         el('button', { class: 'more', onclick: () => { location.hash = src.id; } }, `全部 ${src.items.length} 条 →`));
   }
 
   // Top navigation by topic. The address is '' for everything, 't-<topic>' for one
   // topic, or a source id for that source's full list.
-  const TOPICS = [['life', '生活'], ['biz', '商业财经'], ['ai', 'AI 科技'], ['podcast', '音频'], ['share', '分享'], ['other', '其他']];
+  const TOPICS = [['life', '生活'], ['biz', '商业财经'], ['ai', 'AI 科技'], ['blog', '个人博客'], ['podcast', '音频'], ['share', '分享'], ['other', '其他']];
 
   function readHash() {
     try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; }
