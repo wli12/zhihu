@@ -123,7 +123,11 @@
   .source-head a { flex: none; font-size: 13px; color: var(--accent); text-decoration: none; }
   .source .more { display: block; padding: 12px 0 2px; font-size: 14px; color: var(--accent); }
   .source .list { padding-bottom: 0; }
-  .source .why { margin: 0; padding: 12px 0; font-size: 14px; line-height: 1.7; color: var(--ink-2); border-bottom: 1px solid var(--line); }
+  .source .about { margin: 0; padding: 14px 0 16px; font-size: 14px; line-height: 1.75; color: var(--ink-2); border-bottom: 1px solid var(--line); }
+  .about dt { font-size: 12px; font-weight: 600; letter-spacing: 1px; color: var(--accent); margin-top: 12px; }
+  .about dt:first-child { margin-top: 0; }
+  .about dd { margin: 2px 0 0; overflow-wrap: anywhere; }
+  .about ul { margin: 0; padding-left: 1.2em; }
   .source .empty { color: var(--ink-3); font-size: 14px; padding: 16px 0; margin: 0; }
   .compact .item a { padding: 12px 0; }
   .compact .rank { font-size: 18px; }
@@ -345,6 +349,14 @@
     return liveAgo(src.updatedAt, '此来源 {}更新', { class: 'aged', title: '这个来源最近几次没抓到，显示的是上次抓到的内容' });
   }
 
+  // Who a blogger is, their career, and why they are worth following.
+  function aboutBlock({ who, career, why }) {
+    return el('dl', { class: 'about' },
+      el('dt', {}, '是谁'), el('dd', {}, who),
+      el('dt', {}, '履历'), el('dd', {}, el('ul', {}, career.map((line) => el('li', {}, line)))),
+      el('dt', {}, '为什么关注'), el('dd', {}, why));
+  }
+
   function section(src, read, compact) {
     // Personal blogs are many and slow-moving, so the overview shows fewer posts of each.
     const preview = src.topic === 'blog' ? 2 : PREVIEW;
@@ -354,7 +366,7 @@
         el('h2', {}, src.name, el('small', {}, src.sub), el('span', { class: 'stars', title: TIER_HINT[src.tier] }, STARS[src.tier]),
           sourceAge(src)),
         !compact && el('a', { href: src.home, target: '_blank', rel: 'noopener noreferrer' }, '去原站 ↗')),
-      !compact && src.why && el('p', { class: 'why' }, src.why),
+      !compact && src.about && aboutBlock(src.about),
       items.length
         ? el('ol', { class: 'list' }, items.map((it, i) => row(it, i, read, compact, src.brief)))
         : el('p', { class: 'empty' }, '这个来源暂时没取到。'),
