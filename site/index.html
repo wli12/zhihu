@@ -116,6 +116,10 @@
   .tier[aria-pressed="true"] { color: var(--ink); border-color: var(--ink-2); background: var(--surface); }
   .tier[aria-pressed="true"] .stars, .source-head .stars { color: var(--accent); }
   .source-head .stars { font-size: 12px; letter-spacing: 1px; margin-left: 8px; font-family: var(--sans); font-weight: 400; }
+  .source-head .origin { display: inline-block; font-family: var(--sans); font-size: 11px; font-weight: 400; line-height: 1.5; padding: 0 5px; margin-left: 8px; border: 1px solid var(--line); border-radius: 4px; color: var(--ink-3); white-space: nowrap; vertical-align: 2px; }
+  .source-head .origin.first { color: var(--accent); border-color: currentColor; }
+  .origin-note { margin: 0; padding: 12px 0; font-size: 14px; line-height: 1.75; color: var(--ink-2); border-bottom: 1px solid var(--line); }
+  .origin-note b { margin-right: 8px; color: var(--ink); }
   .source { padding-top: 26px; }
   .source-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-bottom: 6px; border-bottom: 2px solid var(--ink); }
   .source-head h2 { font-family: var(--serif); font-size: 20px; margin: 0; }
@@ -349,6 +353,8 @@
     return liveAgo(src.updatedAt, '此来源 {}更新', { class: 'aged', title: '这个来源最近几次没抓到，显示的是上次抓到的内容' });
   }
 
+  const originLabel = ({ firsthand, kind }) => `${firsthand ? '一手' : '二手'} · ${kind}`;
+
   // Who a blogger is, their career, and why they are worth following.
   function aboutBlock({ who, career, why }) {
     return el('dl', { class: 'about' },
@@ -364,8 +370,10 @@
     return el('section', { class: 'source' + (compact ? ' compact' : '') },
       el('div', { class: 'source-head' },
         el('h2', {}, src.name, el('small', {}, src.sub), el('span', { class: 'stars', title: TIER_HINT[src.tier] }, STARS[src.tier]),
+          src.origin && el('span', { class: 'origin' + (src.origin.firsthand ? ' first' : ''), title: src.origin.note }, originLabel(src.origin)),
           sourceAge(src)),
         !compact && el('a', { href: src.home, target: '_blank', rel: 'noopener noreferrer' }, '去原站 ↗')),
+      !compact && src.origin && el('p', { class: 'origin-note' }, el('b', {}, originLabel(src.origin)), src.origin.note),
       !compact && src.about && aboutBlock(src.about),
       items.length
         ? el('ol', { class: 'list' }, items.map((it, i) => row(it, i, read, compact, src.brief)))
@@ -438,6 +446,7 @@
         // Which build is running and how the page was opened: link handling depends on
         // both, so this line is what to quote when a link misbehaves.
         el('div', { class: 'foot' },
+          el('p', {}, '一手：信息从这里诞生，包括亲历、采访、实测。二手：事实来自别处，包括分析、转述、汇总。按每个来源最近多数内容归类。'),
           el('p', {}, `版本 ${BUILD} · ${STANDALONE ? '主屏幕应用' : '浏览器'} · ${IS_PHONE ? '手机' : '平板或电脑'}`))));
     app.querySelector('.tab[aria-current="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
     const pills = app.querySelector('.pills');

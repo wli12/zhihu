@@ -310,7 +310,7 @@ const SOURCES = [
         .map((i) => ({ title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date) }));
     },
   },
-  // ---- 个人博客: people writing first-hand about what they do. Who each one is: authors.json. ----
+  // ---- 个人博客: people writing under their own name. Who each one is: authors.json. ----
   englishFeed('eladgil', 'Elad Gil', '硅谷投资人', 'https://blog.eladgil.com/', 'https://blog.eladgil.com/feed', {
     substack: 'blog.eladgil.com', take: 5,
   }),
@@ -546,6 +546,16 @@ for (const src of sources) src.topic = TOPIC[src.id] ?? 'life';
 // The bloggers' introductions (who they are, career, why follow them), written by hand.
 const authors = await readJsonFile(resolve(HERE, 'authors.json'));
 for (const src of sources) if (authors[src.id]) src.about = authors[src.id];
+// Where a source's information comes from, judged by most of its recent items, and why.
+// First-hand: 亲历 (own experience), 采访 (own reporting), 实测 (own tests or data).
+// Second-hand: 分析 (own judgement on public facts), 转述 (retelling), 汇总 (a list of links).
+const FIRSTHAND = { 亲历: true, 采访: true, 实测: true, 分析: false, 转述: false, 汇总: false };
+const origins = await readJsonFile(resolve(HERE, 'origins.json'));
+for (const src of sources) {
+  const origin = origins[src.id];
+  if (origin && origin.kind in FIRSTHAND) src.origin = { ...origin, firsthand: FIRSTHAND[origin.kind] };
+  else console.warn(`WARN: ${src.id} is not marked first-hand or second-hand in origins.json`);
+}
 
 // ---- Chinese titles for the English feeds ----
 // Translated by hand: translations/titles.json maps an English title to its Chinese
