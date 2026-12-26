@@ -12,21 +12,7 @@ const PREVIOUS_URL = 'http://news.hackerfun.org/data/hot.json';
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36';
 
-// Newsletters on substack.com itself share one host, which refuses a burst of requests.
-// They are read one at a time, a couple of seconds apart; everything else runs in parallel.
-let substackTurn = Promise.resolve();
 async function get(url, init = {}) {
-  if (/\.substack\.com$/.test(new URL(url).hostname)) {
-    const turn = substackTurn;
-    let done;
-    substackTurn = new Promise((resolve) => { done = resolve; });
-    await turn;
-    try { return await request(url, init); } finally { setTimeout(done, 2000); }
-  }
-  return request(url, init);
-}
-
-async function request(url, init) {
   const res = await fetch(url, {
     ...init,
     headers: { 'User-Agent': UA, ...init.headers },
@@ -521,6 +507,9 @@ async function previous() {
 }
 
 const before = await previous();
+// The copy in the repository. It only fills in for a source the live site has nothing for yet:
+// *.substack.com refuses GitHub's servers most of the time, so a new one could stay empty for hours.
+const stored = await readJsonFile(OUT, null);
 const now = new Date().toISOString();
 const sources = await Promise.all(SOURCES.map(async ({ fetch: run, ...info }) => {
   try {
@@ -531,7 +520,7 @@ const sources = await Promise.all(SOURCES.map(async ({ fetch: run, ...info }) =>
     console.log(`${info.id}: ${items.length} items`);
     return { ...info, updatedAt: now, items };
   } catch (err) {
-    const old = before?.sources?.find((s) => s.id === info.id);
+    const old = [before, stored].map((d) => d?.sources?.find((s) => s.id === info.id)).find((s) => s?.items?.length);
     console.log(`${info.id}: FAILED (${err.message})${old ? ', keeping the previous items' : ''}`);
     return { ...info, updatedAt: old?.updatedAt ?? null, items: old?.items ?? [] };
   }

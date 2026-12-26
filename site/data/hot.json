@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:24:45.453Z",
+ "updatedAt": "2026-12-26T18:26:04.550Z",
  "sources": [
   {
    "id": "zhihu",
@@ -7,7 +7,7 @@
    "name": "知乎",
    "sub": "热榜",
    "home": "https://www.zhihu.com/hot",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:25:06.814Z",
    "items": [
     {
      "title": "麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？",
@@ -348,7 +348,7 @@
    "name": "知乎日报",
    "sub": "今日",
    "home": "https://daily.zhihu.com/",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "把红楼梦前 80 回喂给DeepSeek，它会写出如何的后续？",
@@ -387,7 +387,7 @@
    "name": "果壳",
    "sub": "科学人",
    "home": "https://www.guokr.com/scientific/",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "人类有可能造出黄金，但人类造出黄金不太可能",
@@ -488,7 +488,7 @@
    "name": "环球科学",
    "sub": "《科学美国人》中文版",
    "home": "https://www.huanqiukexue.com/",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "中国商科生说服美国FDA放行“漂白剂抗癌”试验，打算在北京招募癌症患者，曾给自己打了50多针“漂白剂”",
@@ -569,7 +569,7 @@
    "name": "晚点",
    "sub": "LatePost",
    "home": "https://www.latepost.com/",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "押注、造血、全球化，一家中国创新药企走过十五年",
@@ -660,7 +660,7 @@
    "name": "阮一峰",
    "sub": "科技爱好者周刊",
    "home": "https://www.ruanyifeng.com/blog/weekly/",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "科技爱好者周刊（第 425 期）：数学末日",
@@ -692,7 +692,7 @@
    "name": "机器之心",
    "sub": "文章库",
    "home": "https://www.jiqizhixin.com/articles",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
@@ -875,7 +875,7 @@
    "home": "https://newsletter.semianalysis.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "Congress Is Sleepwalking Into War With China",
@@ -1340,7 +1340,7 @@
    "home": "https://www.dwarkesh.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
@@ -1655,7 +1655,7 @@
    "home": "https://jack-clark.net/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "Import AI 484：半自主 AI 科研；Google 的细胞大模型；一封写给 AI 的情书",
@@ -1939,7 +1939,7 @@
    "home": "https://www.interconnects.ai/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
@@ -2299,7 +2299,7 @@
    "home": "https://www.chinatalk.media/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "Tibet",
@@ -2550,7 +2550,7 @@
    "home": "https://aswathdamodaran.blogspot.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "AI 时代的教学：我的 2027 年春季课程",
@@ -2848,7 +2848,7 @@
    "home": "https://www.construction-physics.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
@@ -3191,7 +3191,7 @@
    "tier": 1,
    "why": "硅谷知名的独立投资人，早期投过一批明星公司，看得到各家 AI 公司的内部节奏。一年只写几篇，但常成为圈内讨论的起点，《2027 年 AI 的十倍加速》就是他写的。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "2027 年 AI 的十倍加速",
@@ -3249,7 +3249,7 @@
    "tier": 1,
    "why": "2005 年创办创业孵化器 Y Combinator，看过几千家公司从零开始。文章讲怎么创业、怎么思考、怎么写作，几乎没有行话，写的是规律而不是新闻，放几年再读也不过时。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "让创业公司变得强大",
@@ -3302,7 +3302,7 @@
    "tier": 1,
    "why": "头部 AI 公司掌门人亲自写的长文，谈 AI 的风险、监管和对社会的影响，最长的一篇有两万多词。他的判断会直接影响行业和政策。读的时候要记得他有公司立场。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "我们必须给前沿 AI 控速（二）",
@@ -3371,7 +3371,7 @@
    "tier": 1,
    "why": "ImageNet 的缔造者，创办了做空间智能的 World Labs（今年并入 AMD）。文章不多，每篇都讲清一个大问题：世界模型是什么、AI 为什么要保持开放科学。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "你能给太阳申请专利吗？为什么 AI 必须保持开放科学",
@@ -3420,7 +3420,7 @@
    "home": "https://karpathy.bearblog.dev/blog/",
    "english": true,
    "why": "OpenAI 创始成员、前特斯拉 AI 负责人。最会把大模型讲明白的人之一，“软件 3.0”这类说法就出自他。年度大模型复盘尤其值得看。",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "HackerTube：我给自己做了个 YouTube",
@@ -3477,7 +3477,7 @@
    "tier": 1,
    "why": "专门研究 AI 怎么改变工作和教育。每次新模型出来他都亲手试，再写给普通人看，也常和企业高管聊落地情况。一个月一两篇，全部免费，是这一栏里最实用的。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "我睡觉时造出来的机器",
@@ -3535,7 +3535,7 @@
    "tier": 1,
    "why": "前 a16z 合伙人，现在独立写作。擅长用历史上的技术周期对照今天的 AI，专问“谁能赚到钱”，不知道的就直说不知道。一年四五篇，篇篇有分量。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "AI、工具与转型",
@@ -3593,7 +3593,7 @@
    "tier": 1,
    "why": "投资备忘录写了三十多年，巴菲特说过收到会第一个打开。讲市场周期、风险和泡沫，最近五篇里有三篇在谈 AI 和泡沫。想懂财经，这是最好的一手材料之一。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "一个外行对 AI 的思考",
@@ -3641,7 +3641,7 @@
    "tier": 1,
    "why": "在中国做过多年科技产业分析，著有《Breakneck》。以年度长信出名，一封一万多词，把硅谷和中国放在一起比较，有大量亲历细节。一年通常只有一封，多在年初发。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "2025 年度长信",
@@ -3699,7 +3699,7 @@
    "tier": 1,
    "why": "做了几十年机器人，前 MIT 人工智能实验室主任。2018 年公开写下对自动驾驶、机器人、AI 的预测，每年元旦给自己对答案。给热潮降温，他最有资格。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "行着行着就不行，不行着不行着就行了",
@@ -3757,7 +3757,7 @@
    "tier": 1,
    "why": "Arvind Narayanan 和 Sayash Kapoor 合写。核心观点是 AI 会像电一样慢慢渗透，而不是一夜颠覆，并用研究和数据来论证。正好和“十倍加速”派对着看。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "管理咨询不只是给智力套一层壳",
@@ -3815,7 +3815,7 @@
    "tier": 1,
    "why": "《从零构建大模型》的作者。新模型一出，他就画图拆解内部结构，中美开源模型都讲。这一栏里技术门槛最高，想弄懂原理再看；少数文章要付费。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "AI 时代还值得学编程吗？",
@@ -3875,7 +3875,7 @@
    "tier": 2,
    "why": "在白宫参与过美国 AI 政策的制定，现在在 OpenAI 工作。讲监管背后的真实考虑，外人很少能写出来。给两星是因为话题偏美国政策，而且有雇主立场。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "保险能解决 AI 风险吗？",
@@ -3933,7 +3933,7 @@
    "tier": 2,
    "why": "“思维链”论文的第一作者，先后在谷歌和 OpenAI 做研究。写一线研究员眼里的行业变化和职业体会，坦率好读。给两星是因为每篇只有几百到一千来词，点到为止。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "“你会什么”在贬值，“你认识谁”在升值",
@@ -3991,7 +3991,7 @@
    "tier": 2,
    "why": "从债务周期和大国兴衰看宏观经济，数据扎实，全部免费。给两星是因为他反复用同一套“大周期”框架，读过几篇后新意会变少，也常顺带推自己的书。",
    "english": true,
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "我怎么看美国中期选举结果",
@@ -4049,8 +4049,54 @@
    "tier": 2,
    "why": "《失控》的作者，每周一篇短文，角度新鲜，也常写亲身走访中国的见闻。给两星是因为篇幅短，更像灵感随笔，不是深入分析。",
    "english": true,
-   "updatedAt": null,
-   "items": [],
+   "updatedAt": "2026-12-26T18:19:44.000Z",
+   "items": [
+    {
+     "title": "赞美低效",
+     "url": "https://kk.org/thetechnium/in-praise-of-inefficiency/",
+     "excerpt": "Engineers worship efficiency. It is the north star in their designs. Efficiency is also something ordinary people strive to attain in their own lives. We all want to waste less of our energy and make better use of our time. … Continue readi",
+     "time": "2026-12-22T00:16:15.000Z",
+     "meta": [],
+     "original": "In Praise of Inefficiency",
+     "excerptEn": true
+    },
+    {
+     "title": "token 正在变成大宗商品",
+     "url": "https://kk.org/thetechnium/tokens-as-commodities/",
+     "excerpt": "Starting about 20 years ago, I began predicting that AI would become a commodity like electricity, something you would get from a utility, buying as much intelligence as you needed. You would no more produce your own AI than you … Continue ",
+     "time": "2026-12-14T11:00:00.000Z",
+     "meta": [],
+     "original": "Tokens as Commodities",
+     "excerptEn": true
+    },
+    {
+     "title": "中国见闻",
+     "url": "https://kk.org/thetechnium/china-notes/",
+     "excerpt": "I’ve lost count of how many times I have visited China. I do talks in the city and travel around all parts of the country at least twice a year for several decades. This year I visited 3 times. Although … Continue reading →",
+     "time": "2026-12-07T11:00:00.000Z",
+     "meta": [],
+     "original": "China Notes",
+     "excerptEn": true
+    },
+    {
+     "title": "标准与差异",
+     "url": "https://kk.org/thetechnium/standards-vs-differences/",
+     "excerpt": "In every complex system — a rainforest, a meadow, an organism, a brain, a company, an economy — there must be a balance between uniformity and difference. DNA works as an inheritance mechanism because its chemistry is standardized on four …",
+     "time": "2026-11-30T11:00:00.000Z",
+     "meta": [],
+     "original": "Standards vs Differences",
+     "excerptEn": true
+    },
+    {
+     "title": "AI 垃圾内容的风格",
+     "url": "https://kk.org/thetechnium/slop-style/",
+     "excerpt": "Slop is anything inferior produced by AI. Today it is a derogatory insult, usually applied to content that is consumed in the same channel as human-made content. Slop is the AI-generated video seen on TikTok, Instagram, YouTube. Slop is the",
+     "time": "2026-11-23T19:00:00.000Z",
+     "meta": [],
+     "original": "Slop Style",
+     "excerptEn": true
+    }
+   ],
    "topic": "blog"
   },
   {
@@ -4060,7 +4106,7 @@
    "sub": "硅谷投资观察（中文）",
    "home": "https://chuan.us/",
    "why": "这一栏唯一的中文作者。用思科、英特尔、美光几十年的股价和利润讲泡沫与周期，有数据也有趣，适合对照今天的 AI 股。给两星是因为更新不稳定，文章也多是连载。",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "当隔壁老王投资存储股票赚了三十倍后，如何还能不焦虑 (七）- 四分之一世纪的轮回",
@@ -4106,7 +4152,7 @@
    "name": "张小珺",
    "sub": "商业访谈录",
    "home": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来",
@@ -4207,7 +4253,7 @@
    "name": "晚点聊",
    "sub": "LateTalk",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61933ace1b4320461e91fd55",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "193: 对话妙动杨硕：机器人工程师也可以很浪漫",
@@ -4308,7 +4354,7 @@
    "name": "硅谷101",
    "sub": "科技深度专题",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
@@ -4409,7 +4455,7 @@
    "name": "42章经",
    "sub": "AI 创业",
    "home": "https://www.xiaoyuzhoufm.com/podcast/648b0b641c48983391a63f98",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "那些年的 SaaS 创业者，今天怎么样了？ | 对谈订单来了创始人爱翔",
@@ -4510,7 +4556,7 @@
    "name": "乱翻书",
    "sub": "互联网圆桌",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61358d971c5d56efe5bcb5d2",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "292.对话即梦AI：短剧只是开始，所有的内容品类都值得重做一遍",
@@ -4611,7 +4657,7 @@
    "name": "知行小酒馆",
    "sub": "投资理财",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6013f9f58e2f7ee375cf4216",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "E264 年终大盘点：听着这期节目，给你的财务和生活做一次大扫除吧！",
@@ -4712,7 +4758,7 @@
    "name": "商业就是这样",
    "sub": "商业案例",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6022a180ef5fdaddc30bb101",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "Vol.287 2026失意大公司·国内篇",
@@ -4813,7 +4859,7 @@
    "name": "故事FM",
    "sub": "亲历者自述",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e280fad418a84a0461fb38b",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "E921.那时候，你有喜欢过我吗？",
@@ -4914,7 +4960,7 @@
    "name": "随机波动",
    "sub": "泛文化",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e7cc741418a84a046b0c2bd",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "【随机波动184】梁杰财之死",
@@ -5015,7 +5061,7 @@
    "name": "忽左忽右",
    "sub": "历史文化沙龙",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e4ee557418a84a0466737b7",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "526 南太平洋巡礼：亲临瓜岛与新几内亚，回首第二次世界大战",
@@ -5116,7 +5162,7 @@
    "name": "日谈公园",
    "sub": "聊天",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e280faa418a84a0461f9ad8",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "清朝人吃西餐，慈禧被狮子吓着了！刘所新书发布会实录",
@@ -5217,7 +5263,7 @@
    "name": "V2EX",
    "sub": "分享创造",
    "home": "https://www.v2ex.com/go/create",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "做了一个支持 Chrome / Firefox / 安卓原生端的 AI 漫画生肉翻译器 Mango（约 1 秒/页，支持 15 种语言）",
@@ -5319,7 +5365,7 @@
    "sub": "GitHub 星数",
    "brief": true,
    "home": "https://github.com/search?q=agent+skills&type=repositories&s=stars&o=desc",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "mattpocock/skills",
@@ -5490,7 +5536,7 @@
    "name": "FT中文网",
    "sub": "一周热门",
    "home": "https://www.ftchinese.com/",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "中国召集芯片制造商评估美国新出口管制威胁",
@@ -5707,7 +5753,7 @@
    "name": "X 热帖",
    "sub": "AI 圈（英文）",
    "home": "https://news.latent.space/",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "METR assessments of Anthropic's internal agent ensembles",
@@ -5898,7 +5944,7 @@
    "name": "TLDR Founders",
    "sub": "创业长文精选（英文）",
    "home": "https://tldr.tech/founders",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "AI psychosis: how do you build for ten years when AI eats your work in six-month steps?",
@@ -6109,7 +6155,7 @@
    "name": "Techmeme",
    "sub": "科技头条（英文）",
    "home": "https://www.techmeme.com/",
-   "updatedAt": "2026-12-26T18:24:45.453Z",
+   "updatedAt": "2026-12-26T18:26:04.550Z",
    "items": [
     {
      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated",
