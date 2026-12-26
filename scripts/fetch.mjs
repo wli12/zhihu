@@ -12,7 +12,21 @@ const PREVIOUS_URL = 'http://news.hackerfun.org/data/hot.json';
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36';
 
+// Newsletters on substack.com itself share one host, which refuses a burst of requests.
+// They are read one at a time, a couple of seconds apart; everything else runs in parallel.
+let substackTurn = Promise.resolve();
 async function get(url, init = {}) {
+  if (/\.substack\.com$/.test(new URL(url).hostname)) {
+    const turn = substackTurn;
+    let done;
+    substackTurn = new Promise((resolve) => { done = resolve; });
+    await turn;
+    try { return await request(url, init); } finally { setTimeout(done, 2000); }
+  }
+  return request(url, init);
+}
+
+async function request(url, init) {
   const res = await fetch(url, {
     ...init,
     headers: { 'User-Agent': UA, ...init.headers },
@@ -326,7 +340,7 @@ const SOURCES = [
       .map(([, path, title]) => ({ title: htmlToText(title), url: `https://www.darioamodei.com${path}` }));
   }, { why: '头部 AI 公司掌门人亲自写的长文，谈 AI 的风险、监管和对社会的影响，最长的一篇有两万多词。他的判断会直接影响行业和政策。读的时候要记得他有公司立场。' }),
   englishFeed('drfeifei', '李飞飞', '斯坦福教授、AI 科学家', 'https://drfeifei.substack.com/', 'https://drfeifei.substack.com/feed', {
-    skip: /^Coming soon$/i, substack: 'drfeifei.substack.com', take: 5,
+    skip: /^Coming soon$/i, take: 5,
     why: 'ImageNet 的缔造者，创办了做空间智能的 World Labs（今年并入 AMD）。文章不多，每篇都讲清一个大问题：世界模型是什么、AI 为什么要保持开放科学。',
   }),
   {
@@ -379,7 +393,7 @@ const SOURCES = [
     why: '“思维链”论文的第一作者，先后在谷歌和 OpenAI 做研究。写一线研究员眼里的行业变化和职业体会，坦率好读。给两星是因为每篇只有几百到一千来词，点到为止。',
   }),
   englishFeed('dalio', 'Ray Dalio', '桥水基金创始人', 'https://raydalio.substack.com/', 'https://raydalio.substack.com/feed', {
-    tier: 2, substack: 'raydalio.substack.com', take: 5,
+    tier: 2, take: 5,
     why: '从债务周期和大国兴衰看宏观经济，数据扎实，全部免费。给两星是因为他反复用同一套“大周期”框架，读过几篇后新意会变少，也常顺带推自己的书。',
   }),
   englishFeed('kk', 'Kevin Kelly', '《连线》创始执行主编', 'https://kk.org/thetechnium/', 'https://kk.org/thetechnium/feed/', {
