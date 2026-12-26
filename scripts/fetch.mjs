@@ -291,16 +291,82 @@ const SOURCES = [
         .map((i) => ({ title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date) }));
     },
   },
+  // ---- First-hand writing by the people in the news, and guides that link straight to it ----
+  englishFeed('eladgil', 'Elad Gil', '硅谷投资人', 'https://blog.eladgil.com/', 'https://blog.eladgil.com/feed', { substack: 'blog.eladgil.com' }),
+  {
+    // The posts on X that the AI world is discussing. X itself cannot be read without paying;
+    // the AINews newsletter (now part of Latent Space) reads it daily and links every post.
+    id: 'xposts', tier: 2, name: 'X 热帖', sub: 'AI 圈（英文）', home: 'https://news.latent.space/',
+    async fetch() {
+      const xml = await getText('https://www.latent.space/feed');
+      const issues = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1])
+        .filter((b) => /<title>[^<]*(?:<!\[CDATA\[)?\s*\[AINews\]/.test(b) && b.includes('AI Twitter Recap')).slice(0, 2);
+      const seen = new Set();
+      return issues.flatMap((body) => {
+        const time = iso(body.match(/<pubDate>(.*?)<\/pubDate>/)?.[1]);
+        const from = body.indexOf('AI Twitter Recap'), to = body.indexOf('AI Reddit Recap', from);
+        // Each bullet is "<b>headline</b>: details (links to the posts)". Nested bullets
+        // ("Architecture", "Pricing") make no sense apart from their parent, so only the
+        // outermost ones are taken.
+        let depth = 0;
+        const bullets = [];
+        for (const part of body.slice(from, to < 0 ? undefined : to).split(/(?=<\/?ul[\s>]|<li[\s>])/)) {
+          if (/^<ul/.test(part)) depth++;
+          else if (/^<\/ul/.test(part)) depth--;
+          else if (/^<li/.test(part) && depth === 1) bullets.push(part.replace(/^<li[^>]*>/, ''));
+        }
+        return bullets.flatMap((li) => {
+          const [, head, rest] = li.match(/^\s*(?:<p[^>]*>)?\s*<b>([\s\S]*?)<\/b>([\s\S]*?)(?:<\/p>|<\/li>|$)/) ?? [];
+          const post = rest?.match(/https:\/\/(?:x|twitter)\.com\/(\w+)\/status\/\d+/);
+          if (!post || seen.has(post[0])) return [];
+          seen.add(post[0]);
+          return [{
+            title: htmlToText(head).replace(/[:：]\s*$/, ''), url: post[0], time, meta: [`@${post[1]}`],
+            excerpt: htmlToText(rest).replace(/^[\s:：]+/, '').slice(0, 240),
+          }];
+        }).slice(0, 10);
+      });
+    },
+  },
+  {
+    // TLDR's edition for founders. Each issue's page links straight to the essays it picked,
+    // on their authors' own blogs or on X; the lead stories come first.
+    id: 'tldr-founders', tier: 2, name: 'TLDR Founders', sub: '创业长文精选（英文）', home: 'https://tldr.tech/founders',
+    async fetch() {
+      const issues = feedItems(await getText('https://tldr.tech/api/rss/founders')).slice(0, 5);
+      const lists = await Promise.all(issues.map(async ({ link, date }) => {
+        const html = await getText(link);
+        return [...html.matchAll(/<article[^>]*>([\s\S]*?)<\/article>/g)].flatMap(([, a]) => {
+          const [, href, head] = a.match(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/) ?? [];
+          const text = htmlToText(head ?? '');
+          if (!href || !text || /\(Sponsor\)/i.test(text)) return [];
+          const url = new URL(href.replace(/&(?:amp;)+/g, '&'));
+          for (const k of [...url.searchParams.keys()]) if (k.startsWith('utm_')) url.searchParams.delete(k);
+          const minutes = text.match(/\((\d+) minute read\)/)?.[1];
+          return [{
+            title: text.replace(/\s*\((?:\d+ minute read|[\w ]{3,20})\)\s*$/, ''), url: url.href, time: iso(date),
+            meta: [url.hostname.replace(/^www\./, ''), ...(minutes ? [`${minutes} 分钟`] : [])],
+            excerpt: htmlToText(a.slice(a.indexOf('</a>') + 4)).slice(0, 240),
+          }];
+        }).slice(0, 4);
+      }));
+      return lists.flat();
+    },
+  },
   {
     // Techmeme's editors pick the tech stories being talked about, essays first posted on X
     // among them. Headlines stay in English: there are far too many a day to translate by hand.
     id: 'techmeme', tier: 2, name: 'Techmeme', sub: '科技头条（英文）', home: 'https://www.techmeme.com/',
     async fetch() {
-      return feedItems(await getText('https://www.techmeme.com/feed.xml')).slice(0, 15).map((i) => {
+      const xml = await getText('https://www.techmeme.com/feed.xml');
+      // The headline inside each description links to the story itself, not to Techmeme.
+      const story = new Map([...xml.matchAll(/<item>[\s\S]*?<link>([^<]+)<\/link>[\s\S]*?<B><A HREF="([^"]+)"[\s\S]*?<\/item>/g)]
+        .map(([, link, href]) => [link, href.replace(/&amp;/g, '&')]));
+      return feedItems(xml).slice(0, 15).map((i) => {
         // "Headline (Author/Outlet)"; the description repeats both and then gives the opening lines.
         const [, title, by] = i.title.match(/^([\s\S]*)\s\(([^()]*)\)$/) ?? [null, i.title, ''];
         return {
-          title, url: i.link, time: iso(i.date),
+          title, url: story.get(i.link) ?? i.link, time: iso(i.date),
           excerpt: (i.description.split(/\s—\s/)[1] ?? '').slice(0, 240),
           meta: by ? [by.replace('/', ' · ')] : [],
         };
@@ -362,7 +428,8 @@ const TOPIC = {
   gushifm: 'podcast', suijibodong: 'podcast', huzuohuyou: 'podcast', ritan: 'podcast',
   v2ex: 'share', skills: 'share',
   // On trial.
-  ftchinese: 'other', nsd: 'other', techmeme: 'other',
+  ftchinese: 'other', nsd: 'other',
+  eladgil: 'other', xposts: 'other', 'tldr-founders': 'other', techmeme: 'other',
 };
 const position = (id) => { const i = Object.keys(TOPIC).indexOf(id); return i < 0 ? Infinity : i; };
 sources.sort((a, b) => position(a.id) - position(b.id));
