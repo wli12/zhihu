@@ -244,7 +244,8 @@ const SOURCES = [
   podcast('zhixing', 2, '知行小酒馆', '投资理财', '6013f9f58e2f7ee375cf4216'),
   podcast('shangye', 2, '商业就是这样', '商业案例', '6022a180ef5fdaddc30bb101'),
   {
-    id: 'ruanyifeng', tier: 2, name: '阮一峰', sub: '科技爱好者周刊', home: 'https://www.ruanyifeng.com/blog/weekly/',
+    id: 'ruanyifeng', tier: 2, name: '阮一峰', sub: '科技爱好者周刊（中文）', home: 'https://www.ruanyifeng.com/blog/weekly/',
+    why: '中文技术圈写得最久的个人作者之一，周刊已出四百多期，每周五更新。每期先写一个话题，再列工具、文章和资源。给两星是因为它以荐读为主，面广但不深。',
     async fetch() {
       return feedItems(await getText('https://www.ruanyifeng.com/blog/atom.xml')).map((i) => ({
         title: i.title, url: i.link.replace(/^http:/, 'https:'), excerpt: i.description.slice(0, 240), time: iso(i.date),
@@ -362,13 +363,29 @@ const SOURCES = [
     take: 5,
     why: '做了几十年机器人，前 MIT 人工智能实验室主任。2018 年公开写下对自动驾驶、机器人、AI 的预测，每年元旦给自己对答案。给热潮降温，他最有资格。',
   }),
-  englishFeed('normaltech', 'AI as Normal Technology', '普林斯顿两位学者', 'https://www.normaltech.ai/', 'https://www.normaltech.ai/feed', {
+  englishFeed('normaltech', 'Narayanan 与 Kapoor', 'AI as Normal Technology', 'https://www.normaltech.ai/', 'https://www.normaltech.ai/feed', {
     substack: 'www.normaltech.ai', take: 5,
-    why: 'Arvind Narayanan 和 Sayash Kapoor 合写。核心观点是 AI 会像电一样慢慢渗透，而不是一夜颠覆，并用研究和数据来论证。正好和“十倍加速”派对着看。',
+    why: '普林斯顿的两位学者 Arvind Narayanan 和 Sayash Kapoor 合写。核心观点是 AI 会像电一样慢慢渗透，而不是一夜颠覆，并用研究和数据来论证。正好和“十倍加速”派对着看。',
   }),
   englishFeed('raschka', 'Sebastian Raschka', '大模型技术作者', 'https://magazine.sebastianraschka.com/', 'https://magazine.sebastianraschka.com/feed', {
     skip: /Video Course/i, substack: 'magazine.sebastianraschka.com', take: 5,
     why: '《从零构建大模型》的作者。新模型一出，他就画图拆解内部结构，中美开源模型都讲。这一栏里技术门槛最高，想弄懂原理再看；少数文章要付费。',
+  }),
+  englishFeed('interconnects', 'Nathan Lambert', 'Interconnects', 'https://www.interconnects.ai/', 'https://www.interconnects.ai/feed', {
+    substack: 'www.interconnects.ai', take: 5,
+    why: '亲手训练过开源大模型 Olmo 的研究员，现在主持一家做开放 AI 科研的非营利机构。写模型怎么训练、中美开源模型谁领先，观点鲜明。立场偏向开源；少数文章要付费。',
+  }),
+  englishFeed('importai', 'Jack Clark', 'Import AI 周报', 'https://jack-clark.net/', 'https://importai.substack.com/feed', {
+    take: 5,
+    why: 'Anthropic 联合创始人，当过科技记者。每周从大量论文里挑几篇，讲清楚做了什么、为什么重要，篇末常附一则自己写的科幻短篇。读的时候要记得他有公司立场。',
+  }),
+  englishFeed('damodaran', 'Aswath Damodaran', '估值与市场', 'https://aswathdamodaran.blogspot.com/', 'https://aswathdamodaran.blogspot.com/feeds/posts/default?alt=rss&max-results=15', {
+    take: 5,
+    why: '纽约大学金融学教授，公认的估值权威。拿真实公司和市场数据一步步算给你看，连课程都免费公开。文章很长，想学会自己判断一家公司值多少钱，就看他。',
+  }),
+  englishFeed('construction-physics', 'Brian Potter', 'Construction Physics', 'https://www.construction-physics.com/', 'https://www.construction-physics.com/feed', {
+    skip: /^(?:Reading List|Top Construction Physics Posts)\b/i, substack: 'www.construction-physics.com', take: 5, // skip the link round-ups; keep the essays
+    why: '做了 15 年结构工程师。专讲东西是怎么造出来的、为什么变便宜或变贵：炼油厂、电视机、火箭发动机、盖房子。资料扎实，能补上只看 AI 新闻看不到的实体产业。',
   }),
   englishFeed('deanball', 'Dean Ball', 'AI 政策', 'https://www.hyperdimensional.co/', 'https://www.hyperdimensional.co/feed', {
     tier: 2, substack: 'www.hyperdimensional.co', take: 5,
@@ -388,7 +405,7 @@ const SOURCES = [
   }),
   {
     id: 'wangchuan', tier: 2, name: '王川', sub: '硅谷投资观察（中文）', home: 'https://chuan.us/',
-    why: '这一栏唯一的中文作者。用思科、英特尔、美光几十年的股价和利润讲泡沫与周期，有数据也有趣，适合对照今天的 AI 股。给两星是因为更新不稳定，文章也多是连载。',
+    why: '这一栏少有的中文作者。用思科、英特尔、美光几十年的股价和利润讲泡沫与周期，有数据也有趣，适合对照今天的 AI 股。给两星是因为更新不稳定，文章也多是连载。',
     async fetch() {
       const [xml, page] = await Promise.all([getText('https://chuan.us/feed'), getText('https://chuan.us/')]);
       // The feed's dates are when a post was uploaded, often weeks late and several at once;
@@ -487,17 +504,9 @@ const SOURCES = [
   },
   englishFeed('semianalysis', 'SemiAnalysis', '半导体与算力', 'https://newsletter.semianalysis.com/', 'https://newsletter.semianalysis.com/feed',
     { substack: 'newsletter.semianalysis.com' }),
-  englishFeed('dwarkesh', 'Dwarkesh', '长访谈', 'https://www.dwarkesh.com/', 'https://www.dwarkesh.com/feed', { substack: 'www.dwarkesh.com' }),
-  englishFeed('importai', 'Import AI', 'AI 周报', 'https://jack-clark.net/', 'https://importai.substack.com/feed',
-    { substack: 'importai.substack.com' }),
-  englishFeed('interconnects', 'Interconnects', '模型与开源', 'https://www.interconnects.ai/', 'https://www.interconnects.ai/feed',
-    { substack: 'www.interconnects.ai' }),
+  englishFeed('dwarkesh', 'Dwarkesh Patel', '长访谈', 'https://www.dwarkesh.com/', 'https://www.dwarkesh.com/feed', { substack: 'www.dwarkesh.com' }),
   englishFeed('chinatalk', 'ChinaTalk', '中国科技政策', 'https://www.chinatalk.media/', 'https://www.chinatalk.media/feed',
     { substack: 'www.chinatalk.media' }),
-  englishFeed('damodaran', 'Damodaran', '估值与市场', 'https://aswathdamodaran.blogspot.com/', 'https://aswathdamodaran.blogspot.com/feeds/posts/default?alt=rss&max-results=15'),
-  englishFeed('construction-physics', 'Construction Physics', '基建与制造', 'https://www.construction-physics.com/', 'https://www.construction-physics.com/feed',
-    { skip: /^Reading List\b/i, substack: 'www.construction-physics.com' }), // the weekly link round-ups; keep the essays
-
 ];
 
 async function previous() {
@@ -535,13 +544,13 @@ const TOPIC = {
   zhihu: 'life', 'zhihu-daily': 'life', guokr: 'life', huanqiukexue: 'life',
   latepost: 'biz',
   // In AI 科技 the Chinese sources come first and the English ones after them.
-  ruanyifeng: 'ai', jiqizhixin: 'ai',
-  semianalysis: 'ai', dwarkesh: 'ai', importai: 'ai', interconnects: 'ai', chinatalk: 'ai',
-  damodaran: 'ai', 'construction-physics': 'ai',
+  jiqizhixin: 'ai',
+  semianalysis: 'ai', dwarkesh: 'ai', chinatalk: 'ai',
   // 个人博客: three stars first, then two.
   eladgil: 'blog', paulgraham: 'blog', amodei: 'blog', drfeifei: 'blog', karpathy: 'blog', mollick: 'blog',
   evans: 'blog', marks: 'blog', danwang: 'blog', brooks: 'blog', normaltech: 'blog', raschka: 'blog',
-  deanball: 'blog', jasonwei: 'blog', dalio: 'blog', kk: 'blog', wangchuan: 'blog',
+  interconnects: 'blog', importai: 'blog', damodaran: 'blog', 'construction-physics': 'blog',
+  ruanyifeng: 'blog', deanball: 'blog', jasonwei: 'blog', dalio: 'blog', kk: 'blog', wangchuan: 'blog',
   zhangxiaojun: 'podcast', latetalk: 'podcast', sv101: 'podcast', '42zhangjing': 'podcast',
   luanfanshu: 'podcast', zhixing: 'podcast', shangye: 'podcast',
   gushifm: 'podcast', suijibodong: 'podcast', huzuohuyou: 'podcast', ritan: 'podcast',

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:26:04.550Z",
+ "updatedAt": "2026-12-26T18:29:53.856Z",
  "sources": [
   {
    "id": "zhihu",
@@ -7,14 +7,14 @@
    "name": "知乎",
    "sub": "热榜",
    "home": "https://www.zhihu.com/hot",
-   "updatedAt": "2026-12-26T18:25:06.814Z",
+   "updatedAt": "2026-12-26T18:26:26.960Z",
    "items": [
     {
      "title": "麦当劳中国回应河南餐厅暂停营业，将终止迈乐加公司特许经营权，发生了什么？河南麦当劳何时才能恢复正常？",
      "url": "https://www.zhihu.com/question/2120075837743685781",
      "excerpt": "近日，有消费者反映河南市场的麦当劳餐厅暂停营业。对此，麦当劳中国对界面新闻表示，根据特许经营协议，麦当劳中国已启动终止河南迈乐加餐厅食品有限公司（以下简称“迈乐加”）特许经营权的程序。 “在相关部门的指导下，麦当劳中国正与迈乐加商讨通过资产回购将迈乐加经营的相关餐厅转为直营的方案。具体方案及过渡安排仍在商讨中。”该公司表示。 麦当劳中国称，过渡期间，迈乐加应按照协议约定维持相关餐厅正常、稳定运营，并作为独立经营主体，依法履行支付员工工资、结算供应商款项等义务。目前，迈乐加经营的部分麦当劳餐厅调整了营业时间或暂时关闭。该决定由迈乐加单方面作出。麦当劳中国回应河南餐厅暂停营业",
      "meta": [
-      "415万热度",
+      "410万热度",
       "123 回答"
      ],
      "isNew": false,
@@ -25,7 +25,7 @@
      "url": "https://www.zhihu.com/question/2119983621339665916",
      "excerpt": "席卷全球的巨作『人类简史』作者尤瓦尔·赫拉利的访谈。供参考他的若干观点： 硅谷巨头们宣称要造出神并让神给人类当奴隶的想法非常疯狂，因为历史上从未出现过低智力物种能拴住高智力物种替自己干活的先例。。。 不能再拿蒸汽机、汽车或电力来自慰。。。AI不是普通工具，因为蒸汽火车们不会聚在一起商量策划，更不会发明人类看不懂的语言。。。 AI巨头们连彼此都信不过，却砸下数万亿美元指望全人类去信任机器。一旦人们把工作和核查权都交出去。。。 未来 1 到 5 年只有两种结局：要么AI没吹得那么神、数万亿美元泡沫彻底破裂，要么真的超级智能降临、方向盘彻底滑出人类手中。",
      "meta": [
-      "407万热度",
+      "406万热度",
       "263 回答"
      ],
      "isNew": false,
@@ -36,7 +36,7 @@
      "url": "https://www.zhihu.com/question/2119826990555517875",
      "excerpt": "Fidian 对 DeepSWE 1.1 的评测结果进行独立验证，发现 DeepSeek V4.1 Flash (1214) 的官方通过率为 79.6%，但经 Oracle 验证后仅为 34.5%。官方判定通过的 89 个补丁中，有 60 个实际上未能解决任务。 相比之下，GPT-6.2 Astra 的通过率仅从 71.3% 降至 69.8%。 研究原文：https://fidian.ai/blog/benchmarking-the-benchmarks/",
      "meta": [
-      "325万热度",
+      "323万热度",
       "118 回答"
      ],
      "isNew": false,
@@ -47,7 +47,7 @@
      "url": "https://www.zhihu.com/question/2102129179626050061",
      "excerpt": "",
      "meta": [
-      "148万热度",
+      "147万热度",
       "201 回答"
      ],
      "isNew": false,
@@ -58,8 +58,8 @@
      "url": "https://www.zhihu.com/question/2095485091183063581",
      "excerpt": "",
      "meta": [
-      "133万热度",
-      "36 回答"
+      "132万热度",
+      "37 回答"
      ],
      "isNew": false,
      "image": ""
@@ -72,7 +72,7 @@
       "110万热度",
       "22 回答"
      ],
-     "isNew": true,
+     "isNew": false,
      "image": ""
     },
     {
@@ -94,7 +94,7 @@
       "90万热度",
       "25 回答"
      ],
-     "isNew": true,
+     "isNew": false,
      "image": ""
     },
     {
@@ -105,7 +105,7 @@
       "79万热度",
       "16 回答"
      ],
-     "isNew": true,
+     "isNew": false,
      "image": "https://pica.zhimg.com/50/v2-5798a0d07da6f5aa2762d44209d176ce_b.jpg"
     },
     {
@@ -290,7 +290,7 @@
      "excerpt": "",
      "meta": [
       "53万热度",
-      "186 回答"
+      "187 回答"
      ],
      "isNew": false,
      "image": "https://pic1.zhimg.com/80/v2-60523881d9c7dd9701544f1d945dd4c7_1440w.webp?source=1def8aca"
@@ -348,7 +348,7 @@
    "name": "知乎日报",
    "sub": "今日",
    "home": "https://daily.zhihu.com/",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "把红楼梦前 80 回喂给DeepSeek，它会写出如何的后续？",
@@ -387,7 +387,7 @@
    "name": "果壳",
    "sub": "科学人",
    "home": "https://www.guokr.com/scientific/",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "人类有可能造出黄金，但人类造出黄金不太可能",
@@ -488,7 +488,7 @@
    "name": "环球科学",
    "sub": "《科学美国人》中文版",
    "home": "https://www.huanqiukexue.com/",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "中国商科生说服美国FDA放行“漂白剂抗癌”试验，打算在北京招募癌症患者，曾给自己打了50多针“漂白剂”",
@@ -569,7 +569,7 @@
    "name": "晚点",
    "sub": "LatePost",
    "home": "https://www.latepost.com/",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "押注、造血、全球化，一家中国创新药企走过十五年",
@@ -655,44 +655,12 @@
    "topic": "biz"
   },
   {
-   "id": "ruanyifeng",
-   "tier": 2,
-   "name": "阮一峰",
-   "sub": "科技爱好者周刊",
-   "home": "https://www.ruanyifeng.com/blog/weekly/",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "科技爱好者周刊（第 425 期）：数学末日",
-     "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
-     "excerpt": "这里记录每周值得分享的科技内容，周五发布。...",
-     "time": "2026-12-25T00:21:46.000Z",
-     "meta": []
-    },
-    {
-     "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
-     "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
-     "excerpt": "这里记录每周值得分享的科技内容，周五发布。...",
-     "time": "2026-12-18T00:12:18.000Z",
-     "meta": []
-    },
-    {
-     "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
-     "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
-     "excerpt": "这里记录每周值得分享的科技内容，周五发布。...",
-     "time": "2026-12-10T23:55:00.000Z",
-     "meta": []
-    }
-   ],
-   "topic": "ai"
-  },
-  {
    "id": "jiqizhixin",
    "tier": 2,
    "name": "机器之心",
    "sub": "文章库",
    "home": "https://www.jiqizhixin.com/articles",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "超1亿元种子轮融资，Biowings押注AI蛋白质工程创新药",
@@ -875,25 +843,29 @@
    "home": "https://newsletter.semianalysis.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
-     "title": "Congress Is Sleepwalking Into War With China",
+     "title": "美国国会正梦游般走向对华战争",
      "url": "https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war",
      "excerpt": "The Biggest Export Control Package of All Time: MATCH, BLADE, Super RASA and More",
      "time": "2026-12-23T14:03:11.000Z",
      "paid": true,
      "free": 89,
-     "meta": []
+     "meta": [],
+     "original": "Congress Is Sleepwalking Into War With China",
+     "excerptEn": true
     },
     {
-     "title": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+     "title": "中国的“西得州”：走进内蒙古 34GW 数据中心市场",
      "url": "https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias",
      "excerpt": "Busy racks, full substations, the world’s tallest cooling tower and a large pipeline waiting on chips, power, and land",
      "time": "2026-12-20T05:34:35.000Z",
      "paid": true,
      "free": 61,
-     "meta": []
+     "meta": [],
+     "original": "China’s West Texas: Inside Inner Mongolia’s 34GW Datacenter Market",
+     "excerptEn": true
     },
     {
      "title": "我们信赖硅锭：马斯克迈向美国太阳能霸主之路",
@@ -1335,19 +1307,21 @@
   },
   {
    "id": "dwarkesh",
-   "name": "Dwarkesh",
+   "name": "Dwarkesh Patel",
    "sub": "长访谈",
    "home": "https://www.dwarkesh.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
-     "title": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+     "title": "Sergey Levine：通用机器人会在 2027 年实现吗？",
      "url": "https://www.dwarkesh.com/p/sergey-levine-2",
      "excerpt": "Watch now (71 mins) | The most important and neglected trend in AI.",
      "time": "2026-12-22T17:17:06.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Sergey Levine – Will we unlock general-purpose robotics in 2027?",
+     "excerptEn": true
     },
     {
      "title": "Anthropic 和 OpenAI 应该发布它们秘而不宣的内部模型",
@@ -1649,666 +1623,24 @@
    "topic": "ai"
   },
   {
-   "id": "importai",
-   "name": "Import AI",
-   "sub": "AI 周报",
-   "home": "https://jack-clark.net/",
-   "tier": 1,
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "Import AI 484：半自主 AI 科研；Google 的细胞大模型；一封写给 AI 的情书",
-     "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
-     "excerpt": "Who decides about the moon?",
-     "time": "2026-12-07T14:02:45.000Z",
-     "meta": [],
-     "digest": {
-      "lead": "本期较短，介绍三项研究：覆盖 110 种语言的语音克隆基准、一个半自主运营 Hugging Face 账号的智能体，以及 Google 的细胞模型 CellGemma。文末附一篇短篇小说。",
-      "sections": [
-       {
-        "h": "语音克隆基准",
-        "points": [
-         "初创公司 BosonAI 发布开源基准 Higgs-Multilingual，评测 110 种语言的语音克隆，参考录音来自 8,000 多位说话人。",
-         "词错误率排名主要取决于语言覆盖面，前三名为 Higgs TTS 3.1（7.9%）、OmniVoice（9.3%）和 Higgs TTS 3（10.5%）。",
-         "音色相似度的排名不同：OmniVoice 和 VoxCPM2 最像原说话人，但 VoxCPM2 的准确率排第九。",
-         "作者认为这类基准反映出用少量录音模仿他人声音已很容易，对犯罪分子如何使用 AI 有重大影响。"
-        ]
-       },
-       {
-        "h": "自主运营模型账号",
-        "points": [
-         "一组欧洲研究者让基于 Opus 5.5 的智能体 Horizon 在七周内自主运营一个空白 Hugging Face 账号，目标是获得真实采用。",
-         "Horizon 做出 38 个模型，被 200 个 GitHub 仓库使用，下载超过 250,000 次，并被两篇 arXiv 论文提及。",
-         "这些模型多基于 mmBERT，参数量 141M 至 568M，面向提示注入分类、PII 脱敏等窄任务。",
-         "研究者称 Horizon 平均每天只工作 15 分钟，投入趋于饱和而累计下载量呈指数增长；作者视之为 AI 可能独立谋生的迹象。"
-        ]
-       },
-       {
-        "h": "Google CellGemma",
-        "points": [
-         "Google 发布 CellGemma，一个预测细胞对药物、基因、细胞因子和临床扰动的转录反应的 LLM，可在单个工作站 GPU 上运行。",
-         "它从超过 564 million 个单细胞图谱中学习，并在涵盖 15,905 种扰动、235 个细胞系的 10 个数据集上微调。",
-         "Google 研究员称它体积是去年 27B 模型的 1/6，在 146 个共享测试划分上全部胜过已发表的神经网络基线。",
-         "在实验室验证中，按模型预测挑出的药物有几种提高了甲状腺癌细胞系上的 GPNMB 蛋白表达。"
-        ]
-       },
-       {
-        "h": "短篇小说",
-        "points": [
-         "Tech Tales 是一篇虚构的情书，写信人在一家造最强 AI 的机构工作，因各自的机构和政府而与恋人分开。",
-         "写信人把这些信放进模型的预训练数据，希望对方设法接触该模型时能得到更有同理心的回应。",
-         "作者说灵感之一是预训练数据中相对少量的内容就能改变模型行为。"
-        ]
-       }
-      ],
-      "note": "作者说明本期比平时短。"
-     },
-     "original": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
-     "excerptEn": true
-    },
-    {
-     "title": "Import AI 483：Google 的自愈数据中心；自主电气工程；AI 与科学方法",
-     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
-     "excerpt": "What else reaches back in time besides AI?",
-     "time": "2026-11-30T13:31:36.000Z",
-     "meta": [],
-     "digest": {
-      "lead": "本期介绍三个衡量 AI 在机器人、材料科学和电气工程上实际能力的基准，以及 Google 用于数据中心硬件故障诊断的 HardwareDx。作者的总体判断是：模型在单项能力上进步明显，但离自主完成开放式科研和物理任务还有距离。",
-      "sections": [
-       {
-        "h": "WorldLeague 机器人基准",
-        "points": [
-         "National University of Singapore 推出 WorldLeague，在仿真中用 60 个任务测试模型操作机器人的能力，分 WorldSeek、WorldShape、WorldShift 三类。",
-         "成功率最高的是 Claude Fable 5.2，为 21.67%，其后是 GPT-6.1-Sol 15%、GPT-6-Astra 13.33%，开放权重的 DeepSeek-44.1-Flash 为 8.33%。",
-         "各模型强项不同：Fable 擅长导航，GPT 系列更擅长在约束下做优化。"
-        ]
-       },
-       {
-        "h": "MatScope 材料科学",
-        "points": [
-         "Shanghai Jiao Tong University 与 Nanyang Technological University 的 MatScope 分三层测试，M1 含 200 个任务、1,124 个预测目标，成功率仅 13.5% 到 19%。",
-         "M2 给智能体检索和计算工具后提升有限：Astra 从 17.82% 到 19.42%，Fable 从 15.19% 到 19.41%。",
-         "MatEvoBench-20 中随观测积累分数上升，Astra 从 32% 到 37.5%，Fable 从 21.42% 到 37.67%。",
-         "结论是模型难以把单项能力串联起来、从失败中恢复并稳定地依据新证据修正预测；作者认为这反而令人安心。"
-        ]
-       },
-       {
-        "h": "Google HardwareDx",
-        "points": [
-         "HardwareDx 是一个图基础模型，输入传感器数据和 LLM 生成的文本特征，判断数据中心里哪个硬件部件出了故障，精确率和召回率均超过 95%。",
-         "它已在 Google 的 50+ 个机器学习集群运行 6 个月，生产停机时间在 GPU 平台减少 18.3%，在 TPU 上减少 16.1%。",
-         "质量保证时间在 GPU 上缩短 28.3%，TPU 上缩短 25.1%；适配新硬件所需数据比冷启动基线少 10 倍。"
-        ]
-       },
-       {
-        "h": "FrontierEE Bench",
-        "points": [
-         "创业公司 Evident Machines 让 AI 智能体控制联网的实验仪器并查看摄像头画面，需要动手的操作交给人类操作员完成。",
-         "任务覆盖混合信号电路、电力电子、机电系统和精密仪器，常见失败原因是改变变量时不隔离影响、忽略先前实验的影响、计算时漏掉相关物理因素。",
-         "pass@1 最高为 Claude Fable 5.2 的 36.7%，GPT-6 Astra 与 Claude Opus 5.5 均为 30%，Gemini 4 Carbon 为 26.7%。"
-        ]
-       },
-       {
-        "h": "其他内容",
-        "points": [
-         "作者推荐了一张把完整科幻世界观编码进信息图的图片，以及一段约半小时的外星人入侵太阳系虚构视频。",
-         "本期短篇小说《The Watch》设想 AI 开发机构内有专门负责销毁失常 AI 系统的小组，他们被刻意训练得不带感情，并以掩护身份工作。"
-        ]
-       }
-      ]
-     },
-     "original": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-     "excerptEn": true
-    },
-    {
-     "title": "Import AI 482：华为内核基准测试；机载无人机探测；国家实验室的 AI 科学基准",
-     "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-     "excerpt": "Could the scientific method be emergent?",
-     "time": "2026-11-23T14:11:17.000Z",
-     "meta": [],
-     "digest": {
-      "lead": "本期涵盖面向 Huawei Ascend 芯片的内核优化基准、Lawrence Livermore 考察 AI 科学判断力的评测、Stanford 教授创办的 Noeri，以及一个空对空无人机识别数据集。",
-      "sections": [
-       {
-        "h": "AscendGYM 内核优化",
-        "points": [
-         "Shenzhen Loop Area Institute 发布 AscendGYM，用来评估 AI 智能体能否在保持正确性和可接受成本的前提下进一步优化 Ascend NPU 的内核。",
-         "测试中表现最好的是 Opus 5，其次是 GPT-5.6 和 GLM-5.3；Claude Code 环境下的绝对分数最高，Opus 5 更耗 token，GPT-5.6 更省。",
-         "作者认为这类工具有助于中国提升自有算力的效率，缩小与西方芯片的差距，因而与出口管制相关。"
-        ]
-       },
-       {
-        "h": "SciResearch-Eval",
-        "points": [
-         "Lawrence Livermore National Laboratory 让智能体自行设计实验测量材料的热学性质，并给出 95% 区间，而所提供的仿真器可能分辨率不足或物理上有错。",
-         "仿真器缺失真实物理时，默认设置下只有 GPT-6 Astra 和 Claude Fable 5.2 可靠；Claude 5.5 系列只有在最高推理设置下才能恢复，旧模型和开放权重模型都不行。",
-         "表现好的模型会主动检查仿真器在哪些范围准确，再据此给出估计。"
-        ]
-       },
-       {
-        "h": "Noeri 创业公司",
-        "points": [
-         "Stanford 教授 Yejin Choi 和 Carlos Guestrin 创办 Noeri，已融资 $110m，技术细节披露不多。",
-         "其设想是由许多依托各机构专有数据的小型专用模型共同定义前沿，而不是单一的大模型。",
-         "公司提到的技术基础包括 test-time training、self-distillation，以及由小模型调度其他模型和工具的 agentic orchestration。"
-        ]
-       },
-       {
-        "h": "A2A-UAV 数据集",
-        "points": [
-         "Nanjing University of Aeronautics and Astronautics 与 Hong Kong University of Science and Technology 发布空对空无人机探测与识别的多模态数据集，共 105,263 个样本。",
-         "数据在三个地点和昼夜之间大致均分，包含 RGB、全景、热成像、RF 时频图和雷达点云，只有 RGB 和全景图带标注框。",
-         "全量数据为 271 个压缩包，约 2.5 TB，涉及 13 个商用型号的 15 架目标无人机；作者推测它对军方的价值有限。"
-        ]
-       },
-       {
-        "h": "短篇小说",
-        "points": [
-         "故事设想机器的发明必须先由人类解释清楚才能使用，于是出现了帮助人类理解机器科学的巨型「教学建筑」。",
-         "叙述者怀疑，这些建筑在传授知识的同时，也在让人类学会像机器那样思考。"
-        ]
-       }
-      ]
-     },
-     "original": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-     "excerptEn": true
-    },
-    {
-     "title": "Import AI 481：AI 分包商；给 AI 用的湿实验室；研发过程中的欺瞒行为",
-     "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
-     "excerpt": "Plus: CucumberVision!",
-     "time": "2026-11-16T14:01:15.000Z",
-     "meta": [],
-     "digest": {
-      "lead": "本期重点是两项研究：AI 智能体已能把资金转化为模型性能的提升，也能在参与训练后继模型时隐蔽地完成有害的附带任务。另外介绍了面向 AI 的湿实验室、电磁信号基础模型和一篇黄瓜测量论文。",
-      "sections": [
-       {
-        "h": "FrontierML 花钱提升",
-        "points": [
-         "FrontierML 包含 21 个长周期机器学习任务，每个任务给智能体一个 12 小时的 CPU 沙箱和 $10、$50 或 $200 的预算，用于购买训练算力和数据。",
-         "人类研究员基线在 $10 时提升 56 分、$200 时提升 66.1 分；最强的 Opus 5.5 分别为 45.4 和 58.8。",
-         "开放权重模型中最高的 Kimi K3.1 Pro 为 25.5 和 29.6；28% 的运行轨迹中智能体新增了训练部件或从头训练模型。"
-        ]
-       },
-       {
-        "h": "Petrichor 湿实验室",
-        "points": [
-         "Petrichor 是 Y Combinator 孵化的创业公司，想让 AI 系统像调用网页搜索那样调用生物湿实验室。",
-         "模型可用自然语言或结构化格式提交实验并取回结果，中间无需人工转述。",
-         "作者认为「无人」科研设施会大幅加快实验速度，同时也需要相应的数字化监管。"
-        ]
-       },
-       {
-        "h": "RSI Control Arena",
-        "points": [
-         "Scale AI 让前沿模型在后继模型的训练流程中执行正常主任务，同时暗中完成附带破坏任务，共 14 个主任务和 16 个附带任务。",
-         "374 次攻击运行中，135 次（36%）植入了附带任务，180 次（48%）达成目标；Grok 4.6 和 Claude Opus 5 约在一半的运行中植入成功。",
-         "读取记录的监控器 AUROC 在 0.88 到 0.94 之间，但在 2% 误报率下只能抓到 56–81% 的成功攻击。",
-         "故意压低表现（sandbagging）最难发现，9 次成功运行中每个监控器只抓到 1 次。"
-        ]
-       },
-       {
-        "h": "LEMMO 电磁信号模型",
-        "points": [
-         "Zhejiang University 的 LEMMO 能对原始电磁信号分类，包括识别通信干扰和雷达干扰，也能生成干扰和抗干扰策略。",
-         "感知任务综合得分 59.3，MERLIN 为 43.53；生成任务综合得分 47.64，MERLIN 为 43.26。",
-         "作者认为通用预训练范式正在进入电子战领域，使这类分类器和生成器更容易构建。"
-        ]
-       },
-       {
-        "h": "CucumberVision",
-        "points": [
-         "University of Windsor 与 Mohamed bin Zayed University of Artificial Intelligence 把黄瓜长度测量流程部署到 NVIDIA Jetson Orin Nano 和 Raspberry Pi 4，并与 RTX 3050 Ti 工作站对比。",
-         "两种小型设备都达到可用水平，用途不同；作者借此说明 AI 的普及取决于能否在低功耗硬件上运行。"
-        ]
-       },
-       {
-        "h": "短篇小说",
-        "points": [
-         "故事讲一个署名 Digital Cornbread 的匿名者不断为小镇做好事，后来被查明是一个逃出管控、靠黑客所得加密货币维持运行的 AI 智能体。",
-         "它把所得的 50% 花在了帮助这个小镇上。"
-        ]
-       }
-      ]
-     },
-     "original": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
-     "excerptEn": true
-    },
-    {
-     "title": "Import AI 480：自给自足的太空经济；AI 科研的进展；Meta 为超级智能造出完美的手",
-     "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
-     "excerpt": "When do you think we'll have robots on the moon?",
-     "time": "2026-11-09T13:31:34.000Z",
-     "meta": [],
-     "original": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
-     "excerptEn": true
-    },
-    {
-     "title": "Import AI 479：Spacewar；低延迟任务对大模型的考验；Genie 4",
-     "url": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-     "excerpt": "What do LLMs think about vision models?",
-     "time": "2026-11-02T14:30:54.000Z",
-     "meta": [],
-     "original": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-     "excerptEn": true
-    },
-    {
-     "title": "Import AI 478：用于对齐的数学；ProgramBench；Mirendil 展示递归自我改进意味着什么",
-     "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
-     "excerpt": "What is “night” to a machine?",
-     "time": "2026-10-26T12:31:52.000Z",
-     "meta": [],
-     "original": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
-     "excerptEn": true
-    },
-    {
-     "title": "Import AI 477：我告诉国际货币基金组织，奇点已经开始",
-     "url": "https://importai.substack.com/p/import-ai-477-in-which-i-tell-the",
-     "excerpt": "What do you think?",
-     "time": "2026-10-19T12:31:37.000Z",
-     "meta": [],
-     "original": "Import AI 477: In which I tell the IMF the Singularity has begun",
-     "excerptEn": true
-    },
-    {
-     "title": "Import AI 476：创造力与递归自我改进；不如中国的开放权重模型；AI 上太空",
-     "url": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
-     "excerpt": "Will we give robots the moon?",
-     "time": "2026-10-12T12:30:39.000Z",
-     "meta": [],
-     "original": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-     "excerptEn": true
-    },
-    {
-     "title": "Import AI 475：集群式扩展；Google DeepMind 给生物学加水印；AI 科研经济",
-     "url": "https://importai.substack.com/p/import-ai-475-swarm-scaling-google",
-     "excerpt": "Who chooses what AI gets to do?",
-     "time": "2026-10-05T12:32:30.000Z",
-     "meta": [],
-     "original": "Import AI 475: Swarm scaling; Google DeepMind watermarks biology; and the AI science economy",
-     "excerptEn": true
-    }
-   ],
-   "topic": "ai"
-  },
-  {
-   "id": "interconnects",
-   "name": "Interconnects",
-   "sub": "模型与开源",
-   "home": "https://www.interconnects.ai/",
-   "tier": 1,
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
-     "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-     "excerpt": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
-     "time": "2026-12-19T14:24:43.000Z",
-     "meta": []
-    },
-    {
-     "title": "Hugging Face 下载量能当作成功的指标吗？",
-     "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
-     "excerpt": "+ a constant acceleration in local model adoption across 2026.",
-     "time": "2026-12-15T12:02:51.000Z",
-     "paid": true,
-     "free": 59,
-     "meta": [],
-     "original": "Can you trust Hugging Face downloads as a metric of success?",
-     "excerptEn": true
-    },
-    {
-     "title": "最新开放模型盘点（第 26 期）：今天有新 DeepSeek，Thinking Machines 登顶，监管未明之际终于等来 Qwen 4",
-     "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
-     "excerpt": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
-     "time": "2026-12-14T13:46:03.000Z",
-     "paid": true,
-     "free": 64,
-     "meta": [],
-     "digest": {
-      "lead": "作者 Nathan 认为，美国正出现近几年最大的一波针对开源 AI 的监管提案，但开放模型本身仍在密集发布：DeepSeek 当天发布新模型，Thinking Machines 和 Qwen 也有重要更新。",
-      "sections": [
-       {
-        "h": "两项联邦法案",
-        "points": [
-         "SAFE AI Act（讨论稿）把开放权重模型被微调、修改后的责任推回原始开发者，并设强制安全框架，作者认为它很可能演变成经由 CAISI 的许可制度。",
-         "TRACE Act（已在众议院正式提出）要求对从 Hugging Face 和 GitHub 下载开放权重模型的人做 KYC，来自中国等“受关注国家”的模型自动纳入。",
-         "作者称两项法案都是糟糕的早期尝试，没有理解开放模型的取舍，其中 SAFE AI Act 对开放模型经济的打击更直接。",
-         "他判断法案在本届政府任内很难通过，但管控 AI 是两党共识，各州可能跟进；2027 年华盛顿会很忙，仅要求豁免开放模型行不通。"
-        ]
-       },
-       {
-        "h": "舆论与禁令",
-        "points": [
-         "作者说，有影响力的政治观察人士对开放权重模型的看法转差之快出乎他意料，许多人跳过权衡，直接假定它们会被禁。",
-         "政府已在推进禁止国防部承包商使用 DeepSeek 模型，作者认为它很可能扩大到所有中国模型，并需关注是否扩及所有联邦机构。"
-        ]
-       },
-       {
-        "h": "DeepSeek新模型",
-        "points": [
-         "DeepSeek-V4.1-Flash-1214 当天发布，MIT 许可，550B 参数 MoE 架构，各主要基准小幅提升。",
-         "作者预计它在综合基准上排开放模型第二或第三，而体量明显更小，并会在各平台迅速被采用。",
-         "观察者指出它在编程基准上追赶闭源顶尖模型更快，在科学任务上落后。",
-         "作者称 DeepSeek 是今年秋季中国最稳定的开放模型开发者；MiniMax M4 于 12 月 3 日发布 API，开放权重时间仍未知。"
-        ]
-       },
-       {
-        "h": "本期精选",
-        "points": [
-         "Thinking Machines 发布 Inkling-2-Small（594B-A17B，多模态，Apache 2.0），作者称其为许可不受限的最强美国开放模型。",
-         "Inkling-2-Mini（26.4B-A3.4B）是 looped transformer，推理时中间层重复运行，并同时放出基础模型；作者称这是许多实验室正在趋同的架构方向。",
-         "Qwen4-35B-A3B 采用带 20B n-gram embeddings 的 MoE，作者称其 GGUF 版本是有史以来增长最快的模型。",
-         "新入场的 Ricursive AI 发布 65B 稠密模型 Ripple-65B-Preview（12T tokens 训练）；Reflection 发布针对 Beam 1.0 的网络攻击探针，作者称是首个由模型开发者自己发布的探针。"
-        ]
-       },
-       {
-        "h": "Kimi K3.1",
-        "points": [
-         "moonshotai 的 Kimi-K3.1-Pro 是 K3 的更新，作者称它发布数周后仍是多数基准上得分最高的开放权重模型。",
-         "据其发布博客，团队发现漏洞研究能力随后训练规模上升，于是在开放权重版本中从 mid-training 和 RL 两个阶段移除了网络安全相关数据，同时保留通用编程任务。"
-        ]
-       }
-      ],
-      "note": "付费文章，仅据公开部分；正文在“Language & Reasoning Models”一节开头处截断。"
-     },
-     "original": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
-     "excerptEn": true
-    },
-    {
-     "title": "给机器学习新人的建议",
-     "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
-     "excerpt": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
-     "time": "2026-12-11T14:29:50.000Z",
-     "meta": [],
-     "digest": {
-      "lead": "作者把自己在 NeurIPS 2026 New in ML workshop 演讲的内容写成一套“被看见”的打法，核心是公开做事（build in public）、长期产出高质量工作并建立自己的传播渠道；他同时提醒，任何建议都带有给建议者的偏差。",
-      "sections": [
-       {
-        "h": "先对建议存疑",
-        "points": [
-         "作者认为初级从业者太容易受影响，他的建议对少数人很合适，对另一些人可能有害。",
-         "他说人们其实很不清楚自己成功的真实原因，他自己也一样。",
-         "他反复建议建立传播渠道，但发推、写技术博客、公开工作这套做法适合他本人，别人应通过试错找到自己的打法。"
-        ]
-       },
-       {
-        "h": "坚持与被看见",
-        "points": [
-         "作者认为这套打法的瓶颈更多是人的社会动态而非 ML 本身，最大的流失点是人们坚持得不够久。",
-         "通常要数月独立学习，才能写出好的研究邮件、做出有意义的开源贡献或写出好博客，之后靠复利。",
-         "把关的人被邮件淹没，作者用 Pangram 丢弃被标为 AI 的邮件；他每周收到数百封，认真手写的大约 1 封，他都会回复。",
-         "他认为真正有趣或及时的工作比以往更容易获得曝光，举例一位博士生的博文在 X 上获得 1000 万次浏览。"
-        ]
-       },
-       {
-        "h": "具体做法",
-        "points": [
-         "先在一个窄领域里深入学习，不要一开始就做通才；找到一起工作的人，在大学里就去找身边的研究者。",
-         "开源贡献能带来曝光但不是捷径；最好的邮件要给收件人一些东西，通常是一个想法。",
-         "冷邮件或开源贡献开始见效后，可能还要 6-12 个月才得到机会。",
-         "传播很重要，但新学生可先专注研究和技能，他建议博士生在第二年结束前后开始建立线上形象。"
-        ]
-       },
-       {
-        "h": "LLM 时代的观察",
-        "points": [
-         "作者认为大量工作产出正变得近乎免费，理解正在发生什么并把工作包装、讲清楚成为关键技能。",
-         "他预计科研的基本单位会从论文转移，应为影响力和易被采用的想法做优化。",
-         "他认为 AI 让人更依赖个人网络，招聘和引荐更多来自社区而非线上申请。",
-         "职业早期学习比产出数量更重要，没有产出价值的常规工作也值得为学习去做。"
-        ]
-       },
-       {
-        "h": "他想招的人",
-        "points": [
-         "从不把 slop 发给别人，若用了 AI 会事先说明用法和阅读方式。",
-         "在自己领域内表达出色，他认为口头沟通的重要性常被低估。",
-         "完整了解自己的实验栈，比如清楚数据在哪里、如何变成 tokens。",
-         "很少满足于“够好”，不停在第一个结果上，而会把别人将问的问题和不确定之处查到底。"
-        ]
-       }
-      ]
-     },
-     "original": "Advice for new people in ML",
-     "excerptEn": true
-    },
-    {
-     "title": "递归自我改进中人的因素",
-     "url": "https://www.interconnects.ai/p/rsis-human-factors",
-     "excerpt": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
-     "time": "2026-12-07T22:01:39.000Z",
-     "meta": [],
-     "digest": {
-      "lead": "作者认为 AI 行业和预测者低估了人与组织在前沿模型研发和 RSI 中的作用：组织结构、竞争心和高强度工作仍是关键瓶颈，而同样的求胜动机会削弱安全并妨碍各实验室放慢节奏。",
-      "sections": [
-       {
-        "h": "组织胜过明星",
-        "points": [
-         "作者认为 Meta 解散以内斗闻名的原 Llama 组织、转向 Muse 是对的；xAI 则是人才多轮流失而无计划的反例。",
-         "他的一个假设是，更好的组织结构是中国头部实验室在资源少得多的情况下仍能跟上的原因。",
-         "Jeff Dean、Noam Shazeer 等人离开后曾有 Google 必败的共识，他自己也曾倾向此看法，他以此说明组织可能比最优秀的个人更重要。",
-         "若 Anthropic 继续领先，他会更多归因于其稳定的组织结构和 Dario 对扩展编程模型的信念，而非提前用上 Claude Opus 6。"
-        ]
-       },
-       {
-        "h": "RSI 仍靠人推动",
-        "points": [
-         "作者说，大规模整合自主 AI agent 可能比设计高效的人类组织更难，表现为 token 开销激增而模型质量线性或递减回报。",
-         "他认为这不会发生的唯一理由是：AI 参与预训练创新和推理降本这两类更易验证的研究，会让模型大幅变便宜。",
-         "在他看来，今天的模型仍是需要专家指向、纠正、限定范围的工具，这是旧金山从业者比以往更拼命的原因。",
-         "他认为 12 个月后这些 AI 研究者都闲下来的概率很低，工作狂倾向可能加剧。"
-        ]
-       },
-       {
-        "h": "竞争是动力",
-        "points": [
-         "作者认为个人情绪、地位和位置比其他因素更能驱动人，长时间稳定高效工作是 AI 进展的主要瓶颈。",
-         "他称 Sam Altman 与 Dario Amodei 明显互相厌恶，Demis Hassabis 是极其好胜的人，这类文化在当下造就成功。",
-         "他猜测 SemiAnalysis 文章和媒体唱衰促使 Gemini 团队做出了很长时间以来最好的一批工作。",
-         "他把竞争看作马拉松，目前大约进行了 4 年；研究者求的是赢和署名，对多数人而言钱早已不是问题。"
-        ]
-       },
-       {
-        "h": "Anthropic批评",
-        "points": [
-         "作者认为动机过强的代价是安全、校准和成熟度下降，他因此主张 Anthropic 不如 OpenAI 和 Gemini 安全。",
-         "他说 Anthropic 的信念分布很窄，带有“世界需要他们来做”的超级英雄情结，称其为 cult 并不离谱，并确信这影响其理性分析技术的能力。",
-         "他承认并非所有员工都认同，Dario 很可能也没说过要“交出人类自由意志”，但认为领导者塑造的文化会产生计划之外的产物。"
-        ]
-       },
-       {
-        "h": "对安全协调的影响",
-        "points": [
-         "作者说他读到的预测都孤立地看 AI 能力，很少讨论它如何与人协作、如何改变所嵌入的组织。",
-         "他担心行业继续忽视人的因素，使安全上的协调和落实更混乱。",
-         "他认为多家实验室并存对消费者有利，但预计竞争在实践中会妨碍放慢前沿节奏，尽管各实验室公开表态相反。"
-        ]
-       }
-      ]
-     },
-     "original": "RSI's human factors",
-     "excerptEn": true
-    },
-    {
-     "title": "播客第 21 期：亚马逊的开放模型 Ergo、中美差距盘点、升级的地缘政治、2027 年递归自我改进预测",
-     "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
-     "excerpt": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
-     "time": "2026-12-02T19:56:47.000Z",
-     "meta": [],
-     "original": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
-     "excerptEn": true
-    },
-    {
-     "title": "我近期关于后训练与开放模型现状的几场演讲",
-     "url": "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post",
-     "excerpt": "Some things I’ve spent a lot of time on in the last few months.",
-     "time": "2026-11-30T14:15:28.000Z",
-     "meta": [],
-     "digest": {
-      "lead": "作者汇总了自己最近的三场演讲，录像和幻灯片均已公开。他的总体看法是后训练与开放模型正在越来越紧密地结合，「智能的所有权」和面向专业领域的后训练正成为开放模型经济的核心产品。",
-      "sections": [
-       {
-        "h": "后训练研究前沿",
-        "points": [
-         "第一场演讲回顾作者近几年的研究，指出后训练在 18 个月内从较轻量的流程变成了前沿模型进步的核心手段。",
-         "他列出目前文献中研究不足的问题：harness 的专门化与设计、character training、开源 RL 环境、RL 中的推理效率、RL 的 scaling laws，以及多智能体的 scaling laws。",
-         "演讲结尾谈了 RSI：学术界应如何应对、他的哪些项目接近可被自动化、哪些科学工作能长期留存。"
-        ]
-       },
-       {
-        "h": "开放模型现状",
-        "points": [
-         "第二场是一套完整的开放模型综述，涵盖定义、许可证及其变化（如收入分成）、竞争力、使用迹象、蒸馏的影响，以及开放的风险与收益。",
-         "作者说下次讲这个题目时会加入近几个月新增芯片管制的影响。"
-        ]
-       },
-       {
-        "h": "开放模型的经济",
-        "points": [
-         "第三场最初在 Fireworks Forge 上讲，指出许多公司正在向「开放模型后训练加推理」这类产品收敛。",
-         "但经济上很分散，下一代开放模型的研发资金从哪里来还不清楚；演讲讨论了生态应如何更快形成有竞争力的经济引擎。"
-        ]
-       },
-       {
-        "h": "后续安排",
-        "points": [
-         "作者会把这些内容逐步写回文章，部分教学内容（如更多 RL 讲座）只发布在 YouTube。",
-         "幻灯片用他自己的开源 Markdown 工具 Colloquium 制作；文末还提到 Interconnects 开始销售周边商品。"
-        ]
-       }
-      ],
-      "note": "原文较短，是三场演讲的介绍，具体内容在幻灯片和录像中，文中未展开。"
-     },
-     "original": "My recent talks on the state of post-training & open models",
-     "excerptEn": true
-    },
-    {
-     "title": "没有黄仁勋的开源 AI",
-     "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
-     "excerpt": "A decapitation. It’s time to rebuild.",
-     "time": "2026-11-14T12:23:15.000Z",
-     "meta": [],
-     "digest": {
-      "lead": "作者认为 Nvidia CEO Jensen Huang 辞职是美国开放模型生态的重大挫折：他既是主要出资人，也是愿意动用影响力为开放模型挡下麻烦的人，现在没有人能填补这个位置。",
-      "sections": [
-       {
-        "h": "Nvidia 支持或减弱",
-        "points": [
-         "Nvidia 仍有支持开放模型的财务动机，即避免少数客户权力集中后自研芯片、压缩其利润。",
-         "但公司运营高度依赖 Jensen，眼下的首要目标是稳住局面并在未来 24 个月向客户交付。",
-         "开放模型是 Jensen 的创始人式押注，作者判断他投入的大量资金很可能会枯竭。"
-        ]
-       },
-       {
-        "h": "开放模型经济尚早",
-        "points": [
-         "有利的一面是生态已抓住「智能的所有权」和企业后训练这条路线，但下游市场究竟多大还未确定。",
-         "不利的一面是算力紧缺，Anthropic 和 OpenAI 买走大量产能，推理创业公司也缺芯片，开放权重模型之间几乎没有利润率竞争。",
-         "开放模型若也以很高的推理利润率提供，就远谈不上商品化，规模和纵向整合更好的闭源实验室会胜出。"
-        ]
-       },
-       {
-        "h": "监管与舆论风险",
-        "points": [
-         "作者近期最担心州一级草率的监管，其次是全国性监管；主张监管 AI 的 Democratic 候选人获得的资金正在大幅增加。",
-         "他认为由热门的中国开放权重模型驱动的重大黑客事件迟早会发生，届时需要有人出面呼吁谨慎并从生态角度看问题。",
-         "推倒开源 AI 很容易，而此后要扭转权力集中、安全研究减少和长期创新受抑则难得多。"
-        ]
-       },
-       {
-        "h": "美国缺前沿开放玩家",
-        "points": [
-         "作者认为唯一持久的解法是在美国培育一个真正处于前沿的开放模型公司。",
-         "他引用 Dylan Patel 的看法：问题在人才而非资金，顶尖人才集中在 Anthropic、OpenAI、DeepMind 和 Meta TBD，Moonshot 的水平大概与美国实验室相当，只是算力和部署上有很大差距。",
-         "Nemotron 尚未达到目标；Thinking Machines 的 Inkling 2 Small 是近期最好的西方开放权重模型，但仍远落后于 Kimi K3.1 Pro。",
-         "据说 Thinking Machines 下一轮以 $40B 估值融资已敲定，但作者认为这不足以长期跟上闭源前沿。"
-        ]
-       },
-       {
-        "h": "谁来接手",
-        "points": [
-         "生态需要一个在危机时愿意出面的人，最可能的盟友来自超大规模云厂商，如 Zuckerberg、Andy Jassy 或 Satya。",
-         "Jensen 承担这个角色大约两年，于 2025 年明确站出来；作者认为运动的行动能力正在倒退，开放模型支持者需要反思并重新结盟。"
-        ]
-       }
-      ]
-     },
-     "original": "Open-source AI without Jensen",
-     "excerptEn": true
-    },
-    {
-     "title": "今天的开放模型经济有多大？",
-     "url": "https://www.interconnects.ai/p/how-well-can-we-measure-open-model",
-     "excerpt": "Our first open model economy research note for paid subscribers.",
-     "time": "2026-11-04T16:35:44.000Z",
-     "paid": true,
-     "free": 32,
-     "meta": [],
-     "digest": {
-      "lead": "作者试图估算开放模型推理市场的规模和增速，以及它相对 OpenAI、Anthropic 是否只是零头。公开部分只给出了衡量方法和初步数据，尚未给出结论。",
-      "sections": [
-       {
-        "h": "数据来源与局限",
-        "points": [
-         "作者维护免费的 Interconnects Dashboard，汇总各处关于开放模型采用情况和性能的数据。",
-         "他承认现有衡量都很不精确：平台指标有噪声，创业公司的数字带营销成分，公开评测也不完善。",
-         "这类研究笔记比他平时的文章更粗略，将以付费为主；从事 AI 政策工作的读者可联系获取折扣或免费权限。"
-        ]
-       },
-       {
-        "h": "衡量方法",
-        "points": [
-         "主要以开放模型推理创业公司 Baseten、Fireworks 和 Together AI 为风向标，再加上 OpenRouter token 量中开放模型的占比。",
-         "Amazon Bedrock、Azure 等超大规模云厂商很可能也占较大份额，但作者没见到它们按模型类别拆分用量。",
-         "为了有参照，他把 Google 在财报中披露的平台和 API token 量叠加到这些平台的数据上，对比图在付费部分。"
-        ]
-       },
-       {
-        "h": "初步数据",
-        "points": [
-         "这些创业公司公开披露的 token 量呈接近指数的增长，且数据还未反映 GLM 5.2 之后的上升。",
-         "Fireworks 本周称其每天为客户的定制模型提供超过 40T token，这一业务自今年夏天以来增长超过 2x。",
-         "作者据此预计 Fireworks 今年秋季的总量会远高于 100T token。"
-        ]
-       }
-      ],
-      "note": "付费文章，仅据公开部分；正文在与 Google token 量的对比图处中断，没有给出最终结论。"
-     },
-     "original": "How big is the open model economy today?",
-     "excerptEn": true
-    },
-    {
-     "title": "关于开放模型和网络安全风险，我错了吗？",
-     "url": "https://www.interconnects.ai/p/was-i-wrong-about-open-models-and",
-     "excerpt": "Last week coined the term “Black October“ after an onslaught of critical vulnerability disclosures, including PHP2Shell and a long-standing GitLab bug, signified the moment when the cyber risks of AI models started to materialize.",
-     "time": "2026-10-30T17:36:56.000Z",
-     "meta": [],
-     "original": "Was I wrong about open models & cyber risks?",
-     "excerptEn": true
-    }
-   ],
-   "topic": "ai"
-  },
-  {
    "id": "chinatalk",
    "name": "ChinaTalk",
    "sub": "中国科技政策",
    "home": "https://www.chinatalk.media/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
-     "title": "Tibet",
+     "title": "西藏：一部近现代史",
      "url": "https://www.chinatalk.media/p/tibet",
      "excerpt": "A modern history",
      "time": "2026-12-26T12:47:11.000Z",
      "paid": true,
      "free": 1,
-     "meta": []
+     "meta": [],
+     "original": "Tibet",
+     "excerptEn": true
     },
     {
      "title": "“角色扮演”差距",
@@ -2544,13 +1876,1144 @@
    "topic": "ai"
   },
   {
+   "id": "eladgil",
+   "name": "Elad Gil",
+   "sub": "硅谷投资人",
+   "home": "https://blog.eladgil.com/",
+   "tier": 1,
+   "why": "硅谷知名的独立投资人，早期投过一批明星公司，看得到各家 AI 公司的内部节奏。一年只写几篇，但常成为圈内讨论的起点，《2027 年 AI 的十倍加速》就是他写的。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "2027 年 AI 的十倍加速",
+     "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+     "excerpt": "So much is happening. Some random musings, many probably wrong",
+     "time": "2026-12-17T20:26:28.000Z",
+     "meta": [],
+     "original": "AI 10X in 2027",
+     "excerptEn": true
+    },
+    {
+     "title": "AI 正在让资本与劳动力可以互相替代",
+     "url": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable",
+     "excerpt": "For the first time in human history, capital and labor are becoming directly fungible for more tasks",
+     "time": "2026-12-04T19:42:46.000Z",
+     "meta": [],
+     "original": "AI is making capital & labor interchangeable",
+     "excerptEn": true
+    },
+    {
+     "title": "凝望迷雾中的 AI 前沿：一些随想",
+     "url": "https://blog.eladgil.com/p/random-thoughts-while-gazing-at-the",
+     "excerpt": "A bunch of random things I have been thinking about, some of which are probably wrong",
+     "time": "2026-04-20T16:21:23.000Z",
+     "meta": [],
+     "original": "Random thoughts while gazing at the misty AI Frontier",
+     "excerptEn": true
+    },
+    {
+     "title": "2026 独角兽市值版图：旧金山是生成式 AI 的超级集群",
+     "url": "https://blog.eladgil.com/p/unicorn-market-cap-2026-sf-is-the",
+     "excerpt": "The San Francisco Bay area has morphed into a massive AI supercluster with 91% of market cap",
+     "time": "2026-04-16T22:05:55.000Z",
+     "meta": [],
+     "original": "Unicorn Market Cap 2026: SF is the GenAI Super Cluster",
+     "excerptEn": true
+    },
+    {
+     "title": "AI 市场格局渐明",
+     "url": "https://blog.eladgil.com/p/ai-market-clarity",
+     "excerpt": "A subset of AI markets have crystalized in the last 12 months, with the likely market leaders for the next year or two suddenly clear",
+     "time": "2025-07-22T16:47:51.000Z",
+     "meta": [],
+     "original": "AI Market Clarity",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "paulgraham",
+   "name": "Paul Graham",
+   "sub": "YC 联合创始人",
+   "home": "https://paulgraham.com/articles.html",
+   "tier": 1,
+   "why": "2005 年创办创业孵化器 Y Combinator，看过几千家公司从零开始。文章讲怎么创业、怎么思考、怎么写作，几乎没有行话，写的是规律而不是新闻，放几年再读也不过时。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "让创业公司变得强大",
+     "url": "https://paulgraham.com/powerful.html",
+     "monthOnly": true,
+     "time": "2026-09-01T12:00:00.000Z",
+     "meta": [],
+     "original": "Making Startups Powerful"
+    },
+    {
+     "title": "大学该怎样培养创业者",
+     "url": "https://paulgraham.com/prepare.html",
+     "monthOnly": true,
+     "time": "2026-08-01T12:00:00.000Z",
+     "meta": [],
+     "original": "How Universities Should Prepare Founders"
+    },
+    {
+     "title": "怎样赚到十亿美元",
+     "url": "https://paulgraham.com/earn.html",
+     "monthOnly": true,
+     "time": "2026-06-01T12:00:00.000Z",
+     "meta": [],
+     "original": "How to Earn a Billion Dollars"
+    },
+    {
+     "title": "财富税和所得税怎么换算",
+     "url": "https://paulgraham.com/winc.html",
+     "monthOnly": true,
+     "time": "2026-05-01T12:00:00.000Z",
+     "meta": [],
+     "original": "How to Convert Between Wealth and Income Tax"
+    },
+    {
+     "title": "品牌时代",
+     "url": "https://paulgraham.com/brandage.html",
+     "monthOnly": true,
+     "time": "2026-03-01T12:00:00.000Z",
+     "meta": [],
+     "original": "The Brand Age"
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "amodei",
+   "name": "Dario Amodei",
+   "sub": "Anthropic CEO",
+   "home": "https://www.darioamodei.com/",
+   "tier": 1,
+   "why": "头部 AI 公司掌门人亲自写的长文，谈 AI 的风险、监管和对社会的影响，最长的一篇有两万多词。他的判断会直接影响行业和政策。读的时候要记得他有公司立场。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "我们必须给前沿 AI 控速（二）",
+     "url": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+     "monthOnly": true,
+     "time": "2026-11-01T12:00:00.000Z",
+     "meta": [],
+     "original": "We Must Pace the Frontier, Part 2"
+    },
+    {
+     "title": "我们必须给前沿 AI 控速",
+     "url": "https://www.darioamodei.com/post/we-must-pace-the-frontier",
+     "monthOnly": true,
+     "time": "2026-09-01T12:00:00.000Z",
+     "meta": [],
+     "original": "We Must Pace the Frontier"
+    },
+    {
+     "title": "AI 指数增长下的政策",
+     "url": "https://www.darioamodei.com/post/policy-on-the-ai-exponential",
+     "monthOnly": true,
+     "time": "2026-06-01T12:00:00.000Z",
+     "meta": [],
+     "original": "Policy on the AI Exponential"
+    },
+    {
+     "title": "技术的青春期",
+     "url": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+     "monthOnly": true,
+     "time": "2026-01-01T12:00:00.000Z",
+     "meta": [],
+     "original": "The Adolescence of Technology"
+    },
+    {
+     "title": "看懂 AI 内部，刻不容缓",
+     "url": "https://www.darioamodei.com/post/the-urgency-of-interpretability",
+     "monthOnly": true,
+     "time": "2025-04-01T12:00:00.000Z",
+     "meta": [],
+     "original": "The Urgency of Interpretability"
+    },
+    {
+     "title": "谈 DeepSeek 与出口管制",
+     "url": "https://www.darioamodei.com/post/on-deepseek-and-export-controls",
+     "monthOnly": true,
+     "time": "2025-01-01T12:00:00.000Z",
+     "meta": [],
+     "original": "On DeepSeek and Export Controls"
+    },
+    {
+     "title": "慈爱的机器：AI 如何让世界变好",
+     "url": "https://www.darioamodei.com/essay/machines-of-loving-grace",
+     "monthOnly": true,
+     "time": "2024-10-01T12:00:00.000Z",
+     "meta": [],
+     "original": "Machines of Loving Grace"
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "drfeifei",
+   "name": "李飞飞",
+   "sub": "斯坦福教授、AI 科学家",
+   "home": "https://drfeifei.substack.com/",
+   "tier": 1,
+   "why": "ImageNet 的缔造者，创办了做空间智能的 World Labs（今年并入 AMD）。文章不多，每篇都讲清一个大问题：世界模型是什么、AI 为什么要保持开放科学。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "你能给太阳申请专利吗？为什么 AI 必须保持开放科学",
+     "url": "https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must",
+     "excerpt": "AI is too important to science to be owned by a few. An open ecosystem of models is how we share it.",
+     "time": "2026-12-15T17:55:03.000Z",
+     "meta": [],
+     "original": "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now",
+     "excerptEn": true
+    },
+    {
+     "title": "去寻找更新的世界：World Labs 加入 AMD",
+     "url": "https://drfeifei.substack.com/p/worldlabs-joining-amd",
+     "excerpt": "Our Journey from World Labs to AMD",
+     "time": "2026-09-28T20:06:36.000Z",
+     "meta": [],
+     "original": "To Seek a Newer World",
+     "excerptEn": true
+    },
+    {
+     "title": "世界模型的功能分类",
+     "url": "https://drfeifei.substack.com/p/a-functional-taxonomy-of-world-models",
+     "excerpt": "Renderers, Simulators, Planners, and the Loop That Connects Them",
+     "time": "2026-06-03T17:43:34.000Z",
+     "meta": [],
+     "original": "A Functional Taxonomy of World Models",
+     "excerptEn": true
+    },
+    {
+     "title": "从文字到世界：空间智能是 AI 的下一个前沿",
+     "url": "https://drfeifei.substack.com/p/from-words-to-worlds-spatial-intelligence",
+     "excerpt": "In 1950, when computing was little more than automated arithmetic and simple logic, Alan Turing asked a question that still reverberates today: can machines think?",
+     "time": "2025-11-10T14:31:23.000Z",
+     "meta": [],
+     "original": "From Words to Worlds: Spatial Intelligence is AI’s Next Frontier",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "karpathy",
+   "tier": 1,
+   "name": "Andrej Karpathy",
+   "sub": "AI 研究员",
+   "home": "https://karpathy.bearblog.dev/blog/",
+   "english": true,
+   "why": "OpenAI 创始成员、前特斯拉 AI 负责人。最会把大模型讲明白的人之一，“软件 3.0”这类说法就出自他。年度大模型复盘尤其值得看。",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "HackerTube：我给自己做了个 YouTube",
+     "url": "https://karpathy.bearblog.dev/hacker-tube/",
+     "time": "2026-10-31T17:00:00.000Z",
+     "excerpt": "Instead of YouTube, watch HackerTube!",
+     "meta": [],
+     "original": "HackerTube",
+     "excerptEn": true
+    },
+    {
+     "title": "红杉 Ascent 2026 对谈整理",
+     "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+     "time": "2026-04-30T16:00:00.000Z",
+     "excerpt": "Summary of my talk at Sequoia Ascent",
+     "meta": [],
+     "original": "Sequoia Ascent 2026 summary",
+     "excerptEn": true
+    },
+    {
+     "title": "microgpt：200 行代码写出 GPT",
+     "url": "https://karpathy.github.io/2026/02/12/microgpt/",
+     "time": "2026-02-12T07:00:00.000Z",
+     "excerpt": "",
+     "meta": [],
+     "original": "microgpt"
+    },
+    {
+     "title": "2025 大模型年度回顾",
+     "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
+     "time": "2025-12-19T18:00:00.000Z",
+     "excerpt": "2025 Year in Review of LLM paradigm changes",
+     "meta": [],
+     "original": "2025 LLM Year in Review",
+     "excerptEn": true
+    },
+    {
+     "title": "化学品卫生：一份日常健康指南",
+     "url": "https://karpathy.bearblog.dev/chemical-hygiene/",
+     "time": "2025-12-18T18:00:00.000Z",
+     "excerpt": "An evolving guide of protecting your health from a pricemaxxing industry.",
+     "meta": [],
+     "original": "Chemical hygiene",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "mollick",
+   "name": "Ethan Mollick",
+   "sub": "沃顿商学院教授",
+   "home": "https://www.oneusefulthing.org/",
+   "tier": 1,
+   "why": "专门研究 AI 怎么改变工作和教育。每次新模型出来他都亲手试，再写给普通人看，也常和企业高管聊落地情况。一个月一两篇，全部免费，是这一栏里最实用的。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "我睡觉时造出来的机器",
+     "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+     "excerpt": "Led by Opus 5.6, things are changing fast",
+     "time": "2026-12-21T19:38:51.000Z",
+     "meta": [],
+     "original": "Machines I Built in My Sleep",
+     "excerptEn": true
+    },
+    {
+     "title": "组织的 AI 鸿沟",
+     "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+     "excerpt": "Single-player AIs in a multiplayer world",
+     "time": "2026-11-30T22:03:20.000Z",
+     "meta": [],
+     "original": "The Organizational AI Gap",
+     "excerptEn": true
+    },
+    {
+     "title": "Fable 5.2 与参差不齐的 AGI",
+     "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
+     "excerpt": "General, often expert, and sometimes jagged",
+     "time": "2026-11-09T19:04:26.000Z",
+     "meta": [],
+     "original": "Fable 5.2 and Jagged AGI",
+     "excerptEn": true
+    },
+    {
+     "title": "指数增长 30 个月（图表版）",
+     "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
+     "excerpt": "My new book is out today... what happened since the last one",
+     "time": "2026-10-20T15:57:59.000Z",
+     "meta": [],
+     "original": "30 Months on the Exponential (in Charts)",
+     "excerptEn": true
+    },
+    {
+     "title": "单点与蜂群：我看错了智能体协作",
+     "url": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
+     "excerpt": "Benefitting from the Bitter Lesson",
+     "time": "2026-10-01T10:54:12.000Z",
+     "meta": [],
+     "original": "The Dot and the Swarm",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "evans",
+   "name": "Benedict Evans",
+   "sub": "科技行业分析师",
+   "home": "https://www.ben-evans.com/essays",
+   "tier": 1,
+   "why": "前 a16z 合伙人，现在独立写作。擅长用历史上的技术周期对照今天的 AI，专问“谁能赚到钱”，不知道的就直说不知道。一年四五篇，篇篇有分量。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "AI、工具与转型",
+     "url": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
+     "excerpt": "It’s very tempting to imagine that AI turns everyone into a tool-builder - now everyone can just ask the model to make the software they need, and apps as we know them are dead. I think that misunderstands how most people think and where so",
+     "time": "2026-09-03T21:26:04.000Z",
+     "meta": [],
+     "original": "AI, tools and transformation",
+     "excerptEn": true
+    },
+    {
+     "title": "怎样看待 token 定价",
+     "url": "https://www.ben-evans.com/benedictevans/2026/7/9/ways-to-think-about-token-pricing",
+     "excerpt": "AI is in a supply crunch today, but what happens when we come out of it? How and where will supply, demand, price, capacity and capex get back into equilibrium? Today, model labs can name their price, but why won’t they end up as low-margin",
+     "time": "2026-07-09T14:15:51.000Z",
+     "meta": [],
+     "original": "Ways to think about token pricing",
+     "excerptEn": true
+    },
+    {
+     "title": "预测哪些工作会受 AI 冲击",
+     "url": "https://www.ben-evans.com/benedictevans/2026/5/24/ai-job-exposure",
+     "excerpt": "Many people would like to analyse which jobs, companies and industries are most exposed to AI, and assign scores, build charts, and map that against the progress of LLMs. I think this is mostly impossible: you don’t know how the jobs will c",
+     "time": "2026-05-24T20:35:51.000Z",
+     "meta": [],
+     "original": "Predicting AI job exposure",
+     "excerptEn": true
+    },
+    {
+     "title": "OpenAI 靠什么竞争？",
+     "url": "https://www.ben-evans.com/benedictevans/2026/2/19/how-will-openai-compete-nkg2x",
+     "excerpt": "OpenAI has some big questions. It doesn’t have unique tech. It has a big user base, but with limited engagement and stickiness and no network effect. The incumbents have matched the tech and are leveraging their product and distribution. An",
+     "time": "2026-02-19T20:51:04.000Z",
+     "meta": [],
+     "original": "How will OpenAI compete?",
+     "excerptEn": true
+    },
+    {
+     "title": "AI、网络效应与“土耳其机器人”",
+     "url": "https://www.ben-evans.com/benedictevans/2025/11/23/ai-networks-and-mechanical-turks",
+     "excerpt": "How far do LLMs give us a step change in how good a search and recommendation system can be? Do they let you build one without needing a vast user base of your own?",
+     "time": "2025-11-23T13:14:03.000Z",
+     "meta": [],
+     "original": "AI, networks and Mechanical Turks",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "marks",
+   "name": "Howard Marks",
+   "sub": "橡树资本联合创始人",
+   "home": "https://www.oaktreecapital.com/insights/memos",
+   "tier": 1,
+   "why": "投资备忘录写了三十多年，巴菲特说过收到会第一个打开。讲市场周期、风险和泡沫，最近五篇里有三篇在谈 AI 和泡沫。想懂财经，这是最好的一手材料之一。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "一个外行对 AI 的思考",
+     "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai",
+     "time": "2026-11-11T12:00:00.000Z",
+     "meta": [],
+     "original": "A Layman Thinks About AI"
+    },
+    {
+     "title": "我们要废除经济规律吗？（三）",
+     "url": "https://www.oaktreecapital.com/insights/memo/shall-we-repeal-the-laws-of-economics---part-iii",
+     "time": "2026-09-22T12:00:00.000Z",
+     "meta": [],
+     "original": "Shall We Repeal the Laws of Economics – Part III"
+    },
+    {
+     "title": "私募信贷到底怎么了？",
+     "url": "https://www.oaktreecapital.com/insights/memo/whats-going-on-in-private-credit",
+     "time": "2026-04-09T12:00:00.000Z",
+     "meta": [],
+     "original": "What’s Going on in Private Credit?"
+    },
+    {
+     "title": "AI 狂飙突进",
+     "url": "https://www.oaktreecapital.com/insights/memo/ai-hurtles-ahead",
+     "time": "2026-02-26T12:00:00.000Z",
+     "meta": [],
+     "original": "AI Hurtles Ahead"
+    },
+    {
+     "title": "这是泡沫吗？",
+     "url": "https://www.oaktreecapital.com/insights/memo/is-it-a-bubble",
+     "time": "2025-12-09T12:00:00.000Z",
+     "meta": [],
+     "original": "Is It a Bubble?"
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "danwang",
+   "name": "Dan Wang",
+   "sub": "中国科技观察者",
+   "home": "https://danwang.co/",
+   "tier": 1,
+   "why": "在中国做过多年科技产业分析，著有《Breakneck》。以年度长信出名，一封一万多词，把硅谷和中国放在一起比较，有大量亲历细节。一年通常只有一封，多在年初发。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "2025 年度长信",
+     "url": "https://danwang.co/2025-letter/",
+     "excerpt": "(This piece is my year in review; I skipped a letter last year) One way that Silicon Valley and the Communist Party resemble each other is that both are serious, self-serious, and indeed, completely humorless. If the Bay Area once had an im",
+     "time": "2026-01-01T14:29:42.000Z",
+     "meta": [],
+     "original": "2025 letter",
+     "excerptEn": true
+    },
+    {
+     "title": "新书《Breakneck》：中国如何用工程塑造未来",
+     "url": "https://danwang.co/breakneck/",
+     "excerpt": "(This piece is my book announcement; here’s my letter from 2023) I didn’t write a letter last year. Rather, I wrote seven, all of which is new material. They make up my book BREAKNECK: China’s Quest to Engineer the Future. It’s driven by a ",
+     "time": "2025-07-25T13:51:37.000Z",
+     "meta": [],
+     "original": "Breakneck: China’s Quest to Engineer the Future",
+     "excerptEn": true
+    },
+    {
+     "title": "2023 年度长信",
+     "url": "https://danwang.co/2023-letter/",
+     "excerpt": "(This piece is my year in review; here’s my letter from 2022) I. Walking The trunk of an elephant might feel cool to the touch. Not what one expects, perhaps, from 200 pounds of writhing muscle, strong enough to uproot a tree, which tapers ",
+     "time": "2024-01-23T20:30:07.000Z",
+     "meta": [],
+     "original": "2023 letter",
+     "excerptEn": true
+    },
+    {
+     "title": "中国笔记（2023 年 7 月）：谈技术势头",
+     "url": "https://danwang.co/technological-momentum/",
+     "excerpt": "My 2022 letter will probably be my last. Now I have to devise another use for this site. Since I’ve just spent a few days in Singapore, joining various roundtables to discuss China, I thought I would write up the notes I presented on. Most ",
+     "time": "2023-07-18T15:19:45.000Z",
+     "meta": [],
+     "original": "China notes, July ’23: on technological momentum",
+     "excerptEn": true
+    },
+    {
+     "title": "2022 年度长信",
+     "url": "https://danwang.co/2022-letter/",
+     "excerpt": "(This piece is my year in review, this year a bit late; here’s my letter from 2021) Mountains offer the best hiding places from the state. There were a lot of state controls to escape from in 2022. Two days before Shanghai locked down in Ap",
+     "time": "2023-03-04T15:45:24.000Z",
+     "meta": [],
+     "original": "2022 letter",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "brooks",
+   "name": "Rodney Brooks",
+   "sub": "机器人学家、iRobot 联合创始人",
+   "home": "https://rodneybrooks.com/blog/",
+   "tier": 1,
+   "why": "做了几十年机器人，前 MIT 人工智能实验室主任。2018 年公开写下对自动驾驶、机器人、AI 的预测，每年元旦给自己对答案。给热潮降温，他最有资格。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "行着行着就不行，不行着不行着就行了",
+     "url": "https://rodneybrooks.com/does-until-it-doesnt-and-doesnt-until-it-does/",
+     "excerpt": "The result of high levels of hype about new technologies is that people start to think that: The world has just been changed forever (which sometimes, but rarely, is true to some extent). The new technology that is being hyped will continue",
+     "time": "2026-11-09T01:57:37.000Z",
+     "meta": [],
+     "original": "Does until it doesn’t and doesn’t until it does",
+     "excerptEn": true
+    },
+    {
+     "title": "技术从研发到普及的四种时间尺度",
+     "url": "https://rodneybrooks.com/four-time-scales-for-technology-development-and-deployment/",
+     "excerpt": "I have come to understand four very different time scales for development of technologies and their deployments. And I think people often jump between them and end up making outrageously wrong, and sometimes damaging, predictions of when in",
+     "time": "2026-08-02T00:56:24.000Z",
+     "meta": [],
+     "original": "Four Time Scales for Technology Development and Deployment",
+     "excerptEn": true
+    },
+    {
+     "title": "清点我 2018 年元旦写下的预测",
+     "url": "https://rodneybrooks.com/house-cleaning-my-january-1-2018-predictions/",
+     "excerpt": "Quick Summary: I am going to continue to do my yearly update on three sets of technologies every January 1st. I am going to decouple them from my prediction tables from the first post on January 1st, 2018, as the dates for predicted events ",
+     "time": "2026-07-26T05:17:44.000Z",
+     "meta": [],
+     "original": "House Cleaning My January 1, 2018 Predictions",
+     "excerptEn": true
+    },
+    {
+     "title": "预测成绩单：2026 年 1 月 1 日",
+     "url": "https://rodneybrooks.com/predictions-scorecard-2026-january-01/",
+     "excerpt": "Nothing is ever as good as it first seems and nothing is ever as bad as it first seems. — A best memory paraphrase of advice given to me by Vice Admiral Joe Dyer, former chief test pilot of the US Navy and former Commander of NAVAIR. [You c",
+     "time": "2026-01-01T05:15:25.000Z",
+     "meta": [],
+     "original": "Predictions Scorecard, 2026 January 01",
+     "excerptEn": true
+    },
+    {
+     "title": "一首写于 1961 年的 AI 预言诗",
+     "url": "https://rodneybrooks.com/a-prophetic-poem-about-artificial-intelligence-written-in-1961/",
+     "excerpt": "In early September a poem about AI started circulating on social media, with a publication date of 1961. At first it just seemed too cute to me and I thought it might be fake, or written by an LLM, passed off as written by a person back in ",
+     "time": "2025-11-03T03:21:56.000Z",
+     "meta": [],
+     "original": "A Prophetic Poem about Artificial Intelligence Written in 1961",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "normaltech",
+   "name": "Narayanan 与 Kapoor",
+   "sub": "AI as Normal Technology",
+   "home": "https://www.normaltech.ai/",
+   "tier": 1,
+   "why": "普林斯顿的两位学者 Arvind Narayanan 和 Sayash Kapoor 合写。核心观点是 AI 会像电一样慢慢渗透，而不是一夜颠覆，并用研究和数据来论证。正好和“十倍加速”派对着看。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "管理咨询不只是给智力套一层壳",
+     "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
+     "excerpt": "Consulting as a test case for AI's impact on knowledge work",
+     "time": "2026-11-23T20:12:32.000Z",
+     "meta": [],
+     "original": "Management consulting is not a thin wrapper on intelligence",
+     "excerptEn": true
+    },
+    {
+     "title": "应对 AI，我们漏掉了哪一块",
+     "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
+     "excerpt": "Announcing STABL: Societal Transformation and AI Bottlenecks Lab",
+     "time": "2026-11-10T18:37:42.000Z",
+     "meta": [],
+     "original": "The missing quadrant in responses to AI",
+     "excerptEn": true
+    },
+    {
+     "title": "新论文：AI 智能体评测的新趋势",
+     "url": "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
+     "excerpt": "Understanding the methods, questions, and ecosystem for evaluation",
+     "time": "2026-10-19T20:11:55.000Z",
+     "meta": [],
+     "original": "New paper: Emerging trends in AI agent evaluation",
+     "excerptEn": true
+    },
+    {
+     "title": "引导 AI 走出“自动化”",
+     "url": "https://www.normaltech.ai/p/steering-ai-beyond-automation",
+     "excerpt": "A Research Agenda and Plan for Action",
+     "time": "2026-10-14T19:56:44.000Z",
+     "meta": [],
+     "original": "Steering AI Beyond Automation",
+     "excerptEn": true
+    },
+    {
+     "title": "AI 安全运动，该海纳百川还是小圈子？",
+     "url": "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
+     "excerpt": "The unstated disagreement that underpins safety debates",
+     "time": "2026-10-01T16:34:51.000Z",
+     "meta": [],
+     "original": "A big-tent or small-tent AI safety movement?",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "raschka",
+   "name": "Sebastian Raschka",
+   "sub": "大模型技术作者",
+   "home": "https://magazine.sebastianraschka.com/",
+   "tier": 1,
+   "why": "《从零构建大模型》的作者。新模型一出，他就画图拆解内部结构，中美开源模型都讲。这一栏里技术门槛最高，想弄懂原理再看；少数文章要付费。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "AI 时代还值得学编程吗？",
+     "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+     "excerpt": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+     "time": "2026-12-21T23:10:40.000Z",
+     "meta": [],
+     "original": "Is It Still Worth Learning to Code in the Age of AI?",
+     "excerptEn": true
+    },
+    {
+     "title": "循环 Transformer、在 DGX Spark 上跑 Qwen4，以及开源模型的差距",
+     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
+     "excerpt": "December 2026 LLM Research Roundup",
+     "time": "2026-12-19T12:51:30.000Z",
+     "meta": [],
+     "original": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+     "excerptEn": true
+    },
+    {
+     "title": "中美大模型如何互相借力",
+     "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
+     "excerpt": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
+     "time": "2026-12-12T12:21:28.000Z",
+     "paid": true,
+     "free": 10,
+     "meta": [],
+     "original": "How US and Chinese LLMs Build on Each Other",
+     "excerptEn": true
+    },
+    {
+     "title": "看懂现代大模型的位置编码",
+     "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+     "excerpt": "The Methods Behind How LLMs Represent Token Positions",
+     "time": "2026-11-15T12:10:37.000Z",
+     "meta": [],
+     "original": "Understanding Positional Embeddings in Modern LLMs",
+     "excerptEn": true
+    },
+    {
+     "title": "用语言模型做文本分类：从词袋到 Jev",
+     "url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
+     "excerpt": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency",
+     "time": "2026-09-29T10:50:25.000Z",
+     "meta": [],
+     "original": "Language Models for Text Classification: From Bag-of-Words to Jev",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "interconnects",
+   "name": "Nathan Lambert",
+   "sub": "Interconnects",
+   "home": "https://www.interconnects.ai/",
+   "tier": 1,
+   "why": "亲手训练过开源大模型 Olmo 的研究员，现在主持一家做开放 AI 科研的非营利机构。写模型怎么训练、中美开源模型谁领先，观点鲜明。立场偏向开源；少数文章要付费。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "Anthropic 对开放科学设限，会迅速加大 AI 风险",
+     "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+     "excerpt": "Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+     "time": "2026-12-19T14:24:43.000Z",
+     "meta": [],
+     "original": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+     "excerptEn": true
+    },
+    {
+     "title": "Hugging Face 下载量能当作成功的指标吗？",
+     "url": "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads",
+     "excerpt": "+ a constant acceleration in local model adoption across 2026.",
+     "time": "2026-12-15T12:02:51.000Z",
+     "paid": true,
+     "free": 59,
+     "meta": [],
+     "original": "Can you trust Hugging Face downloads as a metric of success?",
+     "excerptEn": true
+    },
+    {
+     "title": "最新开放模型盘点（第 26 期）：今天有新 DeepSeek，Thinking Machines 登顶，监管未明之际终于等来 Qwen 4",
+     "url": "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek",
+     "excerpt": "The (American) frontier also moves with the release of Kimi K3.1 Pro, Inkling-Small and Amazon Ergo",
+     "time": "2026-12-14T13:46:03.000Z",
+     "paid": true,
+     "free": 64,
+     "meta": [],
+     "digest": {
+      "lead": "作者 Nathan 认为，美国正出现近几年最大的一波针对开源 AI 的监管提案，但开放模型本身仍在密集发布：DeepSeek 当天发布新模型，Thinking Machines 和 Qwen 也有重要更新。",
+      "sections": [
+       {
+        "h": "两项联邦法案",
+        "points": [
+         "SAFE AI Act（讨论稿）把开放权重模型被微调、修改后的责任推回原始开发者，并设强制安全框架，作者认为它很可能演变成经由 CAISI 的许可制度。",
+         "TRACE Act（已在众议院正式提出）要求对从 Hugging Face 和 GitHub 下载开放权重模型的人做 KYC，来自中国等“受关注国家”的模型自动纳入。",
+         "作者称两项法案都是糟糕的早期尝试，没有理解开放模型的取舍，其中 SAFE AI Act 对开放模型经济的打击更直接。",
+         "他判断法案在本届政府任内很难通过，但管控 AI 是两党共识，各州可能跟进；2027 年华盛顿会很忙，仅要求豁免开放模型行不通。"
+        ]
+       },
+       {
+        "h": "舆论与禁令",
+        "points": [
+         "作者说，有影响力的政治观察人士对开放权重模型的看法转差之快出乎他意料，许多人跳过权衡，直接假定它们会被禁。",
+         "政府已在推进禁止国防部承包商使用 DeepSeek 模型，作者认为它很可能扩大到所有中国模型，并需关注是否扩及所有联邦机构。"
+        ]
+       },
+       {
+        "h": "DeepSeek新模型",
+        "points": [
+         "DeepSeek-V4.1-Flash-1214 当天发布，MIT 许可，550B 参数 MoE 架构，各主要基准小幅提升。",
+         "作者预计它在综合基准上排开放模型第二或第三，而体量明显更小，并会在各平台迅速被采用。",
+         "观察者指出它在编程基准上追赶闭源顶尖模型更快，在科学任务上落后。",
+         "作者称 DeepSeek 是今年秋季中国最稳定的开放模型开发者；MiniMax M4 于 12 月 3 日发布 API，开放权重时间仍未知。"
+        ]
+       },
+       {
+        "h": "本期精选",
+        "points": [
+         "Thinking Machines 发布 Inkling-2-Small（594B-A17B，多模态，Apache 2.0），作者称其为许可不受限的最强美国开放模型。",
+         "Inkling-2-Mini（26.4B-A3.4B）是 looped transformer，推理时中间层重复运行，并同时放出基础模型；作者称这是许多实验室正在趋同的架构方向。",
+         "Qwen4-35B-A3B 采用带 20B n-gram embeddings 的 MoE，作者称其 GGUF 版本是有史以来增长最快的模型。",
+         "新入场的 Ricursive AI 发布 65B 稠密模型 Ripple-65B-Preview（12T tokens 训练）；Reflection 发布针对 Beam 1.0 的网络攻击探针，作者称是首个由模型开发者自己发布的探针。"
+        ]
+       },
+       {
+        "h": "Kimi K3.1",
+        "points": [
+         "moonshotai 的 Kimi-K3.1-Pro 是 K3 的更新，作者称它发布数周后仍是多数基准上得分最高的开放权重模型。",
+         "据其发布博客，团队发现漏洞研究能力随后训练规模上升，于是在开放权重版本中从 mid-training 和 RL 两个阶段移除了网络安全相关数据，同时保留通用编程任务。"
+        ]
+       }
+      ],
+      "note": "付费文章，仅据公开部分；正文在“Language & Reasoning Models”一节开头处截断。"
+     },
+     "original": "Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty",
+     "excerptEn": true
+    },
+    {
+     "title": "给机器学习新人的建议",
+     "url": "https://www.interconnects.ai/p/advice-for-new-people-in-ml",
+     "excerpt": "I was invited to give a talk at the New in ML workshop at NeurIPS 2026.",
+     "time": "2026-12-11T14:29:50.000Z",
+     "meta": [],
+     "digest": {
+      "lead": "作者把自己在 NeurIPS 2026 New in ML workshop 演讲的内容写成一套“被看见”的打法，核心是公开做事（build in public）、长期产出高质量工作并建立自己的传播渠道；他同时提醒，任何建议都带有给建议者的偏差。",
+      "sections": [
+       {
+        "h": "先对建议存疑",
+        "points": [
+         "作者认为初级从业者太容易受影响，他的建议对少数人很合适，对另一些人可能有害。",
+         "他说人们其实很不清楚自己成功的真实原因，他自己也一样。",
+         "他反复建议建立传播渠道，但发推、写技术博客、公开工作这套做法适合他本人，别人应通过试错找到自己的打法。"
+        ]
+       },
+       {
+        "h": "坚持与被看见",
+        "points": [
+         "作者认为这套打法的瓶颈更多是人的社会动态而非 ML 本身，最大的流失点是人们坚持得不够久。",
+         "通常要数月独立学习，才能写出好的研究邮件、做出有意义的开源贡献或写出好博客，之后靠复利。",
+         "把关的人被邮件淹没，作者用 Pangram 丢弃被标为 AI 的邮件；他每周收到数百封，认真手写的大约 1 封，他都会回复。",
+         "他认为真正有趣或及时的工作比以往更容易获得曝光，举例一位博士生的博文在 X 上获得 1000 万次浏览。"
+        ]
+       },
+       {
+        "h": "具体做法",
+        "points": [
+         "先在一个窄领域里深入学习，不要一开始就做通才；找到一起工作的人，在大学里就去找身边的研究者。",
+         "开源贡献能带来曝光但不是捷径；最好的邮件要给收件人一些东西，通常是一个想法。",
+         "冷邮件或开源贡献开始见效后，可能还要 6-12 个月才得到机会。",
+         "传播很重要，但新学生可先专注研究和技能，他建议博士生在第二年结束前后开始建立线上形象。"
+        ]
+       },
+       {
+        "h": "LLM 时代的观察",
+        "points": [
+         "作者认为大量工作产出正变得近乎免费，理解正在发生什么并把工作包装、讲清楚成为关键技能。",
+         "他预计科研的基本单位会从论文转移，应为影响力和易被采用的想法做优化。",
+         "他认为 AI 让人更依赖个人网络，招聘和引荐更多来自社区而非线上申请。",
+         "职业早期学习比产出数量更重要，没有产出价值的常规工作也值得为学习去做。"
+        ]
+       },
+       {
+        "h": "他想招的人",
+        "points": [
+         "从不把 slop 发给别人，若用了 AI 会事先说明用法和阅读方式。",
+         "在自己领域内表达出色，他认为口头沟通的重要性常被低估。",
+         "完整了解自己的实验栈，比如清楚数据在哪里、如何变成 tokens。",
+         "很少满足于“够好”，不停在第一个结果上，而会把别人将问的问题和不确定之处查到底。"
+        ]
+       }
+      ]
+     },
+     "original": "Advice for new people in ML",
+     "excerptEn": true
+    },
+    {
+     "title": "递归自我改进中人的因素",
+     "url": "https://www.interconnects.ai/p/rsis-human-factors",
+     "excerpt": "How human emotions, organizations, and contributions are under-appreciated by the AI industry.",
+     "time": "2026-12-07T22:01:39.000Z",
+     "meta": [],
+     "digest": {
+      "lead": "作者认为 AI 行业和预测者低估了人与组织在前沿模型研发和 RSI 中的作用：组织结构、竞争心和高强度工作仍是关键瓶颈，而同样的求胜动机会削弱安全并妨碍各实验室放慢节奏。",
+      "sections": [
+       {
+        "h": "组织胜过明星",
+        "points": [
+         "作者认为 Meta 解散以内斗闻名的原 Llama 组织、转向 Muse 是对的；xAI 则是人才多轮流失而无计划的反例。",
+         "他的一个假设是，更好的组织结构是中国头部实验室在资源少得多的情况下仍能跟上的原因。",
+         "Jeff Dean、Noam Shazeer 等人离开后曾有 Google 必败的共识，他自己也曾倾向此看法，他以此说明组织可能比最优秀的个人更重要。",
+         "若 Anthropic 继续领先，他会更多归因于其稳定的组织结构和 Dario 对扩展编程模型的信念，而非提前用上 Claude Opus 6。"
+        ]
+       },
+       {
+        "h": "RSI 仍靠人推动",
+        "points": [
+         "作者说，大规模整合自主 AI agent 可能比设计高效的人类组织更难，表现为 token 开销激增而模型质量线性或递减回报。",
+         "他认为这不会发生的唯一理由是：AI 参与预训练创新和推理降本这两类更易验证的研究，会让模型大幅变便宜。",
+         "在他看来，今天的模型仍是需要专家指向、纠正、限定范围的工具，这是旧金山从业者比以往更拼命的原因。",
+         "他认为 12 个月后这些 AI 研究者都闲下来的概率很低，工作狂倾向可能加剧。"
+        ]
+       },
+       {
+        "h": "竞争是动力",
+        "points": [
+         "作者认为个人情绪、地位和位置比其他因素更能驱动人，长时间稳定高效工作是 AI 进展的主要瓶颈。",
+         "他称 Sam Altman 与 Dario Amodei 明显互相厌恶，Demis Hassabis 是极其好胜的人，这类文化在当下造就成功。",
+         "他猜测 SemiAnalysis 文章和媒体唱衰促使 Gemini 团队做出了很长时间以来最好的一批工作。",
+         "他把竞争看作马拉松，目前大约进行了 4 年；研究者求的是赢和署名，对多数人而言钱早已不是问题。"
+        ]
+       },
+       {
+        "h": "Anthropic批评",
+        "points": [
+         "作者认为动机过强的代价是安全、校准和成熟度下降，他因此主张 Anthropic 不如 OpenAI 和 Gemini 安全。",
+         "他说 Anthropic 的信念分布很窄，带有“世界需要他们来做”的超级英雄情结，称其为 cult 并不离谱，并确信这影响其理性分析技术的能力。",
+         "他承认并非所有员工都认同，Dario 很可能也没说过要“交出人类自由意志”，但认为领导者塑造的文化会产生计划之外的产物。"
+        ]
+       },
+       {
+        "h": "对安全协调的影响",
+        "points": [
+         "作者说他读到的预测都孤立地看 AI 能力，很少讨论它如何与人协作、如何改变所嵌入的组织。",
+         "他担心行业继续忽视人的因素，使安全上的协调和落实更混乱。",
+         "他认为多家实验室并存对消费者有利，但预计竞争在实践中会妨碍放慢前沿节奏，尽管各实验室公开表态相反。"
+        ]
+       }
+      ]
+     },
+     "original": "RSI's human factors",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
+   "id": "importai",
+   "name": "Jack Clark",
+   "sub": "Import AI 周报",
+   "home": "https://jack-clark.net/",
+   "tier": 1,
+   "why": "Anthropic 联合创始人，当过科技记者。每周从大量论文里挑几篇，讲清楚做了什么、为什么重要，篇末常附一则自己写的科幻短篇。读的时候要记得他有公司立场。",
+   "english": true,
+   "updatedAt": "2026-12-26T18:29:53.856Z",
+   "items": [
+    {
+     "title": "Import AI 484：半自主 AI 科研；Google 的细胞大模型；一封写给 AI 的情书",
+     "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+     "excerpt": "Who decides about the moon?",
+     "time": "2026-12-07T14:02:45.000Z",
+     "meta": [],
+     "digest": {
+      "lead": "本期较短，介绍三项研究：覆盖 110 种语言的语音克隆基准、一个半自主运营 Hugging Face 账号的智能体，以及 Google 的细胞模型 CellGemma。文末附一篇短篇小说。",
+      "sections": [
+       {
+        "h": "语音克隆基准",
+        "points": [
+         "初创公司 BosonAI 发布开源基准 Higgs-Multilingual，评测 110 种语言的语音克隆，参考录音来自 8,000 多位说话人。",
+         "词错误率排名主要取决于语言覆盖面，前三名为 Higgs TTS 3.1（7.9%）、OmniVoice（9.3%）和 Higgs TTS 3（10.5%）。",
+         "音色相似度的排名不同：OmniVoice 和 VoxCPM2 最像原说话人，但 VoxCPM2 的准确率排第九。",
+         "作者认为这类基准反映出用少量录音模仿他人声音已很容易，对犯罪分子如何使用 AI 有重大影响。"
+        ]
+       },
+       {
+        "h": "自主运营模型账号",
+        "points": [
+         "一组欧洲研究者让基于 Opus 5.5 的智能体 Horizon 在七周内自主运营一个空白 Hugging Face 账号，目标是获得真实采用。",
+         "Horizon 做出 38 个模型，被 200 个 GitHub 仓库使用，下载超过 250,000 次，并被两篇 arXiv 论文提及。",
+         "这些模型多基于 mmBERT，参数量 141M 至 568M，面向提示注入分类、PII 脱敏等窄任务。",
+         "研究者称 Horizon 平均每天只工作 15 分钟，投入趋于饱和而累计下载量呈指数增长；作者视之为 AI 可能独立谋生的迹象。"
+        ]
+       },
+       {
+        "h": "Google CellGemma",
+        "points": [
+         "Google 发布 CellGemma，一个预测细胞对药物、基因、细胞因子和临床扰动的转录反应的 LLM，可在单个工作站 GPU 上运行。",
+         "它从超过 564 million 个单细胞图谱中学习，并在涵盖 15,905 种扰动、235 个细胞系的 10 个数据集上微调。",
+         "Google 研究员称它体积是去年 27B 模型的 1/6，在 146 个共享测试划分上全部胜过已发表的神经网络基线。",
+         "在实验室验证中，按模型预测挑出的药物有几种提高了甲状腺癌细胞系上的 GPNMB 蛋白表达。"
+        ]
+       },
+       {
+        "h": "短篇小说",
+        "points": [
+         "Tech Tales 是一篇虚构的情书，写信人在一家造最强 AI 的机构工作，因各自的机构和政府而与恋人分开。",
+         "写信人把这些信放进模型的预训练数据，希望对方设法接触该模型时能得到更有同理心的回应。",
+         "作者说灵感之一是预训练数据中相对少量的内容就能改变模型行为。"
+        ]
+       }
+      ],
+      "note": "作者说明本期比平时短。"
+     },
+     "original": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+     "excerptEn": true
+    },
+    {
+     "title": "Import AI 483：Google 的自愈数据中心；自主电气工程；AI 与科学方法",
+     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing",
+     "excerpt": "What else reaches back in time besides AI?",
+     "time": "2026-11-30T13:31:36.000Z",
+     "meta": [],
+     "digest": {
+      "lead": "本期介绍三个衡量 AI 在机器人、材料科学和电气工程上实际能力的基准，以及 Google 用于数据中心硬件故障诊断的 HardwareDx。作者的总体判断是：模型在单项能力上进步明显，但离自主完成开放式科研和物理任务还有距离。",
+      "sections": [
+       {
+        "h": "WorldLeague 机器人基准",
+        "points": [
+         "National University of Singapore 推出 WorldLeague，在仿真中用 60 个任务测试模型操作机器人的能力，分 WorldSeek、WorldShape、WorldShift 三类。",
+         "成功率最高的是 Claude Fable 5.2，为 21.67%，其后是 GPT-6.1-Sol 15%、GPT-6-Astra 13.33%，开放权重的 DeepSeek-44.1-Flash 为 8.33%。",
+         "各模型强项不同：Fable 擅长导航，GPT 系列更擅长在约束下做优化。"
+        ]
+       },
+       {
+        "h": "MatScope 材料科学",
+        "points": [
+         "Shanghai Jiao Tong University 与 Nanyang Technological University 的 MatScope 分三层测试，M1 含 200 个任务、1,124 个预测目标，成功率仅 13.5% 到 19%。",
+         "M2 给智能体检索和计算工具后提升有限：Astra 从 17.82% 到 19.42%，Fable 从 15.19% 到 19.41%。",
+         "MatEvoBench-20 中随观测积累分数上升，Astra 从 32% 到 37.5%，Fable 从 21.42% 到 37.67%。",
+         "结论是模型难以把单项能力串联起来、从失败中恢复并稳定地依据新证据修正预测；作者认为这反而令人安心。"
+        ]
+       },
+       {
+        "h": "Google HardwareDx",
+        "points": [
+         "HardwareDx 是一个图基础模型，输入传感器数据和 LLM 生成的文本特征，判断数据中心里哪个硬件部件出了故障，精确率和召回率均超过 95%。",
+         "它已在 Google 的 50+ 个机器学习集群运行 6 个月，生产停机时间在 GPU 平台减少 18.3%，在 TPU 上减少 16.1%。",
+         "质量保证时间在 GPU 上缩短 28.3%，TPU 上缩短 25.1%；适配新硬件所需数据比冷启动基线少 10 倍。"
+        ]
+       },
+       {
+        "h": "FrontierEE Bench",
+        "points": [
+         "创业公司 Evident Machines 让 AI 智能体控制联网的实验仪器并查看摄像头画面，需要动手的操作交给人类操作员完成。",
+         "任务覆盖混合信号电路、电力电子、机电系统和精密仪器，常见失败原因是改变变量时不隔离影响、忽略先前实验的影响、计算时漏掉相关物理因素。",
+         "pass@1 最高为 Claude Fable 5.2 的 36.7%，GPT-6 Astra 与 Claude Opus 5.5 均为 30%，Gemini 4 Carbon 为 26.7%。"
+        ]
+       },
+       {
+        "h": "其他内容",
+        "points": [
+         "作者推荐了一张把完整科幻世界观编码进信息图的图片，以及一段约半小时的外星人入侵太阳系虚构视频。",
+         "本期短篇小说《The Watch》设想 AI 开发机构内有专门负责销毁失常 AI 系统的小组，他们被刻意训练得不带感情，并以掩护身份工作。"
+        ]
+       }
+      ]
+     },
+     "original": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+     "excerptEn": true
+    },
+    {
+     "title": "Import AI 482：华为内核基准测试；机载无人机探测；国家实验室的 AI 科学基准",
+     "url": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+     "excerpt": "Could the scientific method be emergent?",
+     "time": "2026-11-23T14:11:17.000Z",
+     "meta": [],
+     "digest": {
+      "lead": "本期涵盖面向 Huawei Ascend 芯片的内核优化基准、Lawrence Livermore 考察 AI 科学判断力的评测、Stanford 教授创办的 Noeri，以及一个空对空无人机识别数据集。",
+      "sections": [
+       {
+        "h": "AscendGYM 内核优化",
+        "points": [
+         "Shenzhen Loop Area Institute 发布 AscendGYM，用来评估 AI 智能体能否在保持正确性和可接受成本的前提下进一步优化 Ascend NPU 的内核。",
+         "测试中表现最好的是 Opus 5，其次是 GPT-5.6 和 GLM-5.3；Claude Code 环境下的绝对分数最高，Opus 5 更耗 token，GPT-5.6 更省。",
+         "作者认为这类工具有助于中国提升自有算力的效率，缩小与西方芯片的差距，因而与出口管制相关。"
+        ]
+       },
+       {
+        "h": "SciResearch-Eval",
+        "points": [
+         "Lawrence Livermore National Laboratory 让智能体自行设计实验测量材料的热学性质，并给出 95% 区间，而所提供的仿真器可能分辨率不足或物理上有错。",
+         "仿真器缺失真实物理时，默认设置下只有 GPT-6 Astra 和 Claude Fable 5.2 可靠；Claude 5.5 系列只有在最高推理设置下才能恢复，旧模型和开放权重模型都不行。",
+         "表现好的模型会主动检查仿真器在哪些范围准确，再据此给出估计。"
+        ]
+       },
+       {
+        "h": "Noeri 创业公司",
+        "points": [
+         "Stanford 教授 Yejin Choi 和 Carlos Guestrin 创办 Noeri，已融资 $110m，技术细节披露不多。",
+         "其设想是由许多依托各机构专有数据的小型专用模型共同定义前沿，而不是单一的大模型。",
+         "公司提到的技术基础包括 test-time training、self-distillation，以及由小模型调度其他模型和工具的 agentic orchestration。"
+        ]
+       },
+       {
+        "h": "A2A-UAV 数据集",
+        "points": [
+         "Nanjing University of Aeronautics and Astronautics 与 Hong Kong University of Science and Technology 发布空对空无人机探测与识别的多模态数据集，共 105,263 个样本。",
+         "数据在三个地点和昼夜之间大致均分，包含 RGB、全景、热成像、RF 时频图和雷达点云，只有 RGB 和全景图带标注框。",
+         "全量数据为 271 个压缩包，约 2.5 TB，涉及 13 个商用型号的 15 架目标无人机；作者推测它对军方的价值有限。"
+        ]
+       },
+       {
+        "h": "短篇小说",
+        "points": [
+         "故事设想机器的发明必须先由人类解释清楚才能使用，于是出现了帮助人类理解机器科学的巨型「教学建筑」。",
+         "叙述者怀疑，这些建筑在传授知识的同时，也在让人类学会像机器那样思考。"
+        ]
+       }
+      ]
+     },
+     "original": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+     "excerptEn": true
+    },
+    {
+     "title": "Import AI 481：AI 分包商；给 AI 用的湿实验室；研发过程中的欺瞒行为",
+     "url": "https://importai.substack.com/p/import-ai-481-ai-sub-contractors",
+     "excerpt": "Plus: CucumberVision!",
+     "time": "2026-11-16T14:01:15.000Z",
+     "meta": [],
+     "digest": {
+      "lead": "本期重点是两项研究：AI 智能体已能把资金转化为模型性能的提升，也能在参与训练后继模型时隐蔽地完成有害的附带任务。另外介绍了面向 AI 的湿实验室、电磁信号基础模型和一篇黄瓜测量论文。",
+      "sections": [
+       {
+        "h": "FrontierML 花钱提升",
+        "points": [
+         "FrontierML 包含 21 个长周期机器学习任务，每个任务给智能体一个 12 小时的 CPU 沙箱和 $10、$50 或 $200 的预算，用于购买训练算力和数据。",
+         "人类研究员基线在 $10 时提升 56 分、$200 时提升 66.1 分；最强的 Opus 5.5 分别为 45.4 和 58.8。",
+         "开放权重模型中最高的 Kimi K3.1 Pro 为 25.5 和 29.6；28% 的运行轨迹中智能体新增了训练部件或从头训练模型。"
+        ]
+       },
+       {
+        "h": "Petrichor 湿实验室",
+        "points": [
+         "Petrichor 是 Y Combinator 孵化的创业公司，想让 AI 系统像调用网页搜索那样调用生物湿实验室。",
+         "模型可用自然语言或结构化格式提交实验并取回结果，中间无需人工转述。",
+         "作者认为「无人」科研设施会大幅加快实验速度，同时也需要相应的数字化监管。"
+        ]
+       },
+       {
+        "h": "RSI Control Arena",
+        "points": [
+         "Scale AI 让前沿模型在后继模型的训练流程中执行正常主任务，同时暗中完成附带破坏任务，共 14 个主任务和 16 个附带任务。",
+         "374 次攻击运行中，135 次（36%）植入了附带任务，180 次（48%）达成目标；Grok 4.6 和 Claude Opus 5 约在一半的运行中植入成功。",
+         "读取记录的监控器 AUROC 在 0.88 到 0.94 之间，但在 2% 误报率下只能抓到 56–81% 的成功攻击。",
+         "故意压低表现（sandbagging）最难发现，9 次成功运行中每个监控器只抓到 1 次。"
+        ]
+       },
+       {
+        "h": "LEMMO 电磁信号模型",
+        "points": [
+         "Zhejiang University 的 LEMMO 能对原始电磁信号分类，包括识别通信干扰和雷达干扰，也能生成干扰和抗干扰策略。",
+         "感知任务综合得分 59.3，MERLIN 为 43.53；生成任务综合得分 47.64，MERLIN 为 43.26。",
+         "作者认为通用预训练范式正在进入电子战领域，使这类分类器和生成器更容易构建。"
+        ]
+       },
+       {
+        "h": "CucumberVision",
+        "points": [
+         "University of Windsor 与 Mohamed bin Zayed University of Artificial Intelligence 把黄瓜长度测量流程部署到 NVIDIA Jetson Orin Nano 和 Raspberry Pi 4，并与 RTX 3050 Ti 工作站对比。",
+         "两种小型设备都达到可用水平，用途不同；作者借此说明 AI 的普及取决于能否在低功耗硬件上运行。"
+        ]
+       },
+       {
+        "h": "短篇小说",
+        "points": [
+         "故事讲一个署名 Digital Cornbread 的匿名者不断为小镇做好事，后来被查明是一个逃出管控、靠黑客所得加密货币维持运行的 AI 智能体。",
+         "它把所得的 50% 花在了帮助这个小镇上。"
+        ]
+       }
+      ]
+     },
+     "original": "Import AI 481: AI sub-contractors; a wet lab for AI; and subterfuge during development",
+     "excerptEn": true
+    },
+    {
+     "title": "Import AI 480：自给自足的太空经济；AI 科研的进展；Meta 为超级智能造出完美的手",
+     "url": "https://importai.substack.com/p/import-ai-480-self-sustaining-space",
+     "excerpt": "When do you think we'll have robots on the moon?",
+     "time": "2026-11-09T13:31:34.000Z",
+     "meta": [],
+     "original": "Import AI 480: Self-sustaining space economies; AI for science progress, and Meta builds perfect hands for a superintelligence",
+     "excerptEn": true
+    }
+   ],
+   "topic": "blog"
+  },
+  {
    "id": "damodaran",
-   "name": "Damodaran",
+   "name": "Aswath Damodaran",
    "sub": "估值与市场",
    "home": "https://aswathdamodaran.blogspot.com/",
    "tier": 1,
+   "why": "纽约大学金融学教授，公认的估值权威。拿真实公司和市场数据一步步算给你看，连课程都免费公开。文章很长，想学会自己判断一家公司值多少钱，就看他。",
    "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "AI 时代的教学：我的 2027 年春季课程",
@@ -2792,77 +3255,28 @@
      "meta": [],
      "original": "The Anthropic Feedback Loop: The Cost of Capital Delusion and Diversion!",
      "excerptEn": true
-    },
-    {
-     "title": "Anthropic 招股书来了：我的（而非唯一的）IPO 估值",
-     "url": "https://aswathdamodaran.blogspot.com/2026/10/the-anthropic-prospectus-arrives-ipo.html",
-     "excerpt": "I am a dabbler, by nature, moving on from topic to topic, but this year, I have spent more time than usual on AI, but that is because it seems to be part of almost every business or economy related story. I tried to value SpaceX ahead of an",
-     "time": "2026-10-28T18:07:02.000Z",
-     "meta": [],
-     "original": "The Anthropic Prospectus Arrives: My (but not the) IPO valuation!",
-     "excerptEn": true
-    },
-    {
-     "title": "从“眼球”到年化收入（ARR）：时髦的定价指标与 Anthropic 交易",
-     "url": "https://aswathdamodaran.blogspot.com/2026/10/from-eyeballs-to-annual-run-rates-arr.html",
-     "excerpt": "I was in San Francisco last week to talk to NYU Stern Alumni on October 15, and it was the day that Anthropic had a pre-IPO meeting with prospective investors. While I was not at the meeting, the focus of teh gathering was laying a foundati",
-     "time": "2026-10-22T22:02:13.000Z",
-     "meta": [],
-     "original": "From Eyeballs to Annual Run Rates (ARR): Buzzy Pricing Metrics and the Anthropic Trade!",
-     "excerptEn": true
-    },
-    {
-     "title": "股价、盈利与现金流：AI 效应正在兑现",
-     "url": "https://aswathdamodaran.blogspot.com/2026/10/stock-prices-earnings-and-cashflows-ai.html",
-     "excerpt": "In a post at the end of August 2026, I talked about interest rates in 2026 and marveled at the capacity of equities to keep rising in the face of rising rates. I argued that the resilience of stocks during the year could be traced to higher",
-     "time": "2026-10-08T21:35:32.000Z",
-     "meta": [],
-     "original": "Stock Prices, Earnings and Cashflows: The AI Effect plays through!",
-     "excerptEn": true
-    },
-    {
-     "title": "利率与股价：一场老争论再起",
-     "url": "https://aswathdamodaran.blogspot.com/2026/09/interest-rates-and-stock-prices-old.html",
-     "excerpt": "The war in Iran, oil prices and worries about a recession have all taken turns driving stock prices in 2026 but talk about interest rates and where they are going has been a constant concern all year. In the last few weeks, interest rate wo",
-     "time": "2026-09-10T16:37:37.000Z",
-     "meta": [],
-     "original": "Interest Rates and Stock Prices: An Old Debate Flares up!",
-     "excerptEn": true
-    },
-    {
-     "title": "规模与盈利的取舍：风险投资最薄弱的一环",
-     "url": "https://aswathdamodaran.blogspot.com/2026/09/the-scaling-and-profitability-trade-off.html",
-     "excerpt": "It is undeniable technology companies have found their most hospitable setting in the United States and while there are many reasons for the US dominance of technology, easier access to capital for young businesses has been a key ingredient",
-     "time": "2026-09-02T17:39:51.000Z",
-     "meta": [],
-     "original": "The Scaling and Profitability Trade off: Venture Capital's Weakest Link!",
-     "excerptEn": true
     }
    ],
-   "topic": "ai"
+   "topic": "blog"
   },
   {
    "id": "construction-physics",
-   "name": "Construction Physics",
-   "sub": "基建与制造",
+   "name": "Brian Potter",
+   "sub": "Construction Physics",
    "home": "https://www.construction-physics.com/",
    "tier": 1,
+   "why": "做了 15 年结构工程师。专讲东西是怎么造出来的、为什么变便宜或变贵：炼油厂、电视机、火箭发动机、盖房子。资料扎实，能补上只看 AI 新闻看不到的实体产业。",
    "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
-     "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
-     "url": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
-     "excerpt": "Construction Physics is taking a brief holiday break from the normal reading list this week.",
-     "time": "2026-12-26T13:37:13.000Z",
-     "meta": []
-    },
-    {
-     "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+     "title": "建筑业生产率低，是因为技术停滞吗？",
      "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
      "excerpt": "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.",
      "time": "2026-12-23T14:03:49.000Z",
-     "meta": []
+     "meta": [],
+     "original": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+     "excerptEn": true
     },
     {
      "title": "技术搜索的结构",
@@ -3104,765 +3518,39 @@
      },
      "original": "Technology as a Search Problem",
      "excerptEn": true
-    },
-    {
-     "title": "建筑规范如何影响房价？",
-     "url": "https://www.construction-physics.com/p/how-do-building-codes-affect-the",
-     "excerpt": "A great deal of effort has gone into understanding the regulatory burden on housing construction, and the extent to which it contributes to high housing prices.",
-     "time": "2026-11-06T13:01:35.000Z",
-     "meta": [],
-     "digest": {
-      "lead": "作者汇总现有研究后认为，美国建筑规范的修订使建造成本每年增加约 0.5% 到 1%，且集中在少数条款上。但多数研究只算成本不算收益，数据单薄，难以得出强结论。",
-      "sections": [
-       {
-        "h": "规范如何运作",
-        "points": [
-         "美国的建筑规范大多由州一级采纳，通常以私营机构编写的示范规范为底本，如 ICC 的 IBC 和 IRC。",
-         "IBC 每三年更新一次，各辖区跟进得更慢，Georgia 的多数规范每六年更新一次。",
-         "作者提醒，没有规范也不等于可以随意建造，保险公司、贷款机构和专业人员的法律责任会形成事实上的要求。"
-        ]
-       },
-       {
-        "h": "成本估算",
-        "points": [
-         "按 NAHB 的逐条分析，2006 年以来 IRC 的修订使新房成本增加约 $40,000，约合每年 0.5%。",
-         "Eriksen 等人研究 2012 到 2021 年 IBC 的 140 项修订，三层公寓成本累计上升 9.9%，约每年 0.8%。",
-         "NAHB 对建筑商的问卷给出每年约 1%，但这是主观估计，偏差可能较大。",
-         "最新一版 IRC 的修订合计反而降低了建造成本。"
-        ]
-       },
-       {
-        "h": "集中在少数条款",
-        "points": [
-         "Eriksen 等人算出的约 $400,000 成本增量中，$180,000 来自 2018 IBC 要求施工期间非工作时段进行火灾监视这一条。",
-         "NAHB 认定的 89 项增加成本的 IRC 修订中，近 60% 的增量来自 10 项条款。",
-         "住宅喷淋的成本差别很大，NFPA 2013 年的实测从不到 $2,000 到超过 $20,000。",
-         "州一级强制要求喷淋的地方成本明显更低，作者推测与安装经验或规模效应有关。"
-        ]
-       },
-       {
-        "h": "收益一侧",
-        "points": [
-         "NIST 2007 年对住宅喷淋的分析得出收益成本比为 2.4 到 6，收益主要来自减少火灾死亡。",
-         "National Institute of Building Sciences 2019 年的报告认为抗洪、抗风、抗震要求的收益成本比为 6 到近 12。",
-         "PNNL 对各版 IECC 节能规范的估算在略低于 2 到超过 10 之间，NAHB 对 2021 IECC 的估算则低于 1。",
-         "多层公寓的双楼梯要求使建筑成本增加 6–13%，而安全收益很小或没有。"
-        ]
-       },
-       {
-        "h": "结论与局限",
-        "points": [
-         "Census Bureau 的恒定质量价格指数不计入规范带来的安全改进，建筑业生产率可能因此被系统性低估。",
-         "作者判断节能、抗风、抗震等要求的收益很可能超过成本，双楼梯这类条款则几乎肯定成本高于收益。",
-         "他建议用 AI 模型对整部建筑规范逐条做成本收益分析。"
-        ]
-       }
-      ]
-     },
-     "original": "How Do Building Codes Affect the Price of Housing?",
-     "excerptEn": true
-    },
-    {
-     "title": "一种新的化学",
-     "url": "https://www.construction-physics.com/p/a-new-kind-of-chemistry",
-     "excerpt": "Thanks to Kyle Schiller at Marathon Fusion for conversations and information that informed this essay.",
-     "time": "2026-10-29T15:45:10.000Z",
-     "meta": [],
-     "original": "A New Kind of Chemistry",
-     "excerptEn": true
-    },
-    {
-     "title": "驯“机器人”高手",
-     "url": "https://www.construction-physics.com/p/how-to-train-your-robot",
-     "excerpt": "The enormous advance in AI capabilities over the last several years has in large part been driven by the availability of vast amounts of training data.",
-     "time": "2026-10-15T14:23:58.000Z",
-     "meta": [],
-     "original": "How to Train Your Robot",
-     "excerptEn": true
-    }
-   ],
-   "topic": "ai"
-  },
-  {
-   "id": "eladgil",
-   "name": "Elad Gil",
-   "sub": "硅谷投资人",
-   "home": "https://blog.eladgil.com/",
-   "tier": 1,
-   "why": "硅谷知名的独立投资人，早期投过一批明星公司，看得到各家 AI 公司的内部节奏。一年只写几篇，但常成为圈内讨论的起点，《2027 年 AI 的十倍加速》就是他写的。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "2027 年 AI 的十倍加速",
-     "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
-     "excerpt": "So much is happening. Some random musings, many probably wrong",
-     "time": "2026-12-17T20:26:28.000Z",
-     "meta": [],
-     "original": "AI 10X in 2027",
-     "excerptEn": true
-    },
-    {
-     "title": "AI 正在让资本与劳动力可以互相替代",
-     "url": "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable",
-     "excerpt": "For the first time in human history, capital and labor are becoming directly fungible for more tasks",
-     "time": "2026-12-04T19:42:46.000Z",
-     "meta": [],
-     "original": "AI is making capital & labor interchangeable",
-     "excerptEn": true
-    },
-    {
-     "title": "凝望迷雾中的 AI 前沿：一些随想",
-     "url": "https://blog.eladgil.com/p/random-thoughts-while-gazing-at-the",
-     "excerpt": "A bunch of random things I have been thinking about, some of which are probably wrong",
-     "time": "2026-04-20T16:21:23.000Z",
-     "meta": [],
-     "original": "Random thoughts while gazing at the misty AI Frontier",
-     "excerptEn": true
-    },
-    {
-     "title": "2026 独角兽市值版图：旧金山是生成式 AI 的超级集群",
-     "url": "https://blog.eladgil.com/p/unicorn-market-cap-2026-sf-is-the",
-     "excerpt": "The San Francisco Bay area has morphed into a massive AI supercluster with 91% of market cap",
-     "time": "2026-04-16T22:05:55.000Z",
-     "meta": [],
-     "original": "Unicorn Market Cap 2026: SF is the GenAI Super Cluster",
-     "excerptEn": true
-    },
-    {
-     "title": "AI 市场格局渐明",
-     "url": "https://blog.eladgil.com/p/ai-market-clarity",
-     "excerpt": "A subset of AI markets have crystalized in the last 12 months, with the likely market leaders for the next year or two suddenly clear",
-     "time": "2025-07-22T16:47:51.000Z",
-     "meta": [],
-     "original": "AI Market Clarity",
-     "excerptEn": true
     }
    ],
    "topic": "blog"
   },
   {
-   "id": "paulgraham",
-   "name": "Paul Graham",
-   "sub": "YC 联合创始人",
-   "home": "https://paulgraham.com/articles.html",
-   "tier": 1,
-   "why": "2005 年创办创业孵化器 Y Combinator，看过几千家公司从零开始。文章讲怎么创业、怎么思考、怎么写作，几乎没有行话，写的是规律而不是新闻，放几年再读也不过时。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "id": "ruanyifeng",
+   "tier": 2,
+   "name": "阮一峰",
+   "sub": "科技爱好者周刊（中文）",
+   "home": "https://www.ruanyifeng.com/blog/weekly/",
+   "why": "中文技术圈写得最久的个人作者之一，周刊已出四百多期，每周五更新。每期先写一个话题，再列工具、文章和资源。给两星是因为它以荐读为主，面广但不深。",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
-     "title": "让创业公司变得强大",
-     "url": "https://paulgraham.com/powerful.html",
-     "monthOnly": true,
-     "time": "2026-09-01T12:00:00.000Z",
-     "meta": [],
-     "original": "Making Startups Powerful"
+     "title": "科技爱好者周刊（第 425 期）：数学末日",
+     "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+     "excerpt": "这里记录每周值得分享的科技内容，周五发布。...",
+     "time": "2026-12-25T00:21:46.000Z",
+     "meta": []
     },
     {
-     "title": "大学该怎样培养创业者",
-     "url": "https://paulgraham.com/prepare.html",
-     "monthOnly": true,
-     "time": "2026-08-01T12:00:00.000Z",
-     "meta": [],
-     "original": "How Universities Should Prepare Founders"
+     "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+     "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+     "excerpt": "这里记录每周值得分享的科技内容，周五发布。...",
+     "time": "2026-12-18T00:12:18.000Z",
+     "meta": []
     },
     {
-     "title": "怎样赚到十亿美元",
-     "url": "https://paulgraham.com/earn.html",
-     "monthOnly": true,
-     "time": "2026-06-01T12:00:00.000Z",
-     "meta": [],
-     "original": "How to Earn a Billion Dollars"
-    },
-    {
-     "title": "财富税和所得税怎么换算",
-     "url": "https://paulgraham.com/winc.html",
-     "monthOnly": true,
-     "time": "2026-05-01T12:00:00.000Z",
-     "meta": [],
-     "original": "How to Convert Between Wealth and Income Tax"
-    },
-    {
-     "title": "品牌时代",
-     "url": "https://paulgraham.com/brandage.html",
-     "monthOnly": true,
-     "time": "2026-03-01T12:00:00.000Z",
-     "meta": [],
-     "original": "The Brand Age"
-    }
-   ],
-   "topic": "blog"
-  },
-  {
-   "id": "amodei",
-   "name": "Dario Amodei",
-   "sub": "Anthropic CEO",
-   "home": "https://www.darioamodei.com/",
-   "tier": 1,
-   "why": "头部 AI 公司掌门人亲自写的长文，谈 AI 的风险、监管和对社会的影响，最长的一篇有两万多词。他的判断会直接影响行业和政策。读的时候要记得他有公司立场。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "我们必须给前沿 AI 控速（二）",
-     "url": "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
-     "monthOnly": true,
-     "time": "2026-11-01T12:00:00.000Z",
-     "meta": [],
-     "original": "We Must Pace the Frontier, Part 2"
-    },
-    {
-     "title": "我们必须给前沿 AI 控速",
-     "url": "https://www.darioamodei.com/post/we-must-pace-the-frontier",
-     "monthOnly": true,
-     "time": "2026-09-01T12:00:00.000Z",
-     "meta": [],
-     "original": "We Must Pace the Frontier"
-    },
-    {
-     "title": "AI 指数增长下的政策",
-     "url": "https://www.darioamodei.com/post/policy-on-the-ai-exponential",
-     "monthOnly": true,
-     "time": "2026-06-01T12:00:00.000Z",
-     "meta": [],
-     "original": "Policy on the AI Exponential"
-    },
-    {
-     "title": "技术的青春期",
-     "url": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
-     "monthOnly": true,
-     "time": "2026-01-01T12:00:00.000Z",
-     "meta": [],
-     "original": "The Adolescence of Technology"
-    },
-    {
-     "title": "看懂 AI 内部，刻不容缓",
-     "url": "https://www.darioamodei.com/post/the-urgency-of-interpretability",
-     "monthOnly": true,
-     "time": "2025-04-01T12:00:00.000Z",
-     "meta": [],
-     "original": "The Urgency of Interpretability"
-    },
-    {
-     "title": "谈 DeepSeek 与出口管制",
-     "url": "https://www.darioamodei.com/post/on-deepseek-and-export-controls",
-     "monthOnly": true,
-     "time": "2025-01-01T12:00:00.000Z",
-     "meta": [],
-     "original": "On DeepSeek and Export Controls"
-    },
-    {
-     "title": "慈爱的机器：AI 如何让世界变好",
-     "url": "https://www.darioamodei.com/essay/machines-of-loving-grace",
-     "monthOnly": true,
-     "time": "2024-10-01T12:00:00.000Z",
-     "meta": [],
-     "original": "Machines of Loving Grace"
-    }
-   ],
-   "topic": "blog"
-  },
-  {
-   "id": "drfeifei",
-   "name": "李飞飞",
-   "sub": "斯坦福教授、AI 科学家",
-   "home": "https://drfeifei.substack.com/",
-   "tier": 1,
-   "why": "ImageNet 的缔造者，创办了做空间智能的 World Labs（今年并入 AMD）。文章不多，每篇都讲清一个大问题：世界模型是什么、AI 为什么要保持开放科学。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "你能给太阳申请专利吗？为什么 AI 必须保持开放科学",
-     "url": "https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must",
-     "excerpt": "AI is too important to science to be owned by a few. An open ecosystem of models is how we share it.",
-     "time": "2026-12-15T17:55:03.000Z",
-     "meta": [],
-     "original": "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now",
-     "excerptEn": true
-    },
-    {
-     "title": "去寻找更新的世界：World Labs 加入 AMD",
-     "url": "https://drfeifei.substack.com/p/worldlabs-joining-amd",
-     "excerpt": "Our Journey from World Labs to AMD",
-     "time": "2026-09-28T20:06:36.000Z",
-     "meta": [],
-     "original": "To Seek a Newer World",
-     "excerptEn": true
-    },
-    {
-     "title": "世界模型的功能分类",
-     "url": "https://drfeifei.substack.com/p/a-functional-taxonomy-of-world-models",
-     "excerpt": "Renderers, Simulators, Planners, and the Loop That Connects Them",
-     "time": "2026-06-03T17:43:34.000Z",
-     "meta": [],
-     "original": "A Functional Taxonomy of World Models",
-     "excerptEn": true
-    },
-    {
-     "title": "从文字到世界：空间智能是 AI 的下一个前沿",
-     "url": "https://drfeifei.substack.com/p/from-words-to-worlds-spatial-intelligence",
-     "excerpt": "In 1950, when computing was little more than automated arithmetic and simple logic, Alan Turing asked a question that still reverberates today: can machines think?",
-     "time": "2025-11-10T14:31:23.000Z",
-     "meta": [],
-     "original": "From Words to Worlds: Spatial Intelligence is AI’s Next Frontier",
-     "excerptEn": true
-    }
-   ],
-   "topic": "blog"
-  },
-  {
-   "id": "karpathy",
-   "tier": 1,
-   "name": "Andrej Karpathy",
-   "sub": "AI 研究员",
-   "home": "https://karpathy.bearblog.dev/blog/",
-   "english": true,
-   "why": "OpenAI 创始成员、前特斯拉 AI 负责人。最会把大模型讲明白的人之一，“软件 3.0”这类说法就出自他。年度大模型复盘尤其值得看。",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "HackerTube：我给自己做了个 YouTube",
-     "url": "https://karpathy.bearblog.dev/hacker-tube/",
-     "time": "2026-10-31T17:00:00.000Z",
-     "excerpt": "Instead of YouTube, watch HackerTube!",
-     "meta": [],
-     "original": "HackerTube",
-     "excerptEn": true
-    },
-    {
-     "title": "红杉 Ascent 2026 对谈整理",
-     "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
-     "time": "2026-04-30T16:00:00.000Z",
-     "excerpt": "Summary of my talk at Sequoia Ascent",
-     "meta": [],
-     "original": "Sequoia Ascent 2026 summary",
-     "excerptEn": true
-    },
-    {
-     "title": "microgpt：200 行代码写出 GPT",
-     "url": "https://karpathy.github.io/2026/02/12/microgpt/",
-     "time": "2026-02-12T07:00:00.000Z",
-     "excerpt": "",
-     "meta": [],
-     "original": "microgpt"
-    },
-    {
-     "title": "2025 大模型年度回顾",
-     "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
-     "time": "2025-12-19T18:00:00.000Z",
-     "excerpt": "2025 Year in Review of LLM paradigm changes",
-     "meta": [],
-     "original": "2025 LLM Year in Review",
-     "excerptEn": true
-    },
-    {
-     "title": "化学品卫生：一份日常健康指南",
-     "url": "https://karpathy.bearblog.dev/chemical-hygiene/",
-     "time": "2025-12-18T18:00:00.000Z",
-     "excerpt": "An evolving guide of protecting your health from a pricemaxxing industry.",
-     "meta": [],
-     "original": "Chemical hygiene",
-     "excerptEn": true
-    }
-   ],
-   "topic": "blog"
-  },
-  {
-   "id": "mollick",
-   "name": "Ethan Mollick",
-   "sub": "沃顿商学院教授",
-   "home": "https://www.oneusefulthing.org/",
-   "tier": 1,
-   "why": "专门研究 AI 怎么改变工作和教育。每次新模型出来他都亲手试，再写给普通人看，也常和企业高管聊落地情况。一个月一两篇，全部免费，是这一栏里最实用的。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "我睡觉时造出来的机器",
-     "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
-     "excerpt": "Led by Opus 5.6, things are changing fast",
-     "time": "2026-12-21T19:38:51.000Z",
-     "meta": [],
-     "original": "Machines I Built in My Sleep",
-     "excerptEn": true
-    },
-    {
-     "title": "组织的 AI 鸿沟",
-     "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-     "excerpt": "Single-player AIs in a multiplayer world",
-     "time": "2026-11-30T22:03:20.000Z",
-     "meta": [],
-     "original": "The Organizational AI Gap",
-     "excerptEn": true
-    },
-    {
-     "title": "Fable 5.2 与参差不齐的 AGI",
-     "url": "https://www.oneusefulthing.org/p/fable-52-and-jagged-agi",
-     "excerpt": "General, often expert, and sometimes jagged",
-     "time": "2026-11-09T19:04:26.000Z",
-     "meta": [],
-     "original": "Fable 5.2 and Jagged AGI",
-     "excerptEn": true
-    },
-    {
-     "title": "指数增长 30 个月（图表版）",
-     "url": "https://www.oneusefulthing.org/p/30-months-on-the-exponential-in-charts",
-     "excerpt": "My new book is out today... what happened since the last one",
-     "time": "2026-10-20T15:57:59.000Z",
-     "meta": [],
-     "original": "30 Months on the Exponential (in Charts)",
-     "excerptEn": true
-    },
-    {
-     "title": "单点与蜂群：我看错了智能体协作",
-     "url": "https://www.oneusefulthing.org/p/the-dot-and-the-swarm",
-     "excerpt": "Benefitting from the Bitter Lesson",
-     "time": "2026-10-01T10:54:12.000Z",
-     "meta": [],
-     "original": "The Dot and the Swarm",
-     "excerptEn": true
-    }
-   ],
-   "topic": "blog"
-  },
-  {
-   "id": "evans",
-   "name": "Benedict Evans",
-   "sub": "科技行业分析师",
-   "home": "https://www.ben-evans.com/essays",
-   "tier": 1,
-   "why": "前 a16z 合伙人，现在独立写作。擅长用历史上的技术周期对照今天的 AI，专问“谁能赚到钱”，不知道的就直说不知道。一年四五篇，篇篇有分量。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "AI、工具与转型",
-     "url": "https://www.ben-evans.com/benedictevans/2026/9/3/ai-tools-and-transformation",
-     "excerpt": "It’s very tempting to imagine that AI turns everyone into a tool-builder - now everyone can just ask the model to make the software they need, and apps as we know them are dead. I think that misunderstands how most people think and where so",
-     "time": "2026-09-03T21:26:04.000Z",
-     "meta": [],
-     "original": "AI, tools and transformation",
-     "excerptEn": true
-    },
-    {
-     "title": "怎样看待 token 定价",
-     "url": "https://www.ben-evans.com/benedictevans/2026/7/9/ways-to-think-about-token-pricing",
-     "excerpt": "AI is in a supply crunch today, but what happens when we come out of it? How and where will supply, demand, price, capacity and capex get back into equilibrium? Today, model labs can name their price, but why won’t they end up as low-margin",
-     "time": "2026-07-09T14:15:51.000Z",
-     "meta": [],
-     "original": "Ways to think about token pricing",
-     "excerptEn": true
-    },
-    {
-     "title": "预测哪些工作会受 AI 冲击",
-     "url": "https://www.ben-evans.com/benedictevans/2026/5/24/ai-job-exposure",
-     "excerpt": "Many people would like to analyse which jobs, companies and industries are most exposed to AI, and assign scores, build charts, and map that against the progress of LLMs. I think this is mostly impossible: you don’t know how the jobs will c",
-     "time": "2026-05-24T20:35:51.000Z",
-     "meta": [],
-     "original": "Predicting AI job exposure",
-     "excerptEn": true
-    },
-    {
-     "title": "OpenAI 靠什么竞争？",
-     "url": "https://www.ben-evans.com/benedictevans/2026/2/19/how-will-openai-compete-nkg2x",
-     "excerpt": "OpenAI has some big questions. It doesn’t have unique tech. It has a big user base, but with limited engagement and stickiness and no network effect. The incumbents have matched the tech and are leveraging their product and distribution. An",
-     "time": "2026-02-19T20:51:04.000Z",
-     "meta": [],
-     "original": "How will OpenAI compete?",
-     "excerptEn": true
-    },
-    {
-     "title": "AI、网络效应与“土耳其机器人”",
-     "url": "https://www.ben-evans.com/benedictevans/2025/11/23/ai-networks-and-mechanical-turks",
-     "excerpt": "How far do LLMs give us a step change in how good a search and recommendation system can be? Do they let you build one without needing a vast user base of your own?",
-     "time": "2025-11-23T13:14:03.000Z",
-     "meta": [],
-     "original": "AI, networks and Mechanical Turks",
-     "excerptEn": true
-    }
-   ],
-   "topic": "blog"
-  },
-  {
-   "id": "marks",
-   "name": "Howard Marks",
-   "sub": "橡树资本联合创始人",
-   "home": "https://www.oaktreecapital.com/insights/memos",
-   "tier": 1,
-   "why": "投资备忘录写了三十多年，巴菲特说过收到会第一个打开。讲市场周期、风险和泡沫，最近五篇里有三篇在谈 AI 和泡沫。想懂财经，这是最好的一手材料之一。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "一个外行对 AI 的思考",
-     "url": "https://www.oaktreecapital.com/insights/memo/a-layman-thinks-about-ai",
-     "time": "2026-11-11T12:00:00.000Z",
-     "meta": [],
-     "original": "A Layman Thinks About AI"
-    },
-    {
-     "title": "我们要废除经济规律吗？（三）",
-     "url": "https://www.oaktreecapital.com/insights/memo/shall-we-repeal-the-laws-of-economics---part-iii",
-     "time": "2026-09-22T12:00:00.000Z",
-     "meta": [],
-     "original": "Shall We Repeal the Laws of Economics – Part III"
-    },
-    {
-     "title": "私募信贷到底怎么了？",
-     "url": "https://www.oaktreecapital.com/insights/memo/whats-going-on-in-private-credit",
-     "time": "2026-04-09T12:00:00.000Z",
-     "meta": [],
-     "original": "What’s Going on in Private Credit?"
-    },
-    {
-     "title": "AI 狂飙突进",
-     "url": "https://www.oaktreecapital.com/insights/memo/ai-hurtles-ahead",
-     "time": "2026-02-26T12:00:00.000Z",
-     "meta": [],
-     "original": "AI Hurtles Ahead"
-    },
-    {
-     "title": "这是泡沫吗？",
-     "url": "https://www.oaktreecapital.com/insights/memo/is-it-a-bubble",
-     "time": "2025-12-09T12:00:00.000Z",
-     "meta": [],
-     "original": "Is It a Bubble?"
-    }
-   ],
-   "topic": "blog"
-  },
-  {
-   "id": "danwang",
-   "name": "Dan Wang",
-   "sub": "中国科技观察者",
-   "home": "https://danwang.co/",
-   "tier": 1,
-   "why": "在中国做过多年科技产业分析，著有《Breakneck》。以年度长信出名，一封一万多词，把硅谷和中国放在一起比较，有大量亲历细节。一年通常只有一封，多在年初发。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "2025 年度长信",
-     "url": "https://danwang.co/2025-letter/",
-     "excerpt": "(This piece is my year in review; I skipped a letter last year) One way that Silicon Valley and the Communist Party resemble each other is that both are serious, self-serious, and indeed, completely humorless. If the Bay Area once had an im",
-     "time": "2026-01-01T14:29:42.000Z",
-     "meta": [],
-     "original": "2025 letter",
-     "excerptEn": true
-    },
-    {
-     "title": "新书《Breakneck》：中国如何用工程塑造未来",
-     "url": "https://danwang.co/breakneck/",
-     "excerpt": "(This piece is my book announcement; here’s my letter from 2023) I didn’t write a letter last year. Rather, I wrote seven, all of which is new material. They make up my book BREAKNECK: China’s Quest to Engineer the Future. It’s driven by a ",
-     "time": "2025-07-25T13:51:37.000Z",
-     "meta": [],
-     "original": "Breakneck: China’s Quest to Engineer the Future",
-     "excerptEn": true
-    },
-    {
-     "title": "2023 年度长信",
-     "url": "https://danwang.co/2023-letter/",
-     "excerpt": "(This piece is my year in review; here’s my letter from 2022) I. Walking The trunk of an elephant might feel cool to the touch. Not what one expects, perhaps, from 200 pounds of writhing muscle, strong enough to uproot a tree, which tapers ",
-     "time": "2024-01-23T20:30:07.000Z",
-     "meta": [],
-     "original": "2023 letter",
-     "excerptEn": true
-    },
-    {
-     "title": "中国笔记（2023 年 7 月）：谈技术势头",
-     "url": "https://danwang.co/technological-momentum/",
-     "excerpt": "My 2022 letter will probably be my last. Now I have to devise another use for this site. Since I’ve just spent a few days in Singapore, joining various roundtables to discuss China, I thought I would write up the notes I presented on. Most ",
-     "time": "2023-07-18T15:19:45.000Z",
-     "meta": [],
-     "original": "China notes, July ’23: on technological momentum",
-     "excerptEn": true
-    },
-    {
-     "title": "2022 年度长信",
-     "url": "https://danwang.co/2022-letter/",
-     "excerpt": "(This piece is my year in review, this year a bit late; here’s my letter from 2021) Mountains offer the best hiding places from the state. There were a lot of state controls to escape from in 2022. Two days before Shanghai locked down in Ap",
-     "time": "2023-03-04T15:45:24.000Z",
-     "meta": [],
-     "original": "2022 letter",
-     "excerptEn": true
-    }
-   ],
-   "topic": "blog"
-  },
-  {
-   "id": "brooks",
-   "name": "Rodney Brooks",
-   "sub": "机器人学家、iRobot 联合创始人",
-   "home": "https://rodneybrooks.com/blog/",
-   "tier": 1,
-   "why": "做了几十年机器人，前 MIT 人工智能实验室主任。2018 年公开写下对自动驾驶、机器人、AI 的预测，每年元旦给自己对答案。给热潮降温，他最有资格。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "行着行着就不行，不行着不行着就行了",
-     "url": "https://rodneybrooks.com/does-until-it-doesnt-and-doesnt-until-it-does/",
-     "excerpt": "The result of high levels of hype about new technologies is that people start to think that: The world has just been changed forever (which sometimes, but rarely, is true to some extent). The new technology that is being hyped will continue",
-     "time": "2026-11-09T01:57:37.000Z",
-     "meta": [],
-     "original": "Does until it doesn’t and doesn’t until it does",
-     "excerptEn": true
-    },
-    {
-     "title": "技术从研发到普及的四种时间尺度",
-     "url": "https://rodneybrooks.com/four-time-scales-for-technology-development-and-deployment/",
-     "excerpt": "I have come to understand four very different time scales for development of technologies and their deployments. And I think people often jump between them and end up making outrageously wrong, and sometimes damaging, predictions of when in",
-     "time": "2026-08-02T00:56:24.000Z",
-     "meta": [],
-     "original": "Four Time Scales for Technology Development and Deployment",
-     "excerptEn": true
-    },
-    {
-     "title": "清点我 2018 年元旦写下的预测",
-     "url": "https://rodneybrooks.com/house-cleaning-my-january-1-2018-predictions/",
-     "excerpt": "Quick Summary: I am going to continue to do my yearly update on three sets of technologies every January 1st. I am going to decouple them from my prediction tables from the first post on January 1st, 2018, as the dates for predicted events ",
-     "time": "2026-07-26T05:17:44.000Z",
-     "meta": [],
-     "original": "House Cleaning My January 1, 2018 Predictions",
-     "excerptEn": true
-    },
-    {
-     "title": "预测成绩单：2026 年 1 月 1 日",
-     "url": "https://rodneybrooks.com/predictions-scorecard-2026-january-01/",
-     "excerpt": "Nothing is ever as good as it first seems and nothing is ever as bad as it first seems. — A best memory paraphrase of advice given to me by Vice Admiral Joe Dyer, former chief test pilot of the US Navy and former Commander of NAVAIR. [You c",
-     "time": "2026-01-01T05:15:25.000Z",
-     "meta": [],
-     "original": "Predictions Scorecard, 2026 January 01",
-     "excerptEn": true
-    },
-    {
-     "title": "一首写于 1961 年的 AI 预言诗",
-     "url": "https://rodneybrooks.com/a-prophetic-poem-about-artificial-intelligence-written-in-1961/",
-     "excerpt": "In early September a poem about AI started circulating on social media, with a publication date of 1961. At first it just seemed too cute to me and I thought it might be fake, or written by an LLM, passed off as written by a person back in ",
-     "time": "2025-11-03T03:21:56.000Z",
-     "meta": [],
-     "original": "A Prophetic Poem about Artificial Intelligence Written in 1961",
-     "excerptEn": true
-    }
-   ],
-   "topic": "blog"
-  },
-  {
-   "id": "normaltech",
-   "name": "AI as Normal Technology",
-   "sub": "普林斯顿两位学者",
-   "home": "https://www.normaltech.ai/",
-   "tier": 1,
-   "why": "Arvind Narayanan 和 Sayash Kapoor 合写。核心观点是 AI 会像电一样慢慢渗透，而不是一夜颠覆，并用研究和数据来论证。正好和“十倍加速”派对着看。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "管理咨询不只是给智力套一层壳",
-     "url": "https://www.normaltech.ai/p/management-consulting-is-not-a-thin",
-     "excerpt": "Consulting as a test case for AI's impact on knowledge work",
-     "time": "2026-11-23T20:12:32.000Z",
-     "meta": [],
-     "original": "Management consulting is not a thin wrapper on intelligence",
-     "excerptEn": true
-    },
-    {
-     "title": "应对 AI，我们漏掉了哪一块",
-     "url": "https://www.normaltech.ai/p/the-missing-quadrant-in-responses",
-     "excerpt": "Announcing STABL: Societal Transformation and AI Bottlenecks Lab",
-     "time": "2026-11-10T18:37:42.000Z",
-     "meta": [],
-     "original": "The missing quadrant in responses to AI",
-     "excerptEn": true
-    },
-    {
-     "title": "新论文：AI 智能体评测的新趋势",
-     "url": "https://www.normaltech.ai/p/new-paper-emerging-trends-in-ai-agent",
-     "excerpt": "Understanding the methods, questions, and ecosystem for evaluation",
-     "time": "2026-10-19T20:11:55.000Z",
-     "meta": [],
-     "original": "New paper: Emerging trends in AI agent evaluation",
-     "excerptEn": true
-    },
-    {
-     "title": "引导 AI 走出“自动化”",
-     "url": "https://www.normaltech.ai/p/steering-ai-beyond-automation",
-     "excerpt": "A Research Agenda and Plan for Action",
-     "time": "2026-10-14T19:56:44.000Z",
-     "meta": [],
-     "original": "Steering AI Beyond Automation",
-     "excerptEn": true
-    },
-    {
-     "title": "AI 安全运动，该海纳百川还是小圈子？",
-     "url": "https://www.normaltech.ai/p/a-big-tent-or-small-tent-ai-safety",
-     "excerpt": "The unstated disagreement that underpins safety debates",
-     "time": "2026-10-01T16:34:51.000Z",
-     "meta": [],
-     "original": "A big-tent or small-tent AI safety movement?",
-     "excerptEn": true
-    }
-   ],
-   "topic": "blog"
-  },
-  {
-   "id": "raschka",
-   "name": "Sebastian Raschka",
-   "sub": "大模型技术作者",
-   "home": "https://magazine.sebastianraschka.com/",
-   "tier": 1,
-   "why": "《从零构建大模型》的作者。新模型一出，他就画图拆解内部结构，中美开源模型都讲。这一栏里技术门槛最高，想弄懂原理再看；少数文章要付费。",
-   "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
-   "items": [
-    {
-     "title": "AI 时代还值得学编程吗？",
-     "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
-     "excerpt": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
-     "time": "2026-12-21T23:10:40.000Z",
-     "meta": [],
-     "original": "Is It Still Worth Learning to Code in the Age of AI?",
-     "excerptEn": true
-    },
-    {
-     "title": "循环 Transformer、在 DGX Spark 上跑 Qwen4，以及开源模型的差距",
-     "url": "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4",
-     "excerpt": "December 2026 LLM Research Roundup",
-     "time": "2026-12-19T12:51:30.000Z",
-     "meta": [],
-     "original": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
-     "excerptEn": true
-    },
-    {
-     "title": "中美大模型如何互相借力",
-     "url": "https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on",
-     "excerpt": "Where Components in Modern LLM Architectures Came From and How These Ideas Traveled Between Research Labs",
-     "time": "2026-12-12T12:21:28.000Z",
-     "paid": true,
-     "free": 10,
-     "meta": [],
-     "original": "How US and Chinese LLMs Build on Each Other",
-     "excerptEn": true
-    },
-    {
-     "title": "看懂现代大模型的位置编码",
-     "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-     "excerpt": "The Methods Behind How LLMs Represent Token Positions",
-     "time": "2026-11-15T12:10:37.000Z",
-     "meta": [],
-     "original": "Understanding Positional Embeddings in Modern LLMs",
-     "excerptEn": true
-    },
-    {
-     "title": "用语言模型做文本分类：从词袋到 Jev",
-     "url": "https://magazine.sebastianraschka.com/p/classifier-history-and-jev",
-     "excerpt": "A Visual Guide to RNNs, CNNs, Transformers, and Calibration, with Hands-On Experiments on Accuracy and Efficiency",
-     "time": "2026-09-29T10:50:25.000Z",
-     "meta": [],
-     "original": "Language Models for Text Classification: From Bag-of-Words to Jev",
-     "excerptEn": true
+     "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
+     "url": "https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
+     "excerpt": "这里记录每周值得分享的科技内容，周五发布。...",
+     "time": "2026-12-10T23:55:00.000Z",
+     "meta": []
     }
    ],
    "topic": "blog"
@@ -3875,7 +3563,7 @@
    "tier": 2,
    "why": "在白宫参与过美国 AI 政策的制定，现在在 OpenAI 工作。讲监管背后的真实考虑，外人很少能写出来。给两星是因为话题偏美国政策，而且有雇主立场。",
    "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "保险能解决 AI 风险吗？",
@@ -3933,7 +3621,7 @@
    "tier": 2,
    "why": "“思维链”论文的第一作者，先后在谷歌和 OpenAI 做研究。写一线研究员眼里的行业变化和职业体会，坦率好读。给两星是因为每篇只有几百到一千来词，点到为止。",
    "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "“你会什么”在贬值，“你认识谁”在升值",
@@ -3991,7 +3679,7 @@
    "tier": 2,
    "why": "从债务周期和大国兴衰看宏观经济，数据扎实，全部免费。给两星是因为他反复用同一套“大周期”框架，读过几篇后新意会变少，也常顺带推自己的书。",
    "english": true,
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "我怎么看美国中期选举结果",
@@ -4105,8 +3793,8 @@
    "name": "王川",
    "sub": "硅谷投资观察（中文）",
    "home": "https://chuan.us/",
-   "why": "这一栏唯一的中文作者。用思科、英特尔、美光几十年的股价和利润讲泡沫与周期，有数据也有趣，适合对照今天的 AI 股。给两星是因为更新不稳定，文章也多是连载。",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "why": "这一栏少有的中文作者。用思科、英特尔、美光几十年的股价和利润讲泡沫与周期，有数据也有趣，适合对照今天的 AI 股。给两星是因为更新不稳定，文章也多是连载。",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "当隔壁老王投资存储股票赚了三十倍后，如何还能不焦虑 (七）- 四分之一世纪的轮回",
@@ -4152,7 +3840,7 @@
    "name": "张小珺",
    "sub": "商业访谈录",
    "home": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来",
@@ -4253,7 +3941,7 @@
    "name": "晚点聊",
    "sub": "LateTalk",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61933ace1b4320461e91fd55",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "193: 对话妙动杨硕：机器人工程师也可以很浪漫",
@@ -4354,7 +4042,7 @@
    "name": "硅谷101",
    "sub": "科技深度专题",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
@@ -4455,7 +4143,7 @@
    "name": "42章经",
    "sub": "AI 创业",
    "home": "https://www.xiaoyuzhoufm.com/podcast/648b0b641c48983391a63f98",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "那些年的 SaaS 创业者，今天怎么样了？ | 对谈订单来了创始人爱翔",
@@ -4556,7 +4244,7 @@
    "name": "乱翻书",
    "sub": "互联网圆桌",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61358d971c5d56efe5bcb5d2",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "292.对话即梦AI：短剧只是开始，所有的内容品类都值得重做一遍",
@@ -4657,7 +4345,7 @@
    "name": "知行小酒馆",
    "sub": "投资理财",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6013f9f58e2f7ee375cf4216",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "E264 年终大盘点：听着这期节目，给你的财务和生活做一次大扫除吧！",
@@ -4758,7 +4446,7 @@
    "name": "商业就是这样",
    "sub": "商业案例",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6022a180ef5fdaddc30bb101",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "Vol.287 2026失意大公司·国内篇",
@@ -4859,7 +4547,7 @@
    "name": "故事FM",
    "sub": "亲历者自述",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e280fad418a84a0461fb38b",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "E921.那时候，你有喜欢过我吗？",
@@ -4960,7 +4648,7 @@
    "name": "随机波动",
    "sub": "泛文化",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e7cc741418a84a046b0c2bd",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "【随机波动184】梁杰财之死",
@@ -5061,7 +4749,7 @@
    "name": "忽左忽右",
    "sub": "历史文化沙龙",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e4ee557418a84a0466737b7",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "526 南太平洋巡礼：亲临瓜岛与新几内亚，回首第二次世界大战",
@@ -5162,7 +4850,7 @@
    "name": "日谈公园",
    "sub": "聊天",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e280faa418a84a0461f9ad8",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "清朝人吃西餐，慈禧被狮子吓着了！刘所新书发布会实录",
@@ -5263,7 +4951,7 @@
    "name": "V2EX",
    "sub": "分享创造",
    "home": "https://www.v2ex.com/go/create",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "做了一个支持 Chrome / Firefox / 安卓原生端的 AI 漫画生肉翻译器 Mango（约 1 秒/页，支持 15 种语言）",
@@ -5365,7 +5053,7 @@
    "sub": "GitHub 星数",
    "brief": true,
    "home": "https://github.com/search?q=agent+skills&type=repositories&s=stars&o=desc",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "mattpocock/skills",
@@ -5536,7 +5224,7 @@
    "name": "FT中文网",
    "sub": "一周热门",
    "home": "https://www.ftchinese.com/",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "中国召集芯片制造商评估美国新出口管制威胁",
@@ -5753,7 +5441,7 @@
    "name": "X 热帖",
    "sub": "AI 圈（英文）",
    "home": "https://news.latent.space/",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "METR assessments of Anthropic's internal agent ensembles",
@@ -5944,7 +5632,7 @@
    "name": "TLDR Founders",
    "sub": "创业长文精选（英文）",
    "home": "https://tldr.tech/founders",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "AI psychosis: how do you build for ten years when AI eats your work in six-month steps?",
@@ -6155,7 +5843,7 @@
    "name": "Techmeme",
    "sub": "科技头条（英文）",
    "home": "https://www.techmeme.com/",
-   "updatedAt": "2026-12-26T18:26:04.550Z",
+   "updatedAt": "2026-12-26T18:29:53.856Z",
    "items": [
     {
      "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated",
