@@ -291,6 +291,22 @@ const SOURCES = [
         .map((i) => ({ title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date) }));
     },
   },
+  {
+    // Techmeme's editors pick the tech stories being talked about, essays first posted on X
+    // among them. Headlines stay in English: there are far too many a day to translate by hand.
+    id: 'techmeme', tier: 2, name: 'Techmeme', sub: '科技头条（英文）', home: 'https://www.techmeme.com/',
+    async fetch() {
+      return feedItems(await getText('https://www.techmeme.com/feed.xml')).slice(0, 15).map((i) => {
+        // "Headline (Author/Outlet)"; the description repeats both and then gives the opening lines.
+        const [, title, by] = i.title.match(/^([\s\S]*)\s\(([^()]*)\)$/) ?? [null, i.title, ''];
+        return {
+          title, url: i.link, time: iso(i.date),
+          excerpt: (i.description.split(/\s—\s/)[1] ?? '').slice(0, 240),
+          meta: by ? [by.replace('/', ' · ')] : [],
+        };
+      });
+    },
+  },
   englishFeed('semianalysis', 'SemiAnalysis', '半导体与算力', 'https://newsletter.semianalysis.com/', 'https://newsletter.semianalysis.com/feed',
     { substack: 'newsletter.semianalysis.com' }),
   englishFeed('dwarkesh', 'Dwarkesh', '长访谈', 'https://www.dwarkesh.com/', 'https://www.dwarkesh.com/feed', { substack: 'www.dwarkesh.com' }),
@@ -346,7 +362,7 @@ const TOPIC = {
   gushifm: 'podcast', suijibodong: 'podcast', huzuohuyou: 'podcast', ritan: 'podcast',
   v2ex: 'share', skills: 'share',
   // On trial.
-  ftchinese: 'other', nsd: 'other',
+  ftchinese: 'other', nsd: 'other', techmeme: 'other',
 };
 const position = (id) => { const i = Object.keys(TOPIC).indexOf(id); return i < 0 ? Infinity : i; };
 sources.sort((a, b) => position(a.id) - position(b.id));
