@@ -5,6 +5,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { FIRSTHAND, ruleKind } from './item-kind.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const OUT = resolve(HERE, '../site/data/hot.json');
@@ -140,6 +141,7 @@ const podcast = (id, tier, name, sub, pid) => ({
     const page = JSON.parse(html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/)[1]);
     return page.props.pageProps.podcast.episodes.slice(0, 10).map((e) => ({
       title: clean(e.title), url: `https://www.xiaoyuzhoufm.com/episode/${e.eid}`, excerpt: clean(e.description).slice(0, 240),
+      guests: (clean(e.description).match(/(?:嘉宾|话题成员)\s*[】\-|｜:：\]]+\s*(.{4,90})/) ?? [])[1],
       meta: [`${Math.round(e.duration / 60)} 分钟`], time: iso(e.pubDate),
     }));
   },
@@ -546,16 +548,6 @@ for (const src of sources) src.topic = TOPIC[src.id] ?? 'life';
 // The bloggers' introductions (who they are, career, why follow them), written by hand.
 const authors = await readJsonFile(resolve(HERE, 'authors.json'));
 for (const src of sources) if (authors[src.id]) src.about = authors[src.id];
-// Where a source's information comes from, judged by most of its recent items, and why.
-// First-hand: 亲历 (own experience), 采访 (own reporting), 实测 (own tests or data).
-// Second-hand: 分析 (own judgement on public facts), 转述 (retelling), 汇总 (a list of links).
-const FIRSTHAND = { 亲历: true, 采访: true, 实测: true, 分析: false, 转述: false, 汇总: false };
-const origins = await readJsonFile(resolve(HERE, 'origins.json'));
-for (const src of sources) {
-  const origin = origins[src.id];
-  if (origin && origin.kind in FIRSTHAND) src.origin = { ...origin, firsthand: FIRSTHAND[origin.kind] };
-  else console.warn(`WARN: ${src.id} is not marked first-hand or second-hand in origins.json`);
-}
 
 // ---- Chinese titles for the English feeds ----
 // Translated by hand: translations/titles.json maps an English title to its Chinese
@@ -609,6 +601,24 @@ async function translate() {
   console.log(`translation: ${missing} titles still in English`);
 }
 await translate();
+
+// ---- First-hand or second-hand, article by article (see item-kind.mjs) ----
+// origins.json: each source's usual kind, and a note on where its information comes from.
+const origins = await readJsonFile(resolve(HERE, 'origins.json'));
+const judged = await readJsonFile(resolve(HERE, 'item-origins.json'));
+let byRule = 0;
+for (const src of sources) {
+  const { kind, note } = origins[src.id] ?? {};
+  if (!(kind in FIRSTHAND)) console.warn(`WARN: ${src.id} has no usual kind in origins.json`);
+  src.originNote = note;
+  for (const it of src.items) {
+    it.kind = judged[it.url] ?? ruleKind(src.id, it, kind in FIRSTHAND ? kind : '分析');
+    it.firsthand = FIRSTHAND[it.kind] || undefined;
+    it.auto = !judged[it.url] || undefined; // nobody has read it; the page says so
+    if (it.auto) byRule++;
+  }
+}
+console.log(`first-hand: ${sources.flatMap((s) => s.items).filter((it) => it.firsthand).length} articles; ${byRule} judged by rule`);
 await mkdir(dirname(OUT), { recursive: true });
 await writeFile(OUT, JSON.stringify({ updatedAt: now, sources }, null, 1) + '\n');
 console.log(`wrote ${sources.reduce((n, s) => n + s.items.length, 0)} items to ${OUT}`);

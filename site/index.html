@@ -118,6 +118,7 @@
   .tier[aria-pressed="true"] .stars, .source-head .stars { color: var(--accent); }
   .source-head .stars { font-size: 12px; letter-spacing: 1px; margin-left: 8px; font-family: var(--sans); font-weight: 400; }
   .source-head .origin { display: inline-block; font-family: var(--sans); font-size: 11px; font-weight: 400; line-height: 1.5; padding: 0 5px; margin-left: 8px; border: 1px solid var(--line); border-radius: 4px; color: var(--ink-3); white-space: nowrap; vertical-align: 2px; }
+  .meta .kind.first { color: var(--accent); }
   .source-head .origin.first { color: var(--accent); border-color: currentColor; }
   .origin-note { margin: 0; padding: 12px 0; font-size: 14px; line-height: 1.75; color: var(--ink-2); border-bottom: 1px solid var(--line); }
   .origin-note b { margin-right: 8px; color: var(--ink); }
@@ -348,6 +349,7 @@
           (!compact || brief) && it.excerpt && !it.digest && excerptOf(it),
           el('div', { class: 'meta' },
             it.isNew && el('span', { class: 'tag' }, '新'),
+            kindTag(it),
             paidTag(it),
             (it.meta || []).map((m) => el('span', {}, m)),
             it.time && when(it))),
@@ -363,7 +365,14 @@
     return liveAgo(src.updatedAt, '此来源 {}更新', { class: 'aged', title: '这个来源最近几次没抓到，显示的是上次抓到的内容' });
   }
 
-  const originLabel = ({ firsthand, kind }) => `${firsthand ? '一手' : '二手'} · ${kind}`;
+  // Each article is marked first-hand or second-hand. `auto` means a rule decided and
+  // nobody has read it yet, which the label says, because rules get some wrong.
+  function kindTag(it) {
+    if (!it.kind) return null;
+    return el('span', { class: 'kind' + (it.firsthand ? ' first' : ''), title: it.auto ? '由规则自动判断，可能有错' : '人工判断' },
+      `${it.firsthand ? '一手' : '二手'} · ${it.kind}${it.auto ? '（自动）' : ''}`);
+  }
+  const firsthandCount = (src) => src.items.filter((it) => it.firsthand).length;
 
   // Who a blogger is, their career, and why they are worth following.
   function aboutBlock({ who, career, why }) {
@@ -380,10 +389,10 @@
     return el('section', { class: 'source' + (compact ? ' compact' : '') },
       el('div', { class: 'source-head' },
         el('h2', {}, src.name, el('small', {}, src.sub), el('span', { class: 'stars', title: TIER_HINT[src.tier] }, STARS[src.tier]),
-          src.origin && el('span', { class: 'origin' + (src.origin.firsthand ? ' first' : ''), title: src.origin.note }, originLabel(src.origin)),
+          el('span', { class: 'origin' + (src.firsthand ? ' first' : ''), title: src.originNote }, `一手 ${src.firsthand}/${src.total}`),
           sourceAge(src)),
         !compact && el('a', { href: src.home, target: '_blank', rel: 'noopener noreferrer' }, '去原站 ↗')),
-      !compact && src.origin && el('p', { class: 'origin-note' }, el('b', {}, originLabel(src.origin)), src.origin.note),
+      !compact && src.originNote && el('p', { class: 'origin-note' }, el('b', {}, `${src.total} 篇里 ${src.firsthand} 篇一手`), src.originNote),
       !compact && src.about && aboutBlock(src.about),
       items.length
         ? el('ol', { class: 'list' }, items.map((it, i) => row(it, i, read, compact, src.brief)))
@@ -410,7 +419,12 @@
     // stays open, and a topic left with nothing says so instead of going blank.
     const hash = readHash();
     const order = (s) => TOPICS.findIndex(([id]) => id === s.topic);
-    const shown = data.sources.filter((s) => tiers.includes(s.tier) && (!firsthandOnly || s.origin?.firsthand)).sort((a, b) => order(a) - order(b));
+    // 只看一手 works on articles: each source keeps its first-hand ones, and a source
+    // with none left disappears.
+    const shown = data.sources.filter((s) => tiers.includes(s.tier))
+      .map((s) => ({ ...s, total: s.items.length, firsthand: firsthandCount(s), items: firsthandOnly ? s.items.filter((it) => it.firsthand) : s.items }))
+      .filter((s) => !firsthandOnly || s.items.length)
+      .sort((a, b) => order(a) - order(b));
     const current = shown.find((s) => s.id === hash);
     const hiddenSource = !current && data.sources.find((s) => s.id === hash);
     const topic = current ? current.topic
@@ -442,9 +456,9 @@
               onclick: () => toggleTier(t),
             }, el('span', { class: 'stars' }, STARS[t]), `${TIER[t]} ${data.sources.filter((s) => s.tier === t).length}`)),
             el('button', {
-              class: 'tier firsthand', 'aria-pressed': String(firsthandOnly), title: '只显示一手来源：亲历、采访、实测',
+              class: 'tier firsthand', 'aria-pressed': String(firsthandOnly), title: '只显示一手文章：亲历、采访、实测',
               onclick: () => setFirsthandOnly(!firsthandOnly),
-            }, `只看一手 ${data.sources.filter((s) => s.origin?.firsthand).length}`)))),
+            }, `只看一手 ${data.sources.filter((s) => tiers.includes(s.tier)).reduce((n, s) => n + firsthandCount(s), 0)} 篇`)))),
       el('nav', { class: 'tabs' },
         el('div', { class: 'wrap topics' },
           el('button', { class: 'topic', 'aria-current': String(!topic), onclick: go('') }, '全部'),
@@ -460,7 +474,7 @@
         // Which build is running and how the page was opened: link handling depends on
         // both, so this line is what to quote when a link misbehaves.
         el('div', { class: 'foot' },
-          el('p', {}, '一手：信息从这里诞生，包括亲历、采访、实测。二手：事实来自别处，包括分析、转述、汇总。按每个来源最近多数内容归类。'),
+          el('p', {}, '一手：信息从这里诞生，包括亲历、采访、实测。二手：事实来自别处，包括分析、转述、汇总。每篇单独判断，标“自动”的由规则判断，还没有人看过，可能有错。'),
           el('p', {}, `版本 ${BUILD} · ${STANDALONE ? '主屏幕应用' : '浏览器'} · ${IS_PHONE ? '手机' : '平板或电脑'}`))));
     app.querySelector('.tab[aria-current="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
     const pills = app.querySelector('.pills');
