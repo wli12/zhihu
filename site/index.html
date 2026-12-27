@@ -114,6 +114,7 @@
   }
   .tier .stars { color: var(--ink-3); margin-right: 5px; letter-spacing: 1px; }
   .tier[aria-pressed="true"] { color: var(--ink); border-color: var(--ink-2); background: var(--surface); }
+  .tier.firsthand[aria-pressed="true"] { color: var(--bg); background: var(--accent); border-color: var(--accent); }
   .tier[aria-pressed="true"] .stars, .source-head .stars { color: var(--accent); }
   .source-head .stars { font-size: 12px; letter-spacing: 1px; margin-left: 8px; font-family: var(--sans); font-weight: 400; }
   .source-head .origin { display: inline-block; font-family: var(--sans); font-size: 11px; font-weight: 400; line-height: 1.5; padding: 0 5px; margin-left: 8px; border: 1px solid var(--line); border-radius: 4px; color: var(--ink-3); white-space: nowrap; vertical-align: 2px; }
@@ -177,7 +178,7 @@
   const TIER = { 1: '深度', 2: '有料', 3: '消遣' };
   const STARS = { 1: '★★★', 2: '★★', 3: '★' };
   const TIER_HINT = {
-    1: '三星：功底很深的一手研究、调查和长访谈',
+    1: '三星：功底很深的研究、调查、分析和长访谈',
     2: '二星：有信息量、做得认真',
     3: '一星：以消遣为主',
   };
@@ -191,6 +192,15 @@
     if (!next.length) return; // at least one level stays on
     tiers = next;
     try { localStorage.setItem(TIERS_KEY, JSON.stringify(tiers)); } catch {}
+    render();
+  }
+  // "只看一手": hides second-hand sources, on top of the depth filter. Off by default.
+  const FIRSTHAND_KEY = 'hot-firsthand-v1';
+  let firsthandOnly = false;
+  try { firsthandOnly = localStorage.getItem(FIRSTHAND_KEY) === '1'; } catch {}
+  function setFirsthandOnly(on) {
+    firsthandOnly = on;
+    try { localStorage.setItem(FIRSTHAND_KEY, on ? '1' : '0'); } catch {}
     render();
   }
   let data = null;
@@ -389,18 +399,18 @@
   function readHash() {
     try { return decodeURIComponent(location.hash.slice(1)); } catch { return ''; }
   }
-  function showAllTiers() {
+  function clearFilters() {
     tiers = [1, 2, 3];
     try { localStorage.setItem(TIERS_KEY, JSON.stringify(tiers)); } catch {}
-    render();
+    setFirsthandOnly(false);
   }
 
   function render() {
-    // A source whose depth level is switched off disappears from the lists. Its topic
+    // A source that the filters switch off disappears from the lists. Its topic
     // stays open, and a topic left with nothing says so instead of going blank.
     const hash = readHash();
     const order = (s) => TOPICS.findIndex(([id]) => id === s.topic);
-    const shown = data.sources.filter((s) => tiers.includes(s.tier)).sort((a, b) => order(a) - order(b));
+    const shown = data.sources.filter((s) => tiers.includes(s.tier) && (!firsthandOnly || s.origin?.firsthand)).sort((a, b) => order(a) - order(b));
     const current = shown.find((s) => s.id === hash);
     const hiddenSource = !current && data.sources.find((s) => s.id === hash);
     const topic = current ? current.topic
@@ -416,8 +426,8 @@
     const go = (to) => () => { location.hash = to; };
     document.title = current ? `${current.name} · 热榜速读` : '热榜速读';
     const nothing = el('div', { class: 'state empty-topic' },
-      el('p', {}, topic ? '这个话题在当前星级下没有内容。' : '当前星级下没有内容。'),
-      el('button', { onclick: showAllTiers }, '显示全部星级'));
+      el('p', {}, topic ? '这个话题在当前筛选下没有内容。' : '当前筛选下没有内容。'),
+      el('button', { onclick: clearFilters }, '显示全部来源'));
     app.replaceChildren(
       el('div', { class: 'wrap' },
         el('header', { class: 'masthead' },
@@ -430,7 +440,11 @@
             el('button', {
               class: 'tier', 'aria-pressed': String(tiers.includes(t)), title: TIER_HINT[t],
               onclick: () => toggleTier(t),
-            }, el('span', { class: 'stars' }, STARS[t]), `${TIER[t]} ${data.sources.filter((s) => s.tier === t).length}`))))),
+            }, el('span', { class: 'stars' }, STARS[t]), `${TIER[t]} ${data.sources.filter((s) => s.tier === t).length}`)),
+            el('button', {
+              class: 'tier firsthand', 'aria-pressed': String(firsthandOnly), title: '只显示一手来源：亲历、采访、实测',
+              onclick: () => setFirsthandOnly(!firsthandOnly),
+            }, `只看一手 ${data.sources.filter((s) => s.origin?.firsthand).length}`)))),
       el('nav', { class: 'tabs' },
         el('div', { class: 'wrap topics' },
           el('button', { class: 'topic', 'aria-current': String(!topic), onclick: go('') }, '全部'),
