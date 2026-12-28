@@ -375,11 +375,12 @@
   const firsthandCount = (src) => src.items.filter((it) => it.firsthand).length;
 
   // Who a blogger is, their career, and why they are worth following.
-  function aboutBlock({ who, career, why }) {
-    return el('dl', { class: 'about' },
-      el('dt', {}, '是谁'), el('dd', {}, who),
-      el('dt', {}, '履历'), el('dd', {}, el('ul', {}, career.map((line) => el('li', {}, line)))),
-      el('dt', {}, '为什么关注'), el('dd', {}, why));
+  const aboutBlock = ({ who, career, why }) => factsBlock([['是谁', who], ['履历', career], ['为什么关注', why]]);
+  // Rows of [heading, text or list of points].
+  function factsBlock(rows) {
+    return el('dl', { class: 'about' }, rows.map(([head, body]) => [
+      el('dt', {}, head),
+      el('dd', {}, Array.isArray(body) ? el('ul', {}, body.map((line) => el('li', {}, line))) : body)]));
   }
 
   function section(src, read, compact) {
@@ -394,6 +395,7 @@
         !compact && el('a', { href: src.home, target: '_blank', rel: 'noopener noreferrer' }, '去原站 ↗')),
       !compact && src.originNote && el('p', { class: 'origin-note' }, el('b', {}, `${src.total} 篇里 ${src.firsthand} 篇一手`), src.originNote),
       !compact && src.about && aboutBlock(src.about),
+      !compact && src.guide && factsBlock(src.guide),
       items.length
         ? el('ol', { class: 'list' }, items.map((it, i) => row(it, i, read, compact, src.brief)))
         : el('p', { class: 'empty' }, '这个来源暂时没取到。'),

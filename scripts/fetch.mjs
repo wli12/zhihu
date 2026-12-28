@@ -148,6 +148,13 @@ const podcast = (id, tier, name, sub, pid) => ({
 });
 
 // tier is the depth rating shown as a filter on the page: 1 深度 (★★★), 2 有料 (★★), 3 消遣 (★).
+// Recent issues of the AINews newsletter, newest first, as raw feed items. Two sources read it.
+const AINEWS_HOME = 'https://news.latent.space/';
+let aiNewsIssues;
+const aiNews = () => aiNewsIssues ??= getText('https://www.latent.space/feed').then((xml) =>
+  [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1])
+    .filter((b) => /<title>[^<]*(?:<!\[CDATA\[)?\s*\[AINews\]/.test(b) && b.includes('AI Twitter Recap')));
+
 const SOURCES = [
   {
     id: 'zhihu', tier: 3, name: '知乎', sub: '热榜', home: 'https://www.zhihu.com/hot',
@@ -382,11 +389,10 @@ const SOURCES = [
   {
     // The posts on X that the AI world is discussing. X itself cannot be read without paying;
     // the AINews newsletter (now part of Latent Space) reads it daily and links every post.
-    id: 'xposts', tier: 2, name: 'X 热帖', sub: 'AI 圈（英文）', home: 'https://news.latent.space/',
+    // Its order is by theme, not by popularity; xtop below is the popularity ranking.
+    id: 'xposts', tier: 2, name: 'X 精选', sub: 'AI 圈（英文）', home: AINEWS_HOME,
     async fetch() {
-      const xml = await getText('https://www.latent.space/feed');
-      const issues = [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1])
-        .filter((b) => /<title>[^<]*(?:<!\[CDATA\[)?\s*\[AINews\]/.test(b) && b.includes('AI Twitter Recap')).slice(0, 2);
+      const issues = (await aiNews()).slice(0, 2);
       const seen = new Set();
       return issues.flatMap((body) => {
         const time = iso(body.match(/<pubDate>(.*?)<\/pubDate>/)?.[1]);
@@ -412,6 +418,33 @@ const SOURCES = [
           }];
         }).slice(0, 10);
       });
+    },
+  },
+  {
+    // AINews's own "Top tweets (by engagement)", about eight an issue, with its numbers.
+    // Some issues have no such list. The number is written in several ways:
+    // "@who (~46,535): text", "~44.7K — @who: text", "who: text — 86.6K".
+    id: 'xtop', tier: 2, name: 'X 热度榜', sub: 'AI 圈互动量最高（英文）', home: AINEWS_HOME,
+    async fetch() {
+      const NUMBER = String.raw`~?\s*(\d[\d,.]*)\s*([KM]?)`;
+      const FORMS = [String.raw`^${NUMBER}\s*[—–-]`, String.raw`^@\w+\s*\(${NUMBER}\)`, String.raw`[—–-]\s*${NUMBER}\s*$`].map((f) => new RegExp(f, 'i'));
+      const lists = (await aiNews()).map((body) => {
+        const recap = body.slice(body.indexOf('AI Twitter Recap')).split('AI Reddit Recap')[0];
+        const at = recap.search(/Top tweets \(by engagement\)/i);
+        if (at < 0) return [];
+        const time = iso(body.match(/<pubDate>(.*?)<\/pubDate>/)?.[1]);
+        return [...recap.slice(at).matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)].flatMap(([, li]) => {
+          const post = li.match(/https:\/\/(?:x|twitter)\.com\/(\w+)\/status\/\d+/);
+          const text = htmlToText(li).replace(/\s+/g, ' ').trim();
+          const form = FORMS.find((f) => f.test(text));
+          if (!post || !form) return [];
+          const [, digits, unit] = text.match(form);
+          const count = Math.round(Number(digits.replace(/,/g, '')) * ({ K: 1e3, M: 1e6 }[unit.toUpperCase()] ?? 1));
+          const title = text.replace(form, ' ').trim().replace(/^@\w+\s*[:：]?\s*/, '').replace(/\s+/g, ' ');
+          return title && count ? [{ title, url: post[0], time, count, meta: [`互动 ${count >= 1e4 ? `${+(count / 1e4).toFixed(1)} 万` : count}`, `@${post[1]}`] }] : [];
+        });
+      }).filter((list) => list.length).slice(0, 2);
+      return lists.flat().sort((a, b) => b.count - a.count).map(({ count, ...it }) => it);
     },
   },
   {
@@ -513,7 +546,7 @@ const TOPIC = {
   gushifm: 'podcast', suijibodong: 'podcast', huzuohuyou: 'podcast', ritan: 'podcast',
   v2ex: 'share', skills: 'share',
   // On trial.
-  xposts: 'other', 'tldr-founders': 'other', techmeme: 'other',
+  xposts: 'other', xtop: 'other', 'tldr-founders': 'other', techmeme: 'other',
 };
 const position = (id) => { const i = Object.keys(TOPIC).indexOf(id); return i < 0 ? Infinity : i; };
 sources.sort((a, b) => position(a.id) - position(b.id));
@@ -521,6 +554,9 @@ for (const src of sources) src.topic = TOPIC[src.id] ?? 'life';
 // The bloggers' introductions (who they are, career, why follow them), written by hand.
 const authors = await readJsonFile(resolve(HERE, 'authors.json'));
 for (const src of sources) if (authors[src.id]) src.about = authors[src.id];
+// Where a list comes from and how it is ordered, for sources whose name does not say it.
+const guides = await readJsonFile(resolve(HERE, 'guides.json'));
+for (const src of sources) if (guides[src.id]) src.guide = guides[src.id];
 
 // ---- Chinese titles for the English feeds ----
 // Translated by hand: translations/titles.json maps an English title to its Chinese

@@ -28,8 +28,13 @@ const guest = (it) => {
 
 // Accounts that run their own benchmarks, and accounts that mostly pass on other people's news.
 const X_TESTERS = /^(artificialanlys|arena|lmarena_ai|semianalysis_|metr_evals|epochairesearch|valsai|scale_ai)$/i;
-const X_RELAYS = /^(kimmonismus|testingcatalog|_akhaliq|rohanpaul_ai|theturingpost|dair_ai|omarsar0|scaling01|resilientcyber|therundownai|polymarket)$/i;
+const X_RELAYS = /^(kimmonismus|testingcatalog|_akhaliq|rohanpaul_ai|theturingpost|dair_ai|omarsar0|scaling01|resilientcyber|therundownai|polymarket|kalshi)$/i;
 const REPORTERS = /(^|\.)(ft|wsj|bloomberg|nytimes|reuters|theinformation|washingtonpost|theguardian|wired|404media|restofworld|businessinsider|cnbc|politico|axios|theatlantic|newyorker|economist|fortune|forbes|apnews|bbc|thecut|scmp|nikkei|theverge|propublica|semafor|technologyreview)\.(com|co|org|uk|co\.uk)$/;
+
+const xPost = (it) => {
+  const who = (it.url.match(/x\.com\/([^/]+)\//) ?? [])[1] ?? '';
+  return X_TESTERS.test(who) ? '实测' : X_RELAYS.test(who) && '转述';
+};
 
 const RULES = {
   guokr: [title(/^\s*[\p{Script=Han}]{2,4}\s*[｜|]/u, '亲历')],
@@ -54,10 +59,7 @@ const RULES = {
   huzuohuyou: [title(/亲临|亲历|采风|游记|往事|漫谈旅行/, '亲历')],
   ritan: [title(/指南|地理|历史|帝王|帝国|王朝|十六国|悲歌|灾难|补课|漫威|电影|新书/, '分析')],
   skills: [title(/awesome/i, '汇总')],
-  xposts: [(it) => {
-    const who = (it.url.match(/x\.com\/([^/]+)\//) ?? [])[1] ?? '';
-    return X_TESTERS.test(who) ? '实测' : X_RELAYS.test(who) && '转述';
-  }],
+  xposts: [xPost], xtop: [xPost],
   'tldr-founders': [
     title(/census|survey|benchmark report|state of|\bstudy\b|our data|\bi (looked at|analy[sz]ed|tested|tracked)|we (looked at|analy[sz]ed|tested|tracked)/i, '实测'),
     // Companies that publish numbers from their own platform.
