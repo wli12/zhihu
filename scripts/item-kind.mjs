@@ -38,7 +38,6 @@ const RULES = {
   semianalysis: [title(/\bwar\b|congress|export control|policy|election|backlash|bipartisan|roundup|recap|\bwrap\b|monday|jensen/i, '分析')],
   dwarkesh: [title(/ [–—-] \w|debate|touring/i, '采访'), excerpt(/watch now|listen now|touring|^["“]/i, '采访'), title(/benchmark/i, '实测')],
   chinatalk: [title(/wartalk|interview|\bwith [A-Z]\w+ [A-Z]/, '采访'), excerpt(/^[A-Z][\w.]+ [A-Z]\w+ on /, '采访')],
-  ftchinese: [excerpt(/^[^，。：:]{2,16}[：:]/, '分析'), title(/意味着什么|吗[？?]?\s*$|为什么|为何|如何|盘点|赢家|展望|启示/, '分析')],
   eladgil: [title(/discussion w|interview|conversation|fireside|transcript/i, '采访'), excerpt(/fireside|transcript/i, '采访'), title(/\b(my|we|our)\b/i, '亲历')],
   raschka: [title(/from scratch|experiment|benchmarking|hands-on|^using/i, '实测'), title(/^my /i, '亲历')],
   deanball: [excerpt(/career news|^introducing|\bjoining\b/i, '亲历')],

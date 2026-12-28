@@ -286,32 +286,6 @@ const SOURCES = [
   podcast('suijibodong', 2, '随机波动', '泛文化', '5e7cc741418a84a046b0c2bd'),
   podcast('huzuohuyou', 2, '忽左忽右', '历史文化沙龙', '5e4ee557418a84a0466737b7'),
   podcast('ritan', 2, '日谈公园', '聊天', '5e280faa418a84a0461f9ad8'),
-  // ---- 其他: candidates on trial, kept apart from the main topics ----
-  {
-    id: 'nsd', tier: 1, name: '北大国发院', sub: '观点', home: 'https://www.nsd.pku.edu.cn/sylm/gd/index.htm',
-    async fetch() {
-      // The school's "观点" page lists its scholars' essays; each links to the article itself.
-      const html = await getText('https://www.nsd.pku.edu.cn/sylm/gd/index.htm');
-      const list = html.slice(html.indexOf('class="page-header">观点'));
-      return [...list.matchAll(/<h4 class="title"><a href="([^"]+)"[^>]*>([\s\S]*?)<\/a><\/h4>\s*<span class="date">([\d-]+)<\/span>/g)]
-        .map(([, href, title, date]) => ({
-          title: clean(title.replace(/<[^>]+>/g, '')),
-          url: new URL(href.replace(/&amp;/g, '&'), 'https://www.nsd.pku.edu.cn/sylm/gd/index.htm').href,
-          time: iso(`${date}T08:00:00+08:00`),
-        }))
-        .sort((a, b) => (a.time < b.time ? 1 : -1))
-        .slice(0, 15);
-    },
-  },
-  {
-    id: 'ftchinese', tier: 1, name: 'FT中文网', sub: '一周热门', home: 'https://www.ftchinese.com/',
-    async fetch() {
-      return feedItems(await getText('https://www.ftchinese.com/rss/hotstoryby7day'))
-        .filter((i) => !/新闻小测/.test(i.title))
-        .slice(0, 15)
-        .map((i) => ({ title: i.title, url: i.link, excerpt: i.description.slice(0, 240), time: iso(i.date) }));
-    },
-  },
   // ---- 个人博客: people writing under their own name. Who each one is: authors.json. ----
   englishFeed('eladgil', 'Elad Gil', '硅谷投资人', 'https://blog.eladgil.com/', 'https://blog.eladgil.com/feed', {
     substack: 'blog.eladgil.com', take: 5,
@@ -539,7 +513,6 @@ const TOPIC = {
   gushifm: 'podcast', suijibodong: 'podcast', huzuohuyou: 'podcast', ritan: 'podcast',
   v2ex: 'share', skills: 'share',
   // On trial.
-  ftchinese: 'other', nsd: 'other',
   xposts: 'other', 'tldr-founders': 'other', techmeme: 'other',
 };
 const position = (id) => { const i = Object.keys(TOPIC).indexOf(id); return i < 0 ? Infinity : i; };
