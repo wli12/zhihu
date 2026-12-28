@@ -149,7 +149,7 @@ const podcast = (id, tier, name, sub, pid) => ({
 
 // tier is the depth rating shown as a filter on the page: 1 深度 (★★★), 2 有料 (★★), 3 消遣 (★).
 // Recent issues of the AINews newsletter, newest first, as raw feed items. Two sources read it.
-const AINEWS_HOME = 'https://news.latent.space/';
+const AINEWS_HOME = 'https://latent.space/news/';
 let aiNewsIssues;
 const aiNews = () => aiNewsIssues ??= getText('https://www.latent.space/feed').then((xml) =>
   [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1])
