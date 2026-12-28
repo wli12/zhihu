@@ -440,7 +440,7 @@ const SOURCES = [
           if (!post || !form) return [];
           const [, digits, unit] = text.match(form);
           const count = Math.round(Number(digits.replace(/,/g, '')) * ({ K: 1e3, M: 1e6 }[unit.toUpperCase()] ?? 1));
-          const title = text.replace(form, ' ').trim().replace(/^@\w+\s*[:：]?\s*/, '').replace(/\s+/g, ' ');
+          const title = text.replace(form, ' ').trim().replace(/^(?:@\w+)?\s*[:：]?\s*/, '').replace(/\s+/g, ' ');
           return title && count ? [{ title, url: post[0], time, count, meta: [`互动 ${count >= 1e4 ? `${+(count / 1e4).toFixed(1)} 万` : count}`, `@${post[1]}`] }] : [];
         });
       }).filter((list) => list.length).slice(0, 2);

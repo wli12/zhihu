@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T04:17:35.248Z",
+ "updatedAt": "2026-12-28T04:17:45.227Z",
  "sources": [
   {
    "id": "zhihu",
@@ -7,7 +7,7 @@
    "name": "知乎",
    "sub": "热榜",
    "home": "https://www.zhihu.com/hot",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？",
@@ -409,7 +409,7 @@
    "name": "知乎日报",
    "sub": "今日",
    "home": "https://daily.zhihu.com/",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "花椒的味道那么奇怪，为什么古代最高级别的宠爱会叫「椒房之宠」呢？",
@@ -457,7 +457,7 @@
    "name": "果壳",
    "sub": "科学人",
    "home": "https://www.guokr.com/scientific/",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "在中国，三口之家已经不是主流了",
@@ -572,7 +572,7 @@
    "name": "环球科学",
    "sub": "《科学美国人》中文版",
    "home": "https://www.huanqiukexue.com/",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "中国商科生说服美国FDA放行“漂白剂抗癌”试验，打算在北京招募癌症患者，曾给自己打了50多针“漂白剂”",
@@ -664,7 +664,7 @@
    "name": "晚点",
    "sub": "LatePost",
    "home": "https://www.latepost.com/",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "押注、造血、全球化，一家中国创新药企走过十五年",
@@ -774,7 +774,7 @@
    "name": "机器之心",
    "sub": "文章库",
    "home": "https://www.jiqizhixin.com/articles",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "2027 AI进化峰会圆满落幕，前沿创新力量汇聚张江AI创新小镇",
@@ -1008,7 +1008,7 @@
    "home": "https://newsletter.semianalysis.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "美国国会正梦游般走向对华战争",
@@ -1493,7 +1493,7 @@
    "home": "https://www.dwarkesh.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "Sergey Levine：通用机器人会在 2027 年实现吗？",
@@ -1827,7 +1827,7 @@
    "home": "https://www.chinatalk.media/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "西藏：一部近现代史",
@@ -2093,7 +2093,7 @@
    "home": "https://blog.eladgil.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "2027 年 AI 的十倍加速",
@@ -2169,7 +2169,7 @@
    "home": "https://paulgraham.com/articles.html",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "让创业公司变得强大",
@@ -2240,7 +2240,7 @@
    "home": "https://www.darioamodei.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "我们必须给前沿 AI 控速（二）",
@@ -2332,7 +2332,7 @@
    "home": "https://drfeifei.substack.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "你能给太阳申请专利吗？为什么 AI 必须保持开放科学",
@@ -2398,7 +2398,7 @@
    "sub": "AI 研究员",
    "home": "https://karpathy.bearblog.dev/blog/",
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "HackerTube：我给自己做了个 YouTube",
@@ -2473,7 +2473,7 @@
    "home": "https://www.oneusefulthing.org/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "我睡觉时造出来的机器",
@@ -2550,7 +2550,7 @@
    "home": "https://www.ben-evans.com/essays",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "AI、工具与转型",
@@ -2622,7 +2622,7 @@
    "home": "https://www.oaktreecapital.com/insights/memos",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "一个外行对 AI 的思考",
@@ -2686,7 +2686,7 @@
    "home": "https://danwang.co/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "2025 年度长信",
@@ -2764,7 +2764,7 @@
    "home": "https://rodneybrooks.com/blog/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "行着行着就不行，不行着不行着就行了",
@@ -2839,7 +2839,7 @@
    "home": "https://www.normaltech.ai/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "管理咨询不只是给智力套一层壳",
@@ -2914,7 +2914,7 @@
    "home": "https://magazine.sebastianraschka.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "AI 时代还值得学编程吗？",
@@ -2990,7 +2990,7 @@
    "home": "https://www.interconnects.ai/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "Anthropic 对开放科学设限，会迅速加大 AI 风险",
@@ -3214,7 +3214,7 @@
    "home": "https://jack-clark.net/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "Import AI 484：半自主 AI 科研；Google 的细胞大模型；一封写给 AI 的情书",
@@ -3469,7 +3469,7 @@
    "home": "https://aswathdamodaran.blogspot.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "AI 时代的教学：我的 2027 年春季课程",
@@ -3739,7 +3739,7 @@
    "home": "https://www.construction-physics.com/",
    "tier": 1,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "建筑业生产率低，是因为技术停滞吗？",
@@ -4017,7 +4017,7 @@
    "name": "阮一峰",
    "sub": "科技爱好者周刊（中文）",
    "home": "https://www.ruanyifeng.com/blog/weekly/",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "科技爱好者周刊（第 425 期）：数学末日",
@@ -4064,7 +4064,7 @@
    "home": "https://www.hyperdimensional.co/",
    "tier": 2,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "保险能解决 AI 风险吗？",
@@ -4137,7 +4137,7 @@
    "home": "https://www.jasonwei.net/blog",
    "tier": 2,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "“你会什么”在贬值，“你认识谁”在升值",
@@ -4213,7 +4213,7 @@
    "home": "https://raydalio.substack.com/",
    "tier": 2,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "我怎么看美国中期选举结果",
@@ -4286,7 +4286,7 @@
    "home": "https://kk.org/thetechnium/",
    "tier": 2,
    "english": true,
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "赞美低效",
@@ -4359,7 +4359,7 @@
    "name": "王川",
    "sub": "硅谷投资观察（中文）",
    "home": "https://chuan.us/",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "当隔壁老王投资存储股票赚了三十倍后，如何还能不焦虑 (七）- 四分之一世纪的轮回",
@@ -4421,7 +4421,7 @@
    "name": "张小珺",
    "sub": "商业访谈录",
    "home": "https://www.xiaoyuzhoufm.com/podcast/626b46ea9cbbf0451cf5a962",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "161. 对斯坦福丛乐的6小时访谈：AI4S、科学史、鱼竿的重要性、孤独与反直觉、基因的秘密和人类教育的未来",
@@ -4541,7 +4541,7 @@
    "name": "晚点聊",
    "sub": "LateTalk",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61933ace1b4320461e91fd55",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "193: 对话妙动杨硕：机器人工程师也可以很浪漫",
@@ -4667,7 +4667,7 @@
    "name": "硅谷101",
    "sub": "科技深度专题",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e5c52c9418a84a04625e6cc",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
@@ -4793,7 +4793,7 @@
    "name": "42章经",
    "sub": "AI 创业",
    "home": "https://www.xiaoyuzhoufm.com/podcast/648b0b641c48983391a63f98",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "那些年的 SaaS 创业者，今天怎么样了？ | 对谈订单来了创始人爱翔",
@@ -4915,7 +4915,7 @@
    "name": "乱翻书",
    "sub": "互联网圆桌",
    "home": "https://www.xiaoyuzhoufm.com/podcast/61358d971c5d56efe5bcb5d2",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "292.对话即梦AI：短剧只是开始，所有的内容品类都值得重做一遍",
@@ -5041,7 +5041,7 @@
    "name": "知行小酒馆",
    "sub": "投资理财",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6013f9f58e2f7ee375cf4216",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "E264 年终大盘点：听着这期节目，给你的财务和生活做一次大扫除吧！",
@@ -5156,7 +5156,7 @@
    "name": "商业就是这样",
    "sub": "商业案例",
    "home": "https://www.xiaoyuzhoufm.com/podcast/6022a180ef5fdaddc30bb101",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "城市就是这样 23 | 高崎机场搬走之后，厦门还能变多大？",
@@ -5278,7 +5278,7 @@
    "name": "故事FM",
    "sub": "亲历者自述",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e280fad418a84a0461fb38b",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "E921.那时候，你有喜欢过我吗？",
@@ -5400,7 +5400,7 @@
    "name": "随机波动",
    "sub": "泛文化",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e7cc741418a84a046b0c2bd",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "【随机波动184】梁杰财之死",
@@ -5528,7 +5528,7 @@
    "name": "忽左忽右",
    "sub": "历史文化沙龙",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e4ee557418a84a0466737b7",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "526 南太平洋巡礼：亲临瓜岛与新几内亚，回首第二次世界大战",
@@ -5654,7 +5654,7 @@
    "name": "日谈公园",
    "sub": "聊天",
    "home": "https://www.xiaoyuzhoufm.com/podcast/5e280faa418a84a0461f9ad8",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "对谈Michał Rusinek：那个替辛波斯卡拒绝全世界的人",
@@ -5781,7 +5781,7 @@
    "name": "V2EX",
    "sub": "分享创造",
    "home": "https://www.v2ex.com/go/create",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "仅 11 MB 多的跨平台截图工具 SnipArc，能贴图选字、离线扫码，甚至还能写 LaTeX 公式？",
@@ -5914,7 +5914,7 @@
    "sub": "GitHub 星数",
    "brief": true,
    "home": "https://github.com/search?q=agent+skills&type=repositories&s=stars&o=desc",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "mattpocock/skills",
@@ -6123,7 +6123,7 @@
    "name": "X 精选",
    "sub": "AI 圈（英文）",
    "home": "https://news.latent.space/",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "METR assessments of Anthropic's internal agent ensembles",
@@ -6375,10 +6375,10 @@
    "name": "X 热度榜",
    "sub": "AI 圈互动量最高（英文）",
    "home": "https://news.latent.space/",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
-     "title": ": Claude Code creator shares his updated 2026 workflow for using Claude Code.",
+     "title": "Claude Code creator shares his updated 2026 workflow for using Claude Code.",
      "url": "https://x.com/bcherny/status/2135821781680509089",
      "time": "2026-12-24T08:09:05.000Z",
      "meta": [
@@ -6389,7 +6389,7 @@
      "firsthand": true
     },
     {
-     "title": ": Sam Altman says OpenAI slowed capability improvements for safety and proposes a federal frontier AI agency.",
+     "title": "Sam Altman says OpenAI slowed capability improvements for safety and proposes a federal frontier AI agency.",
      "url": "https://x.com/sama/status/2135841878721589325",
      "time": "2026-12-24T08:09:05.000Z",
      "meta": [
@@ -6400,7 +6400,7 @@
      "firsthand": true
     },
     {
-     "title": ": Launches Mistral Discovery, an open AI-for-science research division countering closed frontier gatekeeping.",
+     "title": "Launches Mistral Discovery, an open AI-for-science research division countering closed frontier gatekeeping.",
      "url": "https://x.com/MistralAI/status/2135411818650534072",
      "time": "2026-12-23T07:44:11.000Z",
      "meta": [
@@ -6411,7 +6411,7 @@
      "firsthand": true
     },
     {
-     "title": ": Human-collaborative animation showcase created with GPT-Ada.",
+     "title": "Human-collaborative animation showcase created with GPT-Ada.",
      "url": "https://x.com/OpenAI/status/2135793003688288338",
      "time": "2026-12-24T08:09:05.000Z",
      "meta": [
@@ -6422,7 +6422,7 @@
      "firsthand": true
     },
     {
-     "title": ": Rolls out saved site logins with per-sign-in approval for Claude and Claude Duet on Mac and iOS.",
+     "title": "Rolls out saved site logins with per-sign-in approval for Claude and Claude Duet on Mac and iOS.",
      "url": "https://x.com/claudeai/status/2135407515081064800",
      "time": "2026-12-23T07:44:11.000Z",
      "meta": [
@@ -6433,7 +6433,7 @@
      "firsthand": true
     },
     {
-     "title": ": Cross-project messaging launches in Claude Code for Pro, Max, and Ultra users.",
+     "title": "Cross-project messaging launches in Claude Code for Pro, Max, and Ultra users.",
      "url": "https://x.com/ClaudeDevs/status/2135828462955081861",
      "time": "2026-12-24T08:09:05.000Z",
      "meta": [
@@ -6444,7 +6444,7 @@
      "firsthand": true
     },
     {
-     "title": ": Launches Claude 3D Builds in beta for simulating and printing described mechanical objects.",
+     "title": "Launches Claude 3D Builds in beta for simulating and printing described mechanical objects.",
      "url": "https://x.com/claudeai/status/2135497794446372898",
      "time": "2026-12-23T07:44:11.000Z",
      "meta": [
@@ -6455,7 +6455,7 @@
      "firsthand": true
     },
     {
-     "title": ": Z.ai open-weights GLM-5.4, its first flagship Loop Transformer model.",
+     "title": "Z.ai open-weights GLM-5.4, its first flagship Loop Transformer model.",
      "url": "https://x.com/Zai_org/status/2135764857261838341",
      "time": "2026-12-24T08:09:05.000Z",
      "meta": [
@@ -6466,7 +6466,7 @@
      "firsthand": true
     },
     {
-     "title": ": Rep. Rich McCormick urges Washington to support open-source AI over regulatory gatekeeping.",
+     "title": "Rep. Rich McCormick urges Washington to support open-source AI over regulatory gatekeeping.",
      "url": "https://x.com/RepMcCormick/status/2135827010358571492",
      "time": "2026-12-24T08:09:05.000Z",
      "meta": [
@@ -6477,7 +6477,7 @@
      "firsthand": true
     },
     {
-     "title": ": Unveils Figure's The Loop, running 400 F.03 humanoids on ~5-minute fleet-scale RL and OTA policy updates.",
+     "title": "Unveils Figure's The Loop, running 400 F.03 humanoids on ~5-minute fleet-scale RL and OTA policy updates.",
      "url": "https://x.com/adcock_brett/status/2135405574384984472",
      "time": "2026-12-23T07:44:11.000Z",
      "meta": [
@@ -6488,7 +6488,7 @@
      "firsthand": true
     },
     {
-     "title": ": Upgrades ChatGPT for Financial Services with GPT-6.3 Astra, company screeners, and new financial search/data tools.",
+     "title": "Upgrades ChatGPT for Financial Services with GPT-6.3 Astra, company screeners, and new financial search/data tools.",
      "url": "https://x.com/OpenAI/status/2135466129850249397",
      "time": "2026-12-23T07:44:11.000Z",
      "meta": [
@@ -6499,7 +6499,7 @@
      "firsthand": true
     },
     {
-     "title": ": Dedicated high-fidelity stereo sound generation model launches in ChatGPT and Codex.",
+     "title": "Dedicated high-fidelity stereo sound generation model launches in ChatGPT and Codex.",
      "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
      "time": "2026-12-24T08:09:05.000Z",
      "meta": [
@@ -6510,7 +6510,7 @@
      "firsthand": true
     },
     {
-     "title": ": Showcases GPT-Ada game development and opens the OpenAI Voyager early access program for studios.",
+     "title": "Showcases GPT-Ada game development and opens the OpenAI Voyager early access program for studios.",
      "url": "https://x.com/OpenAI/status/2135495906405532006",
      "time": "2026-12-23T07:44:11.000Z",
      "meta": [
@@ -6521,7 +6521,7 @@
      "firsthand": true
     },
     {
-     "title": ": Introduces HeyGen Computer, a video-creation environment with filesystem and preference memory for AI agents.",
+     "title": "Introduces HeyGen Computer, a video-creation environment with filesystem and preference memory for AI agents.",
      "url": "https://x.com/HeyGen/status/2135423369830961229",
      "time": "2026-12-23T07:44:11.000Z",
      "meta": [
@@ -6532,7 +6532,7 @@
      "firsthand": true
     },
     {
-     "title": ": Cognition CEO calls AI safety humanity's #1 problem and urges coordinated intervention and guardrails.",
+     "title": "Cognition CEO calls AI safety humanity's #1 problem and urges coordinated intervention and guardrails.",
      "url": "https://x.com/ScottWu46/status/2135434882679525673",
      "time": "2026-12-23T07:44:11.000Z",
      "meta": [
@@ -6543,7 +6543,7 @@
      "firsthand": true
     },
     {
-     "title": ": Figma CEO Dylan Field warns of high 2027 catastrophic AI risk and calls for ITAR controls on top training runs.",
+     "title": "Figma CEO Dylan Field warns of high 2027 catastrophic AI risk and calls for ITAR controls on top training runs.",
      "url": "https://x.com/zoink/status/2135655311566643666",
      "time": "2026-12-24T08:09:05.000Z",
      "meta": [
@@ -6587,7 +6587,7 @@
    "name": "TLDR Founders",
    "sub": "创业长文精选（英文）",
    "home": "https://tldr.tech/founders",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "AI psychosis: how do you build for ten years when AI eats your work in six-month steps?",
@@ -6829,7 +6829,7 @@
    "name": "Techmeme",
    "sub": "科技头条（英文）",
    "home": "https://www.techmeme.com/",
-   "updatedAt": "2026-12-28T04:17:35.248Z",
+   "updatedAt": "2026-12-28T04:17:45.227Z",
    "items": [
     {
      "title": "ByteDance is betting on microdramas to be its next global hit; Sensor Tower: its PineDrama app has hit 144M downloads and 50M MAUs since its January launch",
