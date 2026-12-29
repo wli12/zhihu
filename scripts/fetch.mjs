@@ -154,6 +154,35 @@ let aiNewsIssues;
 const aiNews = () => aiNewsIssues ??= getText('https://www.latent.space/feed').then((xml) =>
   [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].map((m) => m[1])
     .filter((b) => /<title>[^<]*(?:<!\[CDATA\[)?\s*\[AINews\]/.test(b) && b.includes('AI Twitter Recap')));
+// An issue's "AI Twitter Recap": themes, each a list of points, each citing posts on X.
+// Nested bullets belong to the point above them. `key` is the first post a point cites that
+// no earlier point has used; the Chinese text in digests/xposts.json is filed under it.
+function recapOf(body) {
+  const from = body.indexOf('AI Twitter Recap');
+  const [recap] = body.slice(from).split(/AI Reddit Recap|Top tweets \(by engagement\)/i);
+  const sections = [], used = new Set();
+  let heading = '', depth = 0;
+  for (const part of recap.split(/(?=<\/?ul[\s>]|<li[\s>]|<h[2-4][\s>]|<p>\s*<b>)/)) {
+    if (/^<ul/.test(part)) depth++;
+    else if (/^<\/ul/.test(part)) depth--;
+    else if (depth === 0) {
+      const head = part.match(/^<h[2-4][^>]*>([\s\S]*?)<\/h[2-4]>|^<p>\s*<b>([\s\S]*?)<\/b>\s*<\/p>/);
+      if (head) { heading = htmlToText(head[1] ?? head[2]); sections.push({ h: heading, points: [] }); }
+    } else if (/^<li/.test(part) && depth === 1) {
+      if (!sections.length) sections.push({ h: heading, points: [] });
+      sections.at(-1).points.push(part);
+    } else if (sections.at(-1)?.points.length) sections.at(-1).points.push(sections.at(-1).points.pop() + part);
+  }
+  return sections.filter(({ points }) => points.length).map(({ h, points }) => ({
+    h, points: points.map((html) => {
+      const posts = [...new Set(html.match(/https:\/\/(?:x|twitter)\.com\/\w+\/status\/\d+/g))];
+      const ids = posts.map((u) => u.split('/').pop());
+      const key = ids.find((id) => !used.has(id)) ?? `${ids[0] ?? 'point'}-${used.size}`;
+      used.add(key);
+      return { key, t: htmlToText(html).slice(0, 280), en: true, posts };
+    }),
+  }));
+}
 
 const SOURCES = [
   {
@@ -387,37 +416,21 @@ const SOURCES = [
   },
   // ---- Guides to what people are writing and posting, linking straight to the originals ----
   {
-    // The posts on X that the AI world is discussing. X itself cannot be read without paying;
-    // the AINews newsletter (now part of Latent Space) reads it daily and links every post.
-    // Its order is by theme, not by popularity; xtop below is the popularity ranking.
-    id: 'xposts', tier: 2, name: 'X 精选', sub: 'AI 圈（英文）', home: AINEWS_HOME,
+    // What the AI world is discussing on X, one entry per issue of AINews. X itself cannot be
+    // read without paying; the newsletter (part of Latent Space) reads it every weekday, sums
+    // it up by theme and links the posts. The Chinese text is merged in by mergeRecaps().
+    id: 'xposts', tier: 2, name: 'X 精选', sub: 'AI 圈每日一篇', home: AINEWS_HOME,
     async fetch() {
-      const issues = (await aiNews()).slice(0, 2);
-      const seen = new Set();
-      return issues.flatMap((body) => {
-        const time = iso(body.match(/<pubDate>(.*?)<\/pubDate>/)?.[1]);
-        const from = body.indexOf('AI Twitter Recap'), to = body.indexOf('AI Reddit Recap', from);
-        // Each bullet is "<b>headline</b>: details (links to the posts)". Nested bullets
-        // ("Architecture", "Pricing") make no sense apart from their parent, so only the
-        // outermost ones are taken.
-        let depth = 0;
-        const bullets = [];
-        for (const part of body.slice(from, to < 0 ? undefined : to).split(/(?=<\/?ul[\s>]|<li[\s>])/)) {
-          if (/^<ul/.test(part)) depth++;
-          else if (/^<\/ul/.test(part)) depth--;
-          else if (/^<li/.test(part) && depth === 1) bullets.push(part.replace(/^<li[^>]*>/, ''));
-        }
-        return bullets.flatMap((li) => {
-          const [, head, rest] = li.match(/^\s*(?:<p[^>]*>)?\s*<b>([\s\S]*?)<\/b>([\s\S]*?)(?:<\/p>|<\/li>|$)/) ?? [];
-          const post = rest?.match(/https:\/\/(?:x|twitter)\.com\/(\w+)\/status\/\d+/);
-          if (!post || seen.has(post[0])) return [];
-          seen.add(post[0]);
-          return [{
-            title: htmlToText(head).replace(/[:：]\s*$/, ''), url: post[0], time, meta: [`@${post[1]}`],
-            excerpt: htmlToText(rest).replace(/^[\s:：]+/, '').slice(0, 240),
-          }];
-        }).slice(0, 10);
-      });
+      return (await aiNews()).slice(0, 5).map((body) => {
+        const [{ title, link, date, description }] = feedItems(`<item>${body}</item>`);
+        const recap = recapOf(body);
+        const [, month, day, summary] = description.match(/^([A-Z][a-z]+) (\d+), \d{4}\s*[—–-]\s*([\s\S]*)$/) ?? [];
+        return {
+          title: title.replace(/^\[AINews\]\s*/, ''), url: link, time: iso(date), excerpt: summary ?? description,
+          meta: [...(month ? [`${new Date(`${month} 1, 2000`).getMonth() + 1} 月 ${day} 日刊`] : []), `${recap.reduce((n, { points }) => n + points.length, 0)} 条`],
+          recap,
+        };
+      }).filter((it) => it.recap.length);
     },
   },
   {
@@ -611,6 +624,26 @@ async function translate() {
 }
 await translate();
 
+// The Chinese version of each AINews issue, written by hand in digests/xposts.json. Whatever
+// has no Chinese yet stays in English, so a new issue is readable the hour it comes out.
+async function mergeRecaps() {
+  const byUrl = await digests('xposts');
+  let english = 0;
+  for (const it of sources.find((s) => s.id === 'xposts')?.items ?? []) {
+    const zh = byUrl[it.url];
+    if (zh && !it.original) Object.assign(it, { original: it.title, title: zh.title, lead: zh.lead });
+    for (const section of it.recap ?? []) {
+      section.h = zh?.heads[section.points[0].key] ?? section.h;
+      for (const point of section.points) {
+        const text = zh?.points[point.key];
+        if (text) { point.t = text; delete point.en; } else if (point.en) english++;
+      }
+    }
+  }
+  console.log(`xposts: ${english} points still in English`);
+}
+await mergeRecaps();
+
 // ---- First-hand or second-hand, article by article (see item-kind.mjs) ----
 // origins.json: each source's usual kind, and a note on where its information comes from.
 const origins = await readJsonFile(resolve(HERE, 'origins.json'));
@@ -623,7 +656,7 @@ for (const src of sources) {
   for (const it of src.items) {
     it.kind = judged[it.url] ?? ruleKind(src.id, it, kind in FIRSTHAND ? kind : '分析');
     it.firsthand = FIRSTHAND[it.kind] || undefined;
-    it.auto = !judged[it.url] || undefined; // nobody has read it; the page says so
+    it.auto = (!judged[it.url] && src.id !== 'xposts') || undefined; // nobody has read it; the page says so
     if (it.auto) byRule++;
   }
 }

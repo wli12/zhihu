@@ -153,6 +153,11 @@
   .digest h4 { margin: 14px 0 2px; font-family: var(--serif); font-size: 15px; }
   .digest ul { margin: 0; padding-left: 1.2em; color: var(--ink-2); }
   .digest li { margin: 3px 0; }
+  .recap li { margin: 10px 0 14px; }
+  .recap .posts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+  .recap .post { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; padding: 5px 12px; border: 1px solid var(--accent); border-radius: 16px; color: var(--accent); background: var(--accent-soft); font-size: 14px; line-height: 1.4; text-decoration: none; }
+  .recap .rest summary { font-size: 13px; padding: 6px 0 0; }
+  .recap .rest .post { background: transparent; border-color: var(--line); font-size: 13px; padding: 3px 10px; }
   .digest .note { margin: 12px 0 0; font-size: 13px; color: var(--ink-3); }
   .compact .digest { margin-top: -8px; margin-bottom: 8px; }
   @media (max-width: 480px) { .digest { margin-left: 36px; } }
@@ -309,6 +314,25 @@
       d.note && el('p', { class: 'note' }, d.note));
   }
 
+  // One issue of a daily roundup: a lead, then themes with their points. Under each point are
+  // buttons to the posts on X it is about; past three, the rest fold away.
+  const postLink = (url) => {
+    const who = url.split('/')[3];
+    return el('a', { class: 'post', href: url, target: '_blank', rel: 'noopener noreferrer' },
+      el('b', {}, 'X'), who === 'i' ? '原帖' : `@${who}`, ' ↗');
+  };
+  function recapBlock({ lead, recap }, open) {
+    return el('details', { class: 'digest recap', open: open ? '' : null },
+      el('summary', {}, recap.some((sec) => sec.points.some((pt) => !pt.en)) ? '中文概要和 X 原帖' : '概要和 X 原帖（中文待补）'),
+      lead && el('p', { class: 'lead' }, lead),
+      recap.map((sec) => [el('h4', {}, sec.h), el('ul', {}, sec.points.map((pt) => el('li', pt.en ? { lang: 'en' } : {},
+        pt.t,
+        el('div', { class: 'posts' }, pt.posts.slice(0, 3).map(postLink)),
+        pt.posts.length > 3 && el('details', { class: 'rest' },
+          el('summary', {}, `另外 ${pt.posts.length - 3} 个原帖`),
+          el('div', { class: 'posts' }, pt.posts.slice(3).map(postLink))))))]));
+  }
+
   // A translated title whose summary is still the feed's English one shows that
   // summary in a smaller, muted line, marked as English.
   const HAS_CJK = /[\u3400-\u9fff]/;
@@ -346,7 +370,7 @@
         el('div', {},
           el('h3', {}, it.title),
           it.original && el('p', { class: 'original', lang: 'en' }, it.original),
-          (!compact || brief) && it.excerpt && !it.digest && excerptOf(it),
+          (!compact || brief) && it.excerpt && !it.digest && !it.lead && excerptOf(it),
           el('div', { class: 'meta' },
             it.isNew && el('span', { class: 'tag' }, '新'),
             kindTag(it),
@@ -354,7 +378,8 @@
             (it.meta || []).map((m) => el('span', {}, m)),
             it.time && when(it))),
         !compact && image(it.image, 'thumb')),
-      it.digest && digestBlock(it.digest));
+      it.digest && digestBlock(it.digest),
+      it.recap && recapBlock(it, !compact && index === 0));
   }
 
   // A source that failed in the latest fetch keeps its earlier items; say how old they are.

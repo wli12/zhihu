@@ -59,7 +59,7 @@ const RULES = {
   huzuohuyou: [title(/亲临|亲历|采风|游记|往事|漫谈旅行/, '亲历')],
   ritan: [title(/指南|地理|历史|帝王|帝国|王朝|十六国|悲歌|灾难|补课|漫威|电影|新书/, '分析')],
   skills: [title(/awesome/i, '汇总')],
-  xposts: [xPost], xtop: [xPost],
+  xtop: [xPost],
   'tldr-founders': [
     title(/census|survey|benchmark report|state of|\bstudy\b|our data|\bi (looked at|analy[sz]ed|tested|tracked)|we (looked at|analy[sz]ed|tested|tracked)/i, '实测'),
     // Companies that publish numbers from their own platform.
